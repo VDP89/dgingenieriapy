@@ -134,7 +134,7 @@ export const ui = {
     'nav.langFallback': 'Espa\u00f1ol \u2014 go to the home page; this page is not translated',
     'nav.langFallbackShort': 'Espa\u00f1ol \u00b7 home',
     'a11y.skip': 'Skip to content',
-    'tagline': 'Engineering Intelligence',
+    'tagline': 'Intelligent Infrastructure',
     'sticky.question': 'Planning infrastructure in Paraguay?',
     'sticky.cta': "Let's talk",
     'footer.brandLine': 'Civil engineering for infrastructure.<br>Asunción, Paraguay.',
