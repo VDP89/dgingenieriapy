@@ -10,7 +10,7 @@ const capacidades = [
   { title: 'Anteproyecto y proyecto', desc: 'Desarrollo del anteproyecto y el proyecto ejecutivo: arquitectura, estructuras e instalaciones coordinadas, listo para licitar y construir.', icon: 'docs' },
   { title: 'Gerenciamiento de obra', desc: 'Conducción del proyecto de punta a punta: cronograma, presupuesto por rubro, contratistas y decisiones técnicas, sobre una baseline auditable.', icon: 'chart' },
   { title: 'Construcción y dirección de obra', desc: 'Dirección de la construcción con coordinación de contratistas y control de calidad en sitio, sin que el inversor tenga que armar estructura de obra propia.', icon: 'build' },
-  { title: 'Fiscalización y valor ganado', desc: 'Control técnico independiente con Curva S, valor ganado (SPI y CPI) y detección temprana de desvíos de plazo y costo.', icon: 'eye' },
+  { title: 'Fiscalización y valor ganado', desc: 'Control técnico del lado del propietario, con Curva S, valor ganado (SPI y CPI) y detección temprana de desvíos de plazo y costo.', icon: 'eye' },
   { title: 'Coordinación de especialidades', desc: 'Articulación entre arquitectura, estructuras, sanitarias y eléctricas para evitar ruido técnico y retrabajos en obra.', icon: 'network' },
   { title: 'Visibilidad para el inversor', desc: 'Avance físico y financiero en tiempo real, reportes diferenciados por stakeholder y alertas tempranas con respaldo técnico.', icon: 'alert' },
 ];
@@ -18,7 +18,7 @@ const capacidades = [
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
   { name: 'Sectores', url: '/sectores' },
-  { name: 'Edificación Residencial', url: '/sectores/fiscalizacion' },
+  { name: 'Edificación Residencial', url: '/sectores/edificacion-residencial' },
 ];
 
 // JSON-LD: Service — ala técnica del desarrollo residencial (ciclo completo)
@@ -34,7 +34,7 @@ const serviceSchema = {
     url: 'https://dgingenieriapy.com',
   },
   areaServed: { '@type': 'Country', name: 'Paraguay' },
-  url: 'https://dgingenieriapy.com/sectores/fiscalizacion',
+  url: 'https://dgingenieriapy.com/sectores/edificacion-residencial',
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Capacidades de edificación y dirección técnica residencial',
@@ -151,7 +151,7 @@ const faqs = [
         <ul class="space-y-3 list-none pl-0">
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Anteproyecto y proyecto:</strong> diseño ejecutivo de arquitectura, estructuras e instalaciones, listo para construir.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Gerenciamiento y dirección de obra:</strong> un único responsable técnico de la ejecución, con la construcción coordinada y controlada.</span></li>
-          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Fiscalización y valor ganado:</strong> control técnico independiente con Curva S, SPI y CPI.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Fiscalización y valor ganado:</strong> control técnico del lado del propietario, con Curva S, SPI y CPI.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Visibilidad para el inversor:</strong> avance físico y financiero en tiempo real, del lado del inversor.</span></li>
         </ul>
         <p>El desarrollador pone la tierra, el capital y la visión comercial; DG resuelve la ejecución técnica completa, del anteproyecto a la entrega de unidades.</p>

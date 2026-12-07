@@ -6,7 +6,7 @@ DG Ingeniería opera desde Asunción con alcance regional LATAM. Nuestra propues
 
 ## Servicios principales
 
-- [Edificación residencial y fiscalización de obra](https://dgingenieriapy.com/sectores/fiscalizacion): ala técnica del desarrollo residencial — anteproyecto y proyecto ejecutivo, gerenciamiento de obra, dirección de la construcción y fiscalización con valor ganado (Curva S, EVM/SPI/CPI). Para edificaciones de mediano y gran porte: casas, dúplex y edificios.
+- [Edificación residencial y fiscalización de obra](https://dgingenieriapy.com/sectores/edificacion-residencial): ala técnica del desarrollo residencial — anteproyecto y proyecto ejecutivo, gerenciamiento de obra, dirección de la construcción y fiscalización con valor ganado (Curva S, EVM/SPI/CPI). Para edificaciones de mediano y gran porte: casas, dúplex y edificios.
 - [Proyectos viales](https://dgingenieriapy.com/sectores/vialidad): diseño geométrico de carreteras y vías urbanas, evaluación de pavimentos.
 - [Pavimentos](https://dgingenieriapy.com/sectores/pavimentos): diseño estructural rígido y flexible, deflectometría, mantenimiento.
 - [Aeropuertos y pistas](https://dgingenieriapy.com/sectores/aeropuertos): diseño y supervisión de pistas, calles de rodaje, plataformas según normativa OACI/FAA.
@@ -19,7 +19,7 @@ DG Ingeniería opera desde Asunción con alcance regional LATAM. Nuestra propues
 
 - [Lagunas sin salida: el nivel de la laguna fija las cotas del barrio](https://dgingenieriapy.com/blog/lagunas-sin-salida-el-nivel-fija-las-cotas/) (01-12-2026): en un barrio sobre terreno bajo, con lagunas de retención y sin descarga definida, el nivel de la laguna fija las cotas del barrio y el caudal pico fija el diámetro de las bocas.
 - [Lo que la tarifa eléctrica no le dice a un inversor extranjero](https://dgingenieriapy.com/blog/energia-paraguay-lo-que-la-tarifa-no-dice/) (19-08-2026): tres factores que la historia de la energía barata deja afuera y que deciden si un proyecto intensivo en energía se construye, y cuándo. Cifras y estado normativo al 19-08-2026.
-- [Cómo reducir el riesgo al preparar una licitación](https://dgingenieriapy.com/blog/ia-en-produccion-experiencia-ingenieria/) (23-07-2026): una exigencia en la sección de informaciones adicionales del pliego representaba el 16 % del monto de la oferta y apareció porque el pliego se leyó entero, con especialistas asistidos por IA.
+- [Cómo reducir el riesgo al preparar una licitación](https://dgingenieriapy.com/blog/reducir-riesgo-al-preparar-una-licitacion/) (23-07-2026): una exigencia en la sección de informaciones adicionales del pliego representaba el 16 % del monto de la oferta y apareció porque el pliego se leyó entero, con especialistas asistidos por IA.
 - [Fiscalización con visibilidad real de obra](https://dgingenieriapy.com/blog/fiscalizacion-con-visibilidad/) (06-05-2026): caso real de auditoría altimétrica donde verificar la cota base contra la Red Geodésica Nacional evitó un relleno innecesario. Tesis: el valor de la fiscalización no está en informar problemas al cierre del mes, sino en dar visibilidad mientras la decisión todavía está abierta.
 
 ## Capacidades transversales
@@ -33,8 +33,8 @@ DG combina auditoría técnica con tecnología aplicada. La tech soporta el trab
 
 ## Quién está detrás
 
-- **Víctor Del Puerto** — Gerente General. Construye herramientas de ingeniería con IA. [LinkedIn](https://www.linkedin.com/in/victordelpuerto/) · [Blog técnico](https://victordelpuerto.com).
-- **Dirección técnica** a cargo del Ing. Rubén Del Puerto (vialidad y pavimentos). El equipo DG suma especialistas por proyecto —Civil 3D, dibujo técnico, drenaje, geotecnia— bajo supervisión técnica directa.
+- **Víctor Daniel Del Puerto Gauto** — Socio Gerente. Construye herramientas de ingeniería con IA. [LinkedIn](https://www.linkedin.com/in/victordelpuerto/) · [Blog técnico](https://victordelpuerto.com).
+- **Ing. Rubén Del Puerto Garabano, MSc** — Director Técnico. Ingeniero civil (UNA) y magíster en Ciencias de la Ingeniería Vial; vialidad y pavimentos. El equipo DG suma especialistas por proyecto —Civil 3D, dibujo técnico, drenaje, geotecnia— bajo supervisión técnica directa.
 
 ## Datos verificables
 
@@ -42,7 +42,7 @@ DG combina auditoría técnica con tecnología aplicada. La tech soporta el trab
 - **Email**: info@dgingenieriasrl.com
 - **Teléfono**: +595 976 335 132
 - **Horario**: Lunes a Viernes, 08:30 a 18:00 (UTC-3)
-- **Año de fundación**: empresa familiar registrada como SRL en 2018, con experiencia previa del equipo en proyectos viales y de fiscalización
+- **Trayectoria**: más de 10 años de experiencia del equipo en proyectos viales y de fiscalización
 - **Alcance**: Paraguay como sede, con proyectos y referencias en LATAM
 
 ## Diferenciadores

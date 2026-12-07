@@ -2,6 +2,26 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/sectores/fiscalizacion",
+      "destination": "/sectores/edificacion-residencial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sectores/fiscalizacion/",
+      "destination": "/sectores/edificacion-residencial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ia-en-produccion-experiencia-ingenieria",
+      "destination": "/blog/reducir-riesgo-al-preparar-una-licitacion/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ia-en-produccion-experiencia-ingenieria/",
+      "destination": "/blog/reducir-riesgo-al-preparar-una-licitacion/",
+      "statusCode": 301
+    },
+    {
       "source": "/relevamiento-con-drones",
       "destination": "/sectores/relevamiento-aereo",
       "permanent": true

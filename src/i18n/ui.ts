@@ -186,7 +186,7 @@ export function nav(lang: Lang) {
     pavimentos: p('/sectores/pavimentos'),
     aeropuertos: p('/sectores/aeropuertos'),
     puertos: p('/sectores/puertos'),
-    fiscalizacion: p('/sectores/fiscalizacion'),
+    fiscalizacion: p('/sectores/edificacion-residencial'),
     plantas: p('/sectores/plantas-industriales'),
     urbanizaciones: p('/sectores/urbanizaciones'),
     solar: p('/sectores/solar'),
