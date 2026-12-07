@@ -13,7 +13,7 @@ const capabilities = [
   { title: 'Concept and detailed design', desc: 'Concept design and detailed design with architecture, structure and services coordinated — ready to tender and to build.', icon: 'docs' },
   { title: 'Project management', desc: 'The project run end to end: program, budget by trade, contractors and technical decisions, against an auditable baseline.', icon: 'chart' },
   { title: 'Construction and site direction', desc: 'Construction direction with contractor coordination and on-site quality control, without the investor having to build a site organization of their own.', icon: 'build' },
-  { title: 'Supervision and earned value', desc: 'Independent technical control with S-curve, earned value (SPI and CPI) and early detection of schedule and cost deviations.', icon: 'eye' },
+  { title: 'Supervision and earned value', desc: 'Technical control on the owner’s side, with S-curve, earned value (SPI and CPI) and early detection of schedule and cost deviations.', icon: 'eye' },
   { title: 'Coordination across disciplines', desc: 'Architecture, structure, plumbing and electrical brought together, to avoid technical noise and rework on site.', icon: 'network' },
   { title: 'Visibility for the investor', desc: 'Physical and financial progress in real time, reporting differentiated by stakeholder, and early warnings with technical backing.', icon: 'alert' },
 ];
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'What does developing a residential building or duplex involve, from concept to handover?',
-    a: 'The full cycle includes concept and detailed design with architecture, structure and services coordinated; technical feasibility of the site; project management covering program, budget by trade and contractors against an auditable baseline; construction direction with on-site quality control; and independent supervision measuring physical and financial progress. Resolving the coordination between disciplines before breaking ground is what avoids the rework that shows up as cost overruns later.',
+    a: 'The full cycle includes concept and detailed design with architecture, structure and services coordinated; technical feasibility of the site; project management covering program, budget by trade and contractors against an auditable baseline; construction direction with on-site quality control; and supervision on the owner’s side measuring physical and financial progress. Resolving the coordination between disciplines before breaking ground is what avoids the rework that shows up as cost overruns later.',
   },
   {
     q: 'How is construction progress measured with earned value (EVM)?',
@@ -48,7 +48,7 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'Residential development engineering and construction supervision',
   serviceType: 'Design, project management and owner-side construction supervision',
-  description: 'The technical arm of residential development in Paraguay: concept and detailed design, project management, construction direction, and independent supervision with earned value (S-curve, SPI, CPI).',
+  description: 'The technical arm of residential development in Paraguay: concept and detailed design, project management, construction direction, and supervision on the owner’s side with earned value (S-curve, SPI, CPI).',
   provider: {
     '@type': 'Organization',
     '@id': 'https://dgingenieriapy.com/#organization',
@@ -71,7 +71,7 @@ const serviceSchema = {
 
 <Base
   title="Residential development and construction supervision in Paraguay"
-  description="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and independent supervision with earned value."
+  description="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and supervision on the owner’s side with earned value."
   preloadImg="/img/sector-civil.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -103,7 +103,7 @@ const serviceSchema = {
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
         <p>A residential development succeeds or fails on whether someone technical is accountable for it end to end. DG acts as that technical arm: we develop the concept and the detailed design, run the project, direct the construction and supervise it — or take on only the part the developer needs.</p>
-        <p>The supervision is independent and sits on the owner’s side. We track physical and financial progress against an auditable baseline, with an S-curve and earned value (SPI and CPI), so a schedule or cost deviation surfaces while there is still time to act on it rather than at month end.</p>
+        <p>The supervision sits on the owner’s side. We track physical and financial progress against an auditable baseline, with an S-curve and earned value (SPI and CPI), so a schedule or cost deviation surfaces while there is still time to act on it rather than at month end.</p>
         <p>The investor sees the real state of the project in real time, with reporting written for the person who has to decide, not only for the engineer who produced it.</p>
       </div>
     </div>
@@ -113,7 +113,7 @@ const serviceSchema = {
     <SectionHeader
       kicker="Capabilities"
       title="What we do"
-      lead="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and independent supervision with earned value."
+      lead="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and supervision on the owner’s side with earned value."
       align="center"
       class="mb-14"
     />
@@ -142,7 +142,7 @@ const serviceSchema = {
     <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
     <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">Developing a residential building?</h2>
-      <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Design, project management or independent supervision — tell us which part you need covered.</p>
+      <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Design, project management or owner’s-side supervision — tell us which part you need covered.</p>
       <div class="flex flex-wrap justify-center gap-4">
         <Button href={N.contact} variant="primary" size="lg">Start a conversation</Button>
         <Button href={N.sectors} variant="ghost-dark" size="lg">Other sectors</Button>
