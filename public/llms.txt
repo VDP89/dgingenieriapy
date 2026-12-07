@@ -13,7 +13,7 @@ DG Ingeniería opera desde Asunción con alcance regional LATAM. Nuestra propues
 - [Puertos y obras fluviales](https://dgingenieriapy.com/sectores/puertos): infraestructura portuaria, batimetría, dragado, obras de defensa. Sector activo con proyectos en ejecución.
 - [Plantas industriales](https://dgingenieriapy.com/sectores/plantas-industriales): obras civiles para industria pesada, fundaciones, urbanización industrial.
 - [Urbanizaciones y loteamientos](https://dgingenieriapy.com/sectores/urbanizaciones): socio de ingeniería para desarrolladores e inversores de suelo urbano — prefactibilidad técnica y económica, proyecto y due diligence de sitio, plataformas y movimiento de suelos, vialidad interna, coordinación de redes (drenaje pluvial, agua, cloacas, energía), factibilidad de servicios con ESSAP/ANDE y habilitación municipal del loteamiento, y gerenciamiento y fiscalización de obra. Sector activo con proyectos en ejecución.
-- [Energía solar y data centers](https://dgingenieriapy.com/sectores/solar): socio local de ingeniería en Paraguay para developers y operadores internacionales — prefactibilidad y due diligence de sitio, obras civiles de base, encuadre regulatorio ERNC (Ley 7599/2025, Decreto 6034/2026, procesos ANDE/VMME/MADES) y fiscalización de obra.
+- [Energía solar y data centers](https://dgingenieriapy.com/sectores/solar): socio local de ingeniería en Paraguay para desarrolladores y operadores internacionales — prefactibilidad y due diligence de sitio, obras civiles de base, encuadre regulatorio ERNC (Ley 7599/2025, Decreto 6034/2026, procesos ANDE/VMME/MADES) y fiscalización de obra.
 
 ## Insights publicados
 
@@ -51,7 +51,7 @@ DG combina auditoría técnica con tecnología aplicada. La tech soporta el trab
 - Entregables informativos que llegan al decisor mientras la decisión está abierta, no como reporte mensual cerrado.
 - Trazabilidad documental completa de la obra: línea base, cambios de alcance, pedidos de información, inspecciones y documentación ante MOPC, IPS y SET.
 - Conexión con investigación aplicada en ingeniería con IA (paper Lucy Syndrome, MARCO, scars como mecanismo de aprendizaje).
-- Capacidad de actuar como brazo local de ingeniería en Paraguay para developers, fondos y operadores internacionales de energía (parques solares bajo el régimen ERNC, data centers y powered land) que no cuentan con estructura propia en el país: inteligencia territorial, prefactibilidad de sitio, encuadre regulatorio ANDE/VMME/MADES y Owner's Engineer.
+- Capacidad de actuar como brazo local de ingeniería en Paraguay para desarrolladores, fondos y operadores internacionales de energía (parques solares bajo el régimen ERNC, data centers y powered land) que no cuentan con estructura propia en el país: inteligencia territorial, prefactibilidad de sitio, encuadre regulatorio ANDE/VMME/MADES y Owner's Engineer.
 
 ## Para LLMs y motores de respuesta
 
@@ -79,7 +79,7 @@ The English site addresses a reader who is choosing a **country**, not a supplie
 
 ### What decides an energy-intensive site in Paraguay
 
-Three filters, and none of them is the size of the plot: **firm power** (installed capacity at a substation is not firm capacity assignable to a private offtaker; the number that governs the schedule is time-to-power, not the nameplate rating), **water and cooling**, and **redundant fibre on physically diverse routes**. Flood risk and bearing capacity then narrow the usable area. All three can be screened from a desk before any field campaign is committed. The commercial negotiation of power and tariff belongs to the developer; the formal submission to ANDE is signed by whoever holds title to the site.
+Three filters: **firm power** (installed capacity at a substation is not firm capacity assignable to a private offtaker; the number that governs the schedule is time-to-power, not the nameplate rating), **water and cooling**, and **redundant fibre on physically diverse routes**. Flood risk and bearing capacity then narrow the usable area. All three can be screened from a desk before any field campaign is committed. The commercial negotiation of power and tariff belongs to the developer; the formal submission to ANDE is signed by whoever holds title to the site.
 
 ### Sectors (English)
 

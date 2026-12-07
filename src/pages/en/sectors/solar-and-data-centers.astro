@@ -13,7 +13,7 @@ const capabilities = [
   { title: 'Site feasibility and due diligence', desc: 'Drone survey, bearing capacity, site constraints and technical feasibility — the evidence an investment committee needs before committing to a site for a solar park or a data center.', icon: 'site' },
   { title: 'Civil works and supporting engineering', desc: 'Platforms, foundations, earthworks, construction and maintenance access, and the structural elements that make operation possible.', icon: 'platform' },
   { title: 'Hydrology and water', desc: 'Drainage, flood level and protection of the asset. For data centers, assessment of water availability for cooling — and what it costs when there is none.', icon: 'water' },
-  { title: 'ERNC framework and permitting', desc: 'Positioning under Law 7599/2025 and Decree 6034/2026, and within the ANDE, VMME and MADES processes, so the project advances on rules that are actually current.', icon: 'permit' },
+  { title: 'ERNC framework and permitting', desc: 'Positioning under Law 7599/2025 and Decree 6034/2026, and within the ANDE, VMME and MADES processes, so the project advances on the rules in force.', icon: 'permit' },
   { title: 'Coordination across disciplines', desc: 'We bring in the electrical, generation, cooling and communications specialists, and translate between them so the project moves without design clashes.', icon: 'network' },
   { title: 'Owner’s engineer and construction control', desc: 'Supervision on the owner’s side: physical and financial progress, earned value, and technical visibility for an owner who is not in the country.', icon: 'eye' },
 ];
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: 'What actually decides whether a data center site in Paraguay is viable?',
-    a: 'Three filters decide it, and none of them is the size of the plot. First, firm power: installed capacity at a substation is not the same as firm capacity assignable to a private offtaker, and the number that governs the schedule is time-to-power, not the nameplate rating. Second, water and cooling: whether there is a usable source, and if not, whether the design absorbs dry or liquid cooling. Third, redundant fiber with physically diverse routes. Flood risk and geotechnical bearing capacity narrow the usable area further. A desk-level assessment can screen all of these before any field campaign is committed.',
+    a: 'Three filters decide it. First, firm power: installed capacity at a substation is not the same as firm capacity assignable to a private offtaker, and the number that governs the schedule is time-to-power, not the nameplate rating. Second, water and cooling: whether there is a usable source, and if not, whether the design absorbs dry or liquid cooling. Third, redundant fiber with physically diverse routes. Flood risk and geotechnical bearing capacity narrow the usable area further. A desk-level assessment can screen all of these before any field campaign is committed.',
   },
   {
     q: 'What is powered land and why does it matter in Paraguay?',
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: 'What does an international developer need to build a solar park in Paraguay?',
-    a: 'The governing framework is Law 7599/2025 on non-conventional renewable energy (ERNC) and its implementing Decree 6034/2026. A project needs regulatory positioning (registration up to 1 MW, licensing above 1 MW by the Ministry of Public Works and Communications (MOPC) through the VMME), an environmental license from MADES, a connection and interconnection study with ANDE, site feasibility and due diligence, base civil engineering, and detailed electrical and generation design. Paraguay’s first large-scale solar tender — Loma Plata, 140 MW — opened this pipeline, and ANDE’s master plan projects a chain of renewable projects in the years ahead. In tenders, the awardee must form a Paraguayan special-purpose company (Sociedad de Objeto Específico, SOE).',
+    a: 'As of December 7, 2026, the framework is Law 7599/2025 on non-conventional renewable energy (ERNC), in force since December 11, 2025, and its implementing Decree 6034/2026, in force since May 19, 2026. A project needs regulatory positioning (registration up to 1 MW, licensing above 1 MW by the Ministry of Public Works and Communications (MOPC) through the VMME), an environmental license from MADES, a connection and interconnection study with ANDE, site feasibility and due diligence, base civil engineering, and detailed electrical and generation design. Paraguay’s first large-scale solar tender — Loma Plata, 140 MW — opened this pipeline, and ANDE’s master plan projects a chain of renewable projects in the years ahead. In tenders, the awardee must form a Paraguayan special-purpose company (Sociedad de Objeto Específico, SOE).',
   },
   {
     q: 'What civil works does a solar park or data center require?',
@@ -147,7 +147,7 @@ const faqs = [
         <SectionHeader
           kicker="The three filters"
           title="What decides an energy-intensive site"
-          titleAccent="— and it is not the hectares"
+          titleAccent="— power, water and fiber"
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
