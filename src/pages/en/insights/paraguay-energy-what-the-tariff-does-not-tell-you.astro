@@ -13,7 +13,9 @@ const pubDate = 'August 19, 2026';
 const readTime = '6 min read';
 
 const titulo = 'Paraguay electricity costs: what the tariff doesn’t tell a foreign investor';
-const desc = 'Paraguay really does have abundant, low-cost hydroelectric power. But three factors that story leaves out often determine whether an energy-intensive project gets built, and when.';
+const desc = 'Paraguay has abundant, low-cost hydroelectric power. Firm power, water and redundant fiber determine whether an energy-intensive project gets built, and when.';
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'Paraguay electricity costs for investors';
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -63,13 +65,13 @@ const faqs = [
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Insights', url: '/en/insights' },
-  { name: 'Paraguay electricity costs: what the tariff doesn’t tell a foreign investor', url: '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you' },
+  { name: 'Insights', url: '/en/insights/' },
+  { name: 'Paraguay electricity costs: what the tariff doesn’t tell a foreign investor', url: '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you/' },
 ];
 ---
 
 <Base
-  title={titulo}
+  title={seoTitulo}
   description={desc}
   ogImage="/img/insight-energia-paraguay.jpg"
   preloadImg="/img/insight-energia-paraguay.webp"

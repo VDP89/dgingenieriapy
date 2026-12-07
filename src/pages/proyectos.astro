@@ -214,7 +214,7 @@ const filtros = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Proyectos', url: '/proyectos' },
+  { name: 'Proyectos', url: '/proyectos/' },
 ];
 ---
 
@@ -234,8 +234,8 @@ const breadcrumbs = [
     subtitle="Portafolio en construcción. Cada proyecto se incorpora una vez validado el alcance, los datos y las imágenes con el cliente."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Solicitar referencias</Button>
-    <Button href="/sectores" variant="ghost-dark">Ver sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Solicitar referencias</Button>
+    <Button href="/sectores/" variant="ghost-dark">Ver sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -324,7 +324,7 @@ const breadcrumbs = [
 
     <!-- Estado para cuando no hay match en el filtro -->
     <p data-empty class="hidden text-center text-gray-neutral text-sm mt-12">
-      Sin proyectos publicados en este sector todavía. <a href="/contacto" class="text-arena hover:text-arena-light underline">Consultar referencias</a>.
+      Sin proyectos publicados en este sector todavía. <a href="/contacto/" class="text-arena hover:text-arena-light underline">Consultar referencias</a>.
     </p>
   </FullBleedSection>
 
@@ -334,8 +334,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Necesita referencias para una licitación?</h2>
       <p class="text-cream/55 text-base md:text-lg mb-10">Entregamos portafolio completo con alcances, contratantes, plazos y métricas verificadas, ajustado al pliego del proceso.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Solicitar portafolio completo</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Ver sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Solicitar portafolio completo</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Ver sectores</Button>
       </div>
     </div>
   </FullBleedSection>

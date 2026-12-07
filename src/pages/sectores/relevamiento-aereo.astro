@@ -17,8 +17,8 @@ const capacidades = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Relevamiento aéreo y MDT', url: '/sectores/relevamiento-aereo' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Relevamiento aéreo y MDT', url: '/sectores/relevamiento-aereo/' },
 ];
 
 // JSON-LD: Service — relevamiento geoespacial con drones y MDT
@@ -67,8 +67,8 @@ const faqs = [
 ---
 
 <Base
-  title="Relevamiento aéreo con drones, MDT y control de movimiento de suelos"
-  description="Relevamiento geoespacial de alta resolución con drones en Paraguay: aerofotogrametría, modelo digital del terreno (MDT), control de movimiento de suelos y vinculación a la Red Geodésica Nacional."
+  title="Relevamiento aéreo con drones y MDT"
+  description="Relevamiento con drones: aerofotogrametría, modelo digital del terreno (MDT), control de movimiento de suelos y vinculación a la Red Geodésica Nacional."
   preloadImg="/img/sector-relevamiento.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -85,8 +85,8 @@ const faqs = [
     subtitle="Aerofotogrametría con drones, modelo digital del terreno y comparación de superficies para diseñar y controlar la obra con datos georreferenciados y trazables."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar proyecto</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -163,8 +163,8 @@ const faqs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Necesita relevar un terreno o controlar el movimiento de suelos?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Relevamiento aéreo de alta resolución, modelo digital del terreno y control de avance de obra con datos trazables. Hablemos.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

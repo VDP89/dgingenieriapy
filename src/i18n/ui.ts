@@ -75,7 +75,9 @@ export function counterpart(path: string): string | null {
  * otro idioma en vez de desaparecer y dejar al lector sin salida.
  */
 export function switchTarget(path: string): string {
-  return counterpart(path) ?? (langFromPath(path) === 'es' ? '/en/' : '/');
+  const target = counterpart(path) ?? (langFromPath(path) === 'es' ? '/en/' : '/');
+  // Barra final: URL canonica, sin pasar por la redireccion 308.
+  return target.endsWith('/') ? target : target + '/';
 }
 
 /** Strings de chrome. Solo lo compartido por todas las paginas. */
@@ -170,9 +172,11 @@ export function t(lang: Lang) {
  */
 export function nav(lang: Lang) {
   const p = (esPath: string) => {
-    if (lang === 'es') return esPath;
+    // Barra final: es la URL canonica que sirve Vercel; sin ella cada enlace pasa por un 308.
+    const slash = (s: string) => (s.endsWith('/') ? s : s + '/');
+    if (lang === 'es') return slash(esPath);
     const en = routeMapLocal[esPath];
-    return en && EN_LIVE.has(en) ? en : esPath;
+    return slash(en && EN_LIVE.has(en) ? en : esPath);
   };
   return {
     home: p('/'),

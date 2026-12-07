@@ -2,7 +2,8 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
-import { pairFor, toUrl } from './src/i18n/routes.mjs';
+import { pairFor, toUrl, toPath } from './src/i18n/routes.mjs';
+import { lastmod } from './src/i18n/lastmod.mjs';
 
 export default defineConfig({
   site: 'https://dgingenieriapy.com',
@@ -30,6 +31,9 @@ export default defineConfig({
        * a los dos.
        */
       serialize(item) {
+        // lastmod por pagina: fecha de la ultima modificacion de contenido (src/i18n/lastmod.mjs).
+        const modified = lastmod[toPath(item.url)];
+        if (modified) item.lastmod = modified;
         const pair = pairFor(item.url);
         if (pair) {
           item.links = [

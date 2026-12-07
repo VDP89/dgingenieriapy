@@ -10,7 +10,9 @@ const pubDate = '19 de agosto de 2026';
 const readTime = '6 min de lectura';
 
 const titulo = 'Costos eléctricos en Paraguay: lo que la tarifa no le dice a un inversor extranjero';
-const desc = 'Paraguay tiene energía hidroeléctrica abundante y barata. Eso es cierto. Tres cosas que esa historia deja afuera son las que deciden si un proyecto intensivo en energía se construye, y cuándo.';
+const desc = 'Paraguay tiene energía hidroeléctrica abundante y barata. Potencia firme, agua y fibra deciden si un proyecto intensivo en energía se construye, y cuándo.';
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'Costo eléctrico en Paraguay para inversores';
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -60,13 +62,13 @@ const faqs = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Insights', url: '/blog' },
-  { name: 'Costos eléctricos en Paraguay: lo que la tarifa no le dice a un inversor extranjero', url: '/blog/energia-paraguay-lo-que-la-tarifa-no-dice' },
+  { name: 'Insights', url: '/blog/' },
+  { name: 'Costos eléctricos en Paraguay: lo que la tarifa no le dice a un inversor extranjero', url: '/blog/energia-paraguay-lo-que-la-tarifa-no-dice/' },
 ];
 ---
 
 <Base
-  title={titulo}
+  title={seoTitulo}
   description={desc}
   ogImage="/img/insight-energia-paraguay.jpg"
   preloadImg="/img/insight-energia-paraguay.webp"
@@ -85,8 +87,8 @@ const breadcrumbs = [
     subtitle="La energía barata es real. Tres cosas que esa historia deja afuera son las que deciden si el proyecto se construye, y cuándo."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Realizar consulta</Button>
-    <Button href="/blog" variant="ghost-dark">Ver más Insights</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Realizar consulta</Button>
+    <Button href="/blog/" variant="ghost-dark">Ver más Insights</Button>
   </PageHero>
 
   <!-- Meta info -->
@@ -299,8 +301,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Está evaluando un predio en Paraguay?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Cuéntenos qué está evaluando —sitio, potencia, agua o permisos— y podemos identificar qué hay que verificar, quién debe verificarlo y qué dependencias van a gobernar el cronograma.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores/solar" variant="ghost-dark" size="lg">Data centers y sitios intensivos en energía</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/solar/" variant="ghost-dark" size="lg">Data centers y sitios intensivos en energía</Button>
       </div>
     </div>
   </section>

@@ -14,7 +14,7 @@ const enDesarrollo = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Soluciones IA', url: '/soluciones-ia' },
+  { name: 'Soluciones IA', url: '/soluciones-ia/' },
 ];
 
 // Entidad ERGON. Sin esto, "ERGON" es una palabra suelta para un buscador o un LLM:
@@ -47,7 +47,7 @@ const ergonSchema = {
 
 <Base
   title="Soluciones IA para ingeniería civil"
-  description="Herramientas de inteligencia artificial de DG Ingeniería para el trabajo técnico de la ingeniería civil. ERGON, para presupuestos y control de obra, ya está disponible."
+  description="Herramientas de inteligencia artificial de DG Ingeniería para la ingeniería civil. ERGON, para presupuestos y control de obra, ya está disponible."
   breadcrumbs={breadcrumbs}
 >
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ergonSchema)} />
@@ -127,7 +127,7 @@ const ergonSchema = {
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Un proyecto donde estas herramientas puedan ayudar?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Contáctenos y vemos cómo pueden acompañar su obra.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
         <Button href="https://ergonpy.com/" variant="ghost-dark" size="lg">Abrir ERGON</Button>
       </div>
     </div>

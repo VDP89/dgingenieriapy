@@ -10,7 +10,9 @@ const pubDate = '23 de julio de 2026';
 const readTime = '5 min de lectura';
 
 const titulo = 'Cómo reducir el riesgo al preparar una licitación';
-const desc = 'Una exigencia escondida en la sección de informaciones adicionales representaba el 16% del monto de la oferta. Apareció porque el pliego se leyó entero. Cómo lo hacemos con especialistas asistidos por IA y qué recibe el cliente.';
+const desc = 'Una exigencia escondida en las informaciones adicionales representaba el 16% del monto de la oferta y apareció al leer el pliego entero. Método y entregables.';
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'Reducir el riesgo al preparar una licitación';
 
 // JSON-LD: Article — pieza editorial citable + entity SEO
 const articleSchema = {
@@ -61,13 +63,13 @@ const faqs = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Insights', url: '/blog' },
-  { name: 'Reducir el riesgo al preparar una licitación', url: '/blog/reducir-riesgo-al-preparar-una-licitacion' },
+  { name: 'Insights', url: '/blog/' },
+  { name: 'Reducir el riesgo al preparar una licitación', url: '/blog/reducir-riesgo-al-preparar-una-licitacion/' },
 ];
 ---
 
 <Base
-  title={titulo}
+  title={seoTitulo}
   description={desc}
   ogImage="/img/insight-ia-produccion.jpg"
   breadcrumbs={breadcrumbs}
@@ -85,8 +87,8 @@ const breadcrumbs = [
     subtitle="Una exigencia escondida en la sección de informaciones adicionales valía el 16% de la oferta."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Realizar consulta</Button>
-    <Button href="/blog" variant="ghost-dark">Ver más Insights</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Realizar consulta</Button>
+    <Button href="/blog/" variant="ghost-dark">Ver más Insights</Button>
   </PageHero>
 
   <!-- Meta info -->
@@ -316,8 +318,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[40px] mb-4">¿Su organización participa regularmente en licitaciones?</h2>
       <p class="text-cream/55 text-base md:text-lg mb-10 max-w-[620px] mx-auto">Ponemos nuestros especialistas asistidos por IA al servicio de sus propuestas: mayor cobertura del pliego, menor riesgo de omisiones y un proceso de revisión más robusto, para que su equipo se concentre en las decisiones estratégicas.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/blog" variant="ghost-dark" size="lg">Ver más Insights</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/blog/" variant="ghost-dark" size="lg">Ver más Insights</Button>
       </div>
     </div>
   </section>

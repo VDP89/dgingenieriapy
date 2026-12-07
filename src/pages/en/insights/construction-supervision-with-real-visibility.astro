@@ -13,7 +13,9 @@ const pubDate = 'May 6, 2026';
 const readTime = '8 min read';
 
 const titulo = 'Construction supervision with real visibility of the works';
-const desc = 'The difference between reporting and giving visibility: getting the number to the decision-maker while the decision is still open. A real case from an elevation audit.';
+const desc = 'The difference between reporting and giving visibility: the number reaches the decision-maker while the decision is still open. Real case: an elevation audit.';
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'Real-visibility construction supervision';
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -63,13 +65,13 @@ const faqs = [
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Insights', url: '/en/insights' },
-  { name: 'Construction supervision with real visibility of the works', url: '/en/insights/construction-supervision-with-real-visibility' },
+  { name: 'Insights', url: '/en/insights/' },
+  { name: 'Construction supervision with real visibility of the works', url: '/en/insights/construction-supervision-with-real-visibility/' },
 ];
 ---
 
 <Base
-  title={titulo}
+  title={seoTitulo}
   description={desc}
   ogImage="/img/sector-fiscal.jpg"
   breadcrumbs={breadcrumbs}
