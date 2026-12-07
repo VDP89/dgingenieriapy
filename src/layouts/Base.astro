@@ -1,5 +1,6 @@
 ---
 import { t, nav, counterpart, switchTarget, langFromPath, type Lang } from '../i18n/ui';
+import { toUrl } from '../i18n/routes.mjs';
 
 interface Props {
   title: string;
@@ -38,7 +39,9 @@ const isHome = Astro.url.pathname === N.home;
 
 // hreflang — solo si la pagina tiene contraparte real (ver i18n/ui.ts).
 const altPath = counterpart(Astro.url.pathname);
-const altURL = altPath ? new URL(altPath, 'https://dgingenieriapy.com').toString() : null;
+// toUrl agrega la barra final: el hreflang apunta a la URL canonica (la del sitemap),
+// no a la variante sin barra que Vercel redirige.
+const altURL = altPath ? toUrl(altPath) : null;
 const altLang: Lang = lang === 'es' ? 'en' : 'es';
 // El selector SIEMPRE tiene destino; el hreflang solo si hay equivalente real.
 const switchHref = switchTarget(Astro.url.pathname);
