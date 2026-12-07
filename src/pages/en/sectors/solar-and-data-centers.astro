@@ -14,7 +14,7 @@ const capabilities = [
   { title: 'Civil works and supporting engineering', desc: 'Platforms, foundations, earthworks, construction and maintenance access, and the structural elements that make operation possible.', icon: 'platform' },
   { title: 'Hydrology and water', desc: 'Drainage, flood level and protection of the asset. For data centers, assessment of water availability for cooling — and what it costs when there is none.', icon: 'water' },
   { title: 'ERNC framework and permitting', desc: 'Positioning under Law 7599/2025 and Decree 6034/2026, and within the ANDE, VMME and MADES processes, so the project advances on rules that are actually current.', icon: 'permit' },
-  { title: 'Coordination across disciplines', desc: 'We bring in the electrical, generation, cooling and communications specialists, and translate between them so the project moves without technical noise.', icon: 'network' },
+  { title: 'Coordination across disciplines', desc: 'We bring in the electrical, generation, cooling and communications specialists, and translate between them so the project moves without design clashes.', icon: 'network' },
   { title: 'Owner’s engineer and construction control', desc: 'Supervision on the owner’s side: physical and financial progress, earned value, and technical visibility for an owner who is not in the country.', icon: 'eye' },
 ];
 
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: 'What does an international developer need to build a solar park in Paraguay?',
-    a: 'The governing framework is Law 7599/2025 on non-conventional renewable energy (ERNC) and its implementing Decree 6034/2026. A project needs regulatory positioning (registration up to 1 MW, MOPC/VMME licensing above 1 MW), an environmental license from MADES, a connection and interconnection study with ANDE, site feasibility and due diligence, base civil engineering, and detailed electrical and generation design. Paraguay’s first large-scale solar tender — Loma Plata, 140 MW — opened this pipeline, and ANDE’s master plan projects a chain of renewable projects in the years ahead. In tenders, the awardee must form a Paraguayan special-purpose company (Sociedad de Objeto Específico, SOE).',
+    a: 'The governing framework is Law 7599/2025 on non-conventional renewable energy (ERNC) and its implementing Decree 6034/2026. A project needs regulatory positioning (registration up to 1 MW, licensing above 1 MW by the Ministry of Public Works and Communications (MOPC) through the VMME), an environmental license from MADES, a connection and interconnection study with ANDE, site feasibility and due diligence, base civil engineering, and detailed electrical and generation design. Paraguay’s first large-scale solar tender — Loma Plata, 140 MW — opened this pipeline, and ANDE’s master plan projects a chain of renewable projects in the years ahead. In tenders, the awardee must form a Paraguayan special-purpose company (Sociedad de Objeto Específico, SOE).',
   },
   {
     q: 'What civil works does a solar park or data center require?',
@@ -91,7 +91,7 @@ const faqs = [
     kicker="Sectors · Energy and digital infrastructure"
     title="The local engineering partner"
     titleAccent="for solar and data centers"
-    subtitle="Owner-side engineering in Paraguay for international developers and operators: site feasibility, base civil works, ERNC regulatory framing and construction supervision."
+    subtitle="Owner-side engineering in Paraguay for international developers and operators: site feasibility, base civil works, regulatory framing under the non-conventional renewable energy (ERNC) regime and construction supervision."
     height="md"
   >
     <Button href={N.contact} variant="primary" magnetic>Discuss a project</Button>
@@ -108,9 +108,9 @@ const faqs = [
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
-        <p>Paraguay opened its renewable energy market: Law 7599/2025 and Decree 6034/2026 set the framework, and the country’s first large-scale solar tender — Loma Plata, 140 MW — started a pipeline of projects set out in ANDE’s master plan. For a developer, fund or operator arriving from abroad, moving here requires a local layer of engineering, site knowledge and permitting.</p>
+        <p>Paraguay opened its renewable energy market: Law 7599/2025 and Decree 6034/2026 set the framework, and the country’s first large-scale solar tender — Loma Plata, 140 MW — started a pipeline of projects set out in the master plan of the National Electricity Administration (ANDE). For a developer, fund or operator arriving from abroad, moving here requires a local layer of engineering, site knowledge and permitting.</p>
         <p>That is where DG comes in. We provide the base civil engineering that makes a solar park or a data center buildable: site feasibility and due diligence, drone survey, soil bearing capacity, platforms, access, earthworks and drainage. We bring in the electrical, generation and cooling specialists and translate between disciplines, so the project advances with technical certainty from the earliest stages.</p>
-        <p>We work against the country’s actual institutions — ANDE, VMME and MADES, the ERNC regime — and during construction we supervise the works, giving an owner abroad real-time technical visibility. The developer brings the capital, the MW experience and the technology; we resolve the local engineering, the site and the permitting.</p>
+        <p>We work against the country’s actual institutions — ANDE, the Vice Ministry of Mines and Energy (VMME) and the Ministry of Environment and Sustainable Development (MADES), and the ERNC regime — and during construction we supervise the works, giving an owner abroad real-time technical visibility. The developer brings the capital, the MW experience and the technology; we resolve the local engineering, the site and the permitting.</p>
       </div>
     </div>
   </FullBleedSection>
@@ -153,7 +153,7 @@ const faqs = [
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
         <p>Most sites fail on the same three things, and all three can be screened from a desk before any field money is committed:</p>
         <ul class="space-y-3 list-none pl-0">
-          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Firm power.</strong> Installed capacity at a substation is not firm capacity assignable to a private offtaker. The number that governs your schedule is <em>time-to-power</em>, not the nameplate rating — and confirming it means a formal enquiry, not a map.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Firm power.</strong> Installed capacity at a substation is not firm capacity assignable to a private offtaker. The number that governs your schedule is <em>time-to-power</em>, not the nameplate rating — and confirming it means a formal inquiry, not a map.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Water and cooling.</strong> Whether a usable source exists at a workable distance and quality — and if it does not, what dry or liquid cooling does to the footprint and the capital cost.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Redundant fiber.</strong> At least two carriers on physically diverse routes, with capacity that scales and pre-feasibility letters you can hold.</span></li>
         </ul>
@@ -175,7 +175,7 @@ const faqs = [
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
         <p>An energy or data center project in Paraguay is won and delivered with local knowledge of the ground, the regulatory framework and the ANDE and MADES processes. DG covers that layer for those arriving from outside:</p>
         <ul class="space-y-3 list-none pl-0">
-          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Territorial intelligence:</strong> site assessment, resource, constraints and flood exposure, using our own drone survey.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Site intelligence:</strong> site assessment, resource, constraints and flood exposure, using our own drone survey.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Feasibility, desk-level and technical:</strong> base and site engineering solid enough to carry an investment decision or a bid.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Regulatory framing:</strong> ERNC regime, licensing, connection with ANDE and environmental license with MADES.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Owner’s engineer:</strong> construction control on the owner’s side.</span></li>
