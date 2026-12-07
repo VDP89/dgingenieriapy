@@ -1,0 +1,267 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PageHero from '../../../components/PageHero.astro';
+import FullBleedSection from '../../../components/FullBleedSection.astro';
+import SectionHeader from '../../../components/SectionHeader.astro';
+import Button from '../../../components/Button.astro';
+import { nav } from '../../../i18n/ui';
+
+const N = nav('en');
+
+const pubDate = 'December 1, 2026';
+const readTime = '5 min read';
+
+const titulo = 'Lagoons with no outlet: the lagoon level sets the grades';
+// Titulo de pestaña/SEO: con el sufijo de marca la pagina completa debe quedar en 60 caracteres.
+const seoTitulo = 'Lagoons with no outlet: setting grades';
+const desc = 'In a low-lying neighborhood with retention lagoons and no defined outlet, the lagoon level sets the grades and the peak flow sets the inlet diameters.';
+const ogImg = 'https://dgingenieriapy.com/img/insight-lagunas-sin-salida.jpg';
+
+// JSON-LD: Article — pieza editorial citable + entity SEO
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: titulo,
+  description: desc,
+  image: ogImg,
+  author: { '@id': 'https://victordelpuerto.com/#person' },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://dgingenieriapy.com/#organization',
+    name: 'DG Ingeniería SRL',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://dgingenieriapy.com/img/dg-isotipo.png',
+    },
+  },
+  datePublished: '2026-12-01',
+  dateModified: '2026-12-01',
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': 'https://dgingenieriapy.com/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades/',
+  },
+  inLanguage: 'en',
+  articleSection: 'Land development and drainage',
+  keywords: 'subdivision drainage, retention lagoons, grading and earthworks, neighborhood grades, low-lying land, land development in Paraguay, site engineering',
+};
+
+const breadcrumbs = [
+  { name: 'Home', url: '/en/' },
+  { name: 'Insights', url: '/en/insights/' },
+  { name: titulo, url: '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades/' },
+];
+---
+
+<Base
+  title={seoTitulo}
+  description={desc}
+  ogImage={ogImg}
+  preloadImg="/img/sector-urb.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <PageHero
+    img="/img/sector-urb.jpg"
+    imgAlt="Urban development and land subdivision in Paraguay"
+    kicker="Insights · Land development"
+    title="Lagoons with no outlet:"
+    titleAccent="the lagoon level sets the grades"
+    subtitle="In a low-lying neighborhood with retention lagoons and no defined outlet, the lagoon level sets the grades of the neighborhood and the peak flow sets the diameter of the inlets."
+    height="md"
+  >
+    <Button href={N.contact} variant="primary" magnetic>Start a conversation</Button>
+    <Button href={N.urbanizaciones} variant="ghost-dark">See the service</Button>
+  </PageHero>
+
+  <!-- Meta info -->
+  <section class="border-b border-slate-dg/10 bg-cream">
+    <div class="max-w-[820px] mx-auto px-5 md:px-8 py-5 flex items-center gap-5 text-[12.5px] text-slate-dg/55 tracking-wide">
+      <span class="font-semibold uppercase tracking-[2px] text-slate-dg/70 text-[11px]">Insight #4</span>
+      <span aria-hidden="true">·</span>
+      <span>{pubDate}</span>
+      <span aria-hidden="true">·</span>
+      <span>{readTime}</span>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <p class="text-[19px] text-slate-dg leading-[1.7] font-medium">
+        Two magnitudes act on the drainage of a neighborhood: the peak flow, which sets the diameter of the inlets, and the level of the lagoon. On low-lying ground, where all runoff ends up in retention lagoons and the whole has no defined outlet, the lagoon level is the magnitude that organizes the project. The grades of the neighborhood come from that level. The peak flow still matters, but for something else: the size of the inlets.
+      </p>
+
+      <p>
+        This note explains that criterion through an ongoing project in the Chaco, a development organized in neighborhoods, in which DG is part of the project team, providing the grading and earthworks, the neighborhood drainage, the aerial survey of the area and a 3D viewer of the water level. The hydrology of the area of influence is provided by an external hydrologist, with their own report and signature. Figures from the study as of December 1, 2026.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 1. The problem: low-lying ground and lagoons that receive everything -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="1. The problem: low-lying ground and lagoons that take everything" />
+
+      <p>
+        The neighborhood sits on low-lying ground. The retention lagoons receive, by gravity, all the water from streets and lots. The group of five neighborhoods adds up to 36.0 ha of lagoons within 192.7 ha and has, for now, no defined outlet.
+      </p>
+
+      <p>
+        With that configuration, the study checked what happens with a 300 mm rainfall if the system has no outlet: the level of the lagoons rises 1.02 m. That level is the reference for setting the grades of the neighborhood.
+      </p>
+
+      <p>
+        A condition on the fill comes on top of that: it has to leave every street and every lot with a way out toward a lagoon, without concentrating water at the property line.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 2. Why the level outranks the peak flow -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="2. Why the level outranks the peak flow" />
+
+      <p>
+        The criterion that organizes the project is simple to state: all gravity drainage ends in a lagoon; the lagoon level sets the grades of the neighborhood and the peak flow sets the diameter of the inlets.
+      </p>
+
+      <p>
+        In this project, the reference is the level the lagoons reach with a 300 mm rainfall and no outlet: 1.02 m above the initial level. The grades of streets and lots are compared against that figure.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 3. How the criterion carries down to streets and lots -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="3. How the criterion carries down to streets and lots" />
+
+      <p>
+        Once the level is set, the grading has to guarantee that water reaches the lagoon without staying on the way. In this neighborhood, the grade line of each street drains without breaks toward the design outlets. The inlets run parallel to the street, on both curbs.
+      </p>
+
+      <p>
+        The neighborhood fill is 484,094 m³.
+      </p>
+
+      <p>
+        Low points at the edge drain over the outer slope through a concrete stairway with a stone apron at the toe. The outer slope varies with the free space up to the perimeter, with a maximum of 1:3.
+      </p>
+
+      <p>
+        The drawing set delivered totals 26 sheets.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 4. The bottom of the pavement structure -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="4. The bottom of the pavement structure" />
+
+      <p>
+        The lagoon level also conditions the structure of the streets. The bottom of the pavement structure is set at the greater of two values: the sustained lagoon level plus 0.60 m, or the maximum level plus 0.15 m.
+      </p>
+
+      <p>
+        It is a criterion of practice, with no standard that establishes it, to be validated by testing.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 5. The macro system: one outlet and a canal that grows in stages -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="5. The macro system: one outlet and a canal that grows in stages" />
+
+      <p>
+        What holds for one neighborhood holds for the whole. The macro system is laid out with interconnected lagoons, a single outlet with gates and a trunk canal with its final bottom from the first stage, widened as the neighborhoods advance.
+      </p>
+
+      <p>
+        The trunk canal is 2,259 m long, plus 2,135 m to the receiving watercourse. It is sized for 2 m³/s with a flow depth of 1.05 m, a 3 m bottom width, 1:1.5 side slopes and a gradient of 0.05%. For external canals and basins, the design return periods are 10 and 25 years.
+      </p>
+
+      <p>
+        With no outlet and a 300 mm rainfall, the level of the lagoons rises 1.02 m. With the outlet working, the peak is 0.10 m lower and at 43 h the level has already dropped 0.40 m from the peak.
+      </p>
+
+      <figure class="!mt-10">
+        <img
+          src="/img/insight-lagunas-masterplan.jpg"
+          alt="Illustrative axonometric view of a group of neighborhoods with interconnected retention lagoons, peninsulas with waterfront lots, a single outlet with gates and a canal to the river."
+          width="1400" height="1191" loading="lazy" decoding="async"
+          class="w-full h-auto border border-slate-dg/10 bg-cream p-3 md:p-5"
+        />
+        <figcaption class="mt-3 text-[13px] leading-[1.5] text-slate-dg/60">
+          Illustrative diagram of the macro system: interconnected lagoons, a single outlet with gates and a canal to the receiving watercourse. Not to scale.
+        </figcaption>
+      </figure>
+    </article>
+  </FullBleedSection>
+
+  <!-- 6. Seeing the water over time -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="6. Seeing the water over time" />
+
+      <p>
+        A plan view shows where the streets, inlets and lagoons are, but not how the level evolves during and after the rain. For those who manage the project, that evolution is the information that decides.
+      </p>
+
+      <p>
+        For that reason the study comes with a 3D viewer built as a single HTML file, which opens in a browser or on a phone, with no installation. It shows the terrain, the lagoons with their level over time, flow arrows by street and by lot, and the inlets with their data sheet and profile.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 7. Open conditions of the criterion -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="7. Open conditions of the criterion" />
+
+      <p>
+        The lagoon level depends on the hydrology of the area of influence, which on this project an external hydrologist provides with their own signature. The criterion for the bottom of the pavement is a criterion of practice and awaits confirmation from testing. The project is ongoing: the figures in this note correspond to the current stage of the study and may be adjusted when those definitions are closed.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 8. Site engineering for land development -->
+  <FullBleedSection bg="cream-deep" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="8. Site engineering for land development" />
+
+      <p>
+        DG works on the site engineering of land developments and subdivisions: grading and earthworks, storm drainage, internal roads, aerial survey and utility coordination, from pre-feasibility through to construction.
+      </p>
+
+      <p>
+        See the service in detail on <a href={N.urbanizaciones} class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">the Land Development page</a> and write to us if your development sits on low-lying ground or has retention lagoons.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <style>
+    /* Justify de prosa solo en el cuerpo del Insight, no en hero/CTA */
+    article p {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+  </style>
+
+  <section class="relative py-16 md:py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-slate-dg"></div>
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button href={N.contact} variant="primary" size="lg">Start a conversation</Button>
+        <Button href={N.insights} variant="ghost-dark" size="lg">More Insights</Button>
+      </div>
+    </div>
+  </section>
+
+</Base>

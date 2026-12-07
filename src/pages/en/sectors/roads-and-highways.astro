@@ -4,6 +4,7 @@ import PageHero from '../../../components/PageHero.astro';
 import FullBleedSection from '../../../components/FullBleedSection.astro';
 import SectionHeader from '../../../components/SectionHeader.astro';
 import Button from '../../../components/Button.astro';
+import ProjectCard from '../../../components/ProjectCard.astro';
 import { nav } from '../../../i18n/ui';
 
 const N = nav('en');
@@ -151,6 +152,33 @@ const serviceSchema = {
         </div>
       ))}
     </div>
+  </FullBleedSection>
+
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Reference project"
+      title="Route PY05"
+      titleAccent="— Full feasibility study"
+      class="mb-10"
+    />
+
+    <ProjectCard
+      kicker="MOPC · Paraguayan Chaco"
+      title="179 km of technical, economic and environmental feasibility"
+      description="Study for the upgrade of the Pozo Colorado – Fortín Gral. Díaz section. Geometric design, traffic study, pavement design and economic appraisal under the SNIP methodology."
+      metrics={[
+        { label: 'Client', value: 'IDB · MOPC' },
+        { label: 'Length', value: '179 km' },
+        { label: 'Scope', value: 'Full feasibility' },
+      ]}
+      img="/img/destacado-bid.jpg"
+      imgAlt="Route PY05 — Paraguayan Chaco"
+      href={N.contact}
+      ctaLabel="Discuss a similar project"
+      variant="dark"
+      imageSide="right"
+      layout="equal"
+    />
   </FullBleedSection>
 
   <FullBleedSection bg="cream" padding="md">

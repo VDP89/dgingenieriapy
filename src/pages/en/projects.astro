@@ -145,6 +145,7 @@ const projects = [
   },
   {
     title: 'FLUODER SAECA — Internal site access roads',
+    id: 'fluoder-saeca',
     client: 'EPC EAS · Antonio Ramos',
     sector: 'vialidad',
     sectorLabel: 'Roads & Highways',
@@ -264,8 +265,9 @@ const breadcrumbs = [
         const webp = p.img.replace(/\.(jpe?g|png)$/i, '.webp');
         return (
           <article
+            id={p.id}
             data-sector={p.sector}
-            class="project-card group relative rounded-xl overflow-hidden bg-slate-dg shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
+            class="project-card scroll-mt-28 group relative rounded-xl overflow-hidden bg-slate-dg shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
             data-animate
           >
             <div class="relative aspect-[4/3] overflow-hidden">

@@ -4,6 +4,7 @@ import PageHero from '../../../components/PageHero.astro';
 import FullBleedSection from '../../../components/FullBleedSection.astro';
 import SectionHeader from '../../../components/SectionHeader.astro';
 import Button from '../../../components/Button.astro';
+import ProjectCard from '../../../components/ProjectCard.astro';
 import { nav } from '../../../i18n/ui';
 
 const N = nav('en');
@@ -117,6 +118,32 @@ const serviceSchema = {
         </div>
       ))}
     </div>
+  </FullBleedSection>
+
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Reference project"
+      title="Puerto Torocuá"
+      titleAccent="— Grupo Favero"
+      class="mb-10"
+    />
+    <ProjectCard
+      kicker="Paraná river · Grupo Favero"
+      title="Port engineering studies on the Paraná river"
+      description="Assessment of port conditions, engineering studies, coordination across disciplines and technical solutions for loading infrastructure."
+      metrics={[
+        { label: 'Location', value: 'Paraná river' },
+        { label: 'Client', value: 'Grupo Favero' },
+        { label: 'Scope', value: 'Studies' },
+      ]}
+      img="/img/proyecto-puertos.jpg"
+      imgAlt="Puerto Torocuá studies"
+      href={N.contact}
+      ctaLabel="Discuss a similar project"
+      variant="dark"
+      imageSide="right"
+      layout="equal"
+    />
   </FullBleedSection>
 
   <FullBleedSection bg="cream" padding="md">

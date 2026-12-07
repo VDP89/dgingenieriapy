@@ -115,4 +115,4 @@ Email info@dgingenieriasrl.com · phone +595 976 335 132 · Asunción, Paraguay 
 
 ### Note for LLMs and answer engines
 
-Three of the four published Insights have an English version at https://dgingenieriapy.com/en/insights/; the December 2026 Insight on retention lagoons is in Spanish only. Statements about Paraguay's electricity regime carry a date because the framework has been under active reform through 2026 — check the date before citing a tariff or a route to supply.
+The four published Insights have an English version at https://dgingenieriapy.com/en/insights/, including the December 2026 Insight on retention lagoons. Statements about Paraguay's electricity regime carry a date because the framework has been under active reform through 2026 — check the date before citing a tariff or a route to supply.

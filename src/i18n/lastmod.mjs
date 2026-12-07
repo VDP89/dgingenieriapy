@@ -18,6 +18,7 @@ export const lastmod = {
   '/en/contact': '2026-12-07',
   '/en/insights': '2026-12-07',
   '/en/insights/construction-supervision-with-real-visibility': '2026-12-07',
+  '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades': '2026-12-07',
   '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you': '2026-12-07',
   '/en/insights/reducing-risk-when-preparing-a-bid': '2026-12-07',
   '/en/projects': '2026-12-07',
