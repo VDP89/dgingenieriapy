@@ -4,6 +4,7 @@ import PageHero from '../../../components/PageHero.astro';
 import FullBleedSection from '../../../components/FullBleedSection.astro';
 import SectionHeader from '../../../components/SectionHeader.astro';
 import Button from '../../../components/Button.astro';
+import ProjectCard from '../../../components/ProjectCard.astro';
 import { nav } from '../../../i18n/ui';
 
 const N = nav('en');
@@ -14,21 +15,21 @@ const capabilities = [
   { title: 'Topographic survey', desc: 'Photogrammetric and conventional techniques, producing the precision base mapping that lets an alignment be optimized.', icon: 'topo' },
   { title: 'Pavement structural analysis', desc: 'Load capacity verification, improvement alternatives and sizing on technical and economic criteria.', icon: 'layers' },
   { title: 'Road hydraulics and drainage', desc: 'Reconciled with the relief and the local context, with critical sections verified through specific modeling.', icon: 'water' },
-  { title: 'Feasibility and SNIP', desc: 'Technical, economic and environmental feasibility documentation under SNIP, Paraguay’s public-investment methodology, for multilateral programmes.', icon: 'docs' },
+  { title: 'Feasibility and SNIP', desc: 'Technical, economic and environmental feasibility documentation under SNIP, Paraguay’s public-investment methodology, for multilateral programs.', icon: 'docs' },
   { title: 'Audit and design review', desc: 'Verification of regulatory compliance and design consistency, and review of budgets and technical specifications.', icon: 'audit' },
 ];
 
 const experience = [
   { label: 'National highways', detail: 'Design and supervision on MOPC works' },
-  { label: 'IDB and CAF programmes', detail: 'Direct contractor to multilateral institutions' },
-  { label: 'CREMA and CCOMA programmes', detail: 'Performance-based road maintenance and conservation' },
+  { label: 'IDB and CAF programs', detail: 'Direct contractor to multilateral institutions' },
+  { label: 'CREMA and CCOMA programs', detail: 'Performance-based road maintenance and conservation' },
   { label: 'Departmental roads', detail: 'Support to regional and municipal governments' },
 ];
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Sectors', url: '/en/sectors' },
-  { name: 'Roads & Highways', url: '/en/sectors/roads-and-highways' },
+  { name: 'Sectors', url: '/en/sectors/' },
+  { name: 'Roads & Highways', url: '/en/sectors/roads-and-highways/' },
 ];
 
 const serviceSchema = {
@@ -59,7 +60,7 @@ const serviceSchema = {
 
 <Base
   title="Highway and road design in Paraguay"
-  description="Highway and road design in Paraguay: feasibility studies, detailed design, technical audit, traffic studies and drainage. IDB and CAF programmes, MOPC, CREMA and CCOMA."
+  description="Highway and road design in Paraguay: feasibility, detailed design, technical audit, traffic studies and drainage. IDB and CAF programs, MOPC, CREMA, CCOMA."
   preloadImg="/img/sector-vial.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -85,8 +86,8 @@ const serviceSchema = {
       <div class="lg:col-span-5">
         <SectionHeader
           kicker="Approach"
-          title="Highway and road"
-          titleAccent="design"
+          title="Road projects"
+          titleAccent="end to end"
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
@@ -101,7 +102,7 @@ const serviceSchema = {
     <SectionHeader
       kicker="Capabilities"
       title="What we do"
-      lead="Highway and road design in Paraguay: feasibility studies, detailed design, technical audit, traffic studies and drainage. IDB and CAF programmes, MOPC, CREMA and CCOMA."
+      lead="Highway and road design in Paraguay: feasibility studies, detailed design, technical audit, traffic studies and drainage. IDB and CAF programs and works for the Ministry of Public Works and Communications (MOPC), including CREMA rehabilitation and maintenance contracts and CCOMA programs."
       align="center"
       class="mb-14"
     />
@@ -153,11 +154,38 @@ const serviceSchema = {
     </div>
   </FullBleedSection>
 
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Reference project"
+      title="Route PY05"
+      titleAccent="— Full feasibility study"
+      class="mb-10"
+    />
+
+    <ProjectCard
+      kicker="MOPC · Paraguayan Chaco"
+      title="179 km of technical, economic and environmental feasibility"
+      description="Study for the upgrade of the Pozo Colorado – Fortín Gral. Díaz section. Geometric design, traffic study, pavement design and economic appraisal under the SNIP methodology."
+      metrics={[
+        { label: 'Client', value: 'IDB · MOPC' },
+        { label: 'Length', value: '179 km' },
+        { label: 'Scope', value: 'Full feasibility' },
+      ]}
+      img="/img/destacado-bid.jpg"
+      imgAlt="Route PY05 — Paraguayan Chaco"
+      href={N.contact}
+      ctaLabel="Discuss a similar project"
+      variant="dark"
+      imageSide="right"
+      layout="equal"
+    />
+  </FullBleedSection>
+
   <FullBleedSection bg="cream" padding="md">
     <SectionHeader
       kicker="Experience"
       title="Experience"
-      lead="Highway projects for national agencies and multilateral programmes."
+      lead="Highway projects for national agencies and multilateral programs."
       align="center"
       class="mb-14"
     />

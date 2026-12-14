@@ -15,16 +15,42 @@ const N = nav('en');
 const projects = [
   {
     title: 'Route PY05 — Full feasibility study',
-    client: 'MOPC · IDB',
+    client: 'IDB · MOPC',
     sector: 'vialidad',
     sectorLabel: 'Roads & Highways',
     location: 'Chaco, Paraguay',
-    year: '2023–2024',
+    year: '2021–2022',
     metric: '179 km',
     metricLabel: 'Section assessed',
     desc: 'Highway geometry, traffic study, pavement design and economic appraisal under SNIP, Paraguay’s public-investment methodology.',
     img: '/img/destacado-bid.jpg',
     featured: true,
+  },
+  {
+    title: 'Route PY12 — Updated studies and tender documents',
+    client: 'IDB · MOPC',
+    sector: 'vialidad',
+    sectorLabel: 'Roads & Highways',
+    location: 'Chacoí – General Bruguez, Presidente Hayes',
+    year: '2022',
+    metric: '142 km',
+    metricLabel: 'Section',
+    desc: 'Updated studies for the paving works: geometric and pavement design, hydraulic and structural verification of three bridges, intersections, quantities and technical specifications.',
+    img: '/img/sector-vial.jpg',
+    featured: false,
+  },
+  {
+    title: 'Route PY22 and ACEPAR access roads — Design review and final design',
+    client: 'IDB · MOPC',
+    sector: 'vialidad',
+    sectorLabel: 'Roads & Highways',
+    location: 'San Pedro and Canindeyú',
+    year: '2020–2021',
+    metric: '80 km',
+    metricLabel: 'Section reviewed',
+    desc: 'Review and adaptation of the Route PY22 final designs with geometric redesign of critical sections, and final design of two access roads to the ACEPAR steel plant (14.5 km).',
+    img: '/img/sector-pav.jpg',
+    featured: false,
   },
   {
     title: 'Puerto Torocuá — Engineering studies',
@@ -40,16 +66,68 @@ const projects = [
     featured: true,
   },
   {
-    title: 'RIALTO subdivision — Detailed design',
-    client: 'A2 · Incovial SA',
+    title: 'Rialto residential development — Earthworks and roads',
+    client: 'In collaboration with A2 S.A. and Incovial S.A.',
     sector: 'urbanizaciones',
     sectorLabel: 'Land Development',
-    location: 'Paraguay',
-    year: '2026',
-    metric: 'Detailed design',
-    metricLabel: 'Scope',
-    desc: 'Detailed design of an urban subdivision: internal roads, platforms, earthworks and utility coordination.',
+    location: 'Chacoí, Presidente Hayes',
+    year: '2025–2026',
+    metric: '104 ha',
+    metricLabel: 'Intervention area',
+    desc: 'Engineering of the earthworks and road design, and audit of earthworks against construction progress.',
     img: '/img/sector-urb.jpg',
+    featured: false,
+  },
+  {
+    title: 'Aguas Claras residential development — Earthworks, roads and culverts',
+    client: 'Riomonte Bienes Raíces; in collaboration with A2 S.A., Incovial S.A. and Noroda S.A.',
+    sector: 'urbanizaciones',
+    sectorLabel: 'Land Development',
+    location: 'Coratei, Ayolas, Misiones',
+    year: '2025–2026',
+    metric: '52 ha',
+    metricLabel: 'Site area',
+    desc: 'Earthworks and road design, hydrological, hydraulic and structural design of the culverts, and drone-based audit of earthworks during construction.',
+    img: '/img/proyecto-dron.jpg',
+    featured: false,
+  },
+  {
+    title: 'Interlagos residential development — Stage 1',
+    client: 'In collaboration with A2 S.A. and Incovial S.A.',
+    sector: 'urbanizaciones',
+    sectorLabel: 'Land Development',
+    location: 'Villa Hayes, Presidente Hayes',
+    year: '2025',
+    metric: '40 ha',
+    metricLabel: 'Stage 1',
+    desc: 'Earthworks and road design for Stage 1 of an 87 ha masterplan.',
+    img: '/img/sector-urb.jpg',
+    featured: false,
+  },
+  {
+    title: 'Industrial park and data center — Feasibility and project management',
+    client: 'Private investor group',
+    sector: 'solar',
+    sectorLabel: 'Solar & Data Centers',
+    location: 'Alto Paraná, Paraguay',
+    year: '2026',
+    metric: '200 MW',
+    metricLabel: 'Planned demand',
+    desc: 'Pre-feasibility and technical feasibility, strategic advisory, power procurement and project management. Ongoing.',
+    img: '/img/sector-plantas.jpg',
+    featured: false,
+  },
+  {
+    title: 'Solar generation — Feasibility and project management',
+    client: 'Private investor group',
+    sector: 'solar',
+    sectorLabel: 'Solar & Data Centers',
+    location: 'Chaco, Paraguay',
+    year: '2026',
+    metric: '140 MW',
+    metricLabel: 'Capacity',
+    desc: 'Pre-feasibility and technical feasibility, strategic advisory and project management. Ongoing.',
+    img: '/img/sector-solar.jpg',
     featured: false,
   },
   {
@@ -67,6 +145,7 @@ const projects = [
   },
   {
     title: 'FLUODER SAECA — Internal site access roads',
+    id: 'fluoder-saeca',
     client: 'EPC EAS · Antonio Ramos',
     sector: 'vialidad',
     sectorLabel: 'Roads & Highways',
@@ -134,7 +213,7 @@ const filters = [
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Projects', url: '/en/projects' },
+  { name: 'Projects', url: '/en/projects/' },
 ];
 ---
 
@@ -186,8 +265,9 @@ const breadcrumbs = [
         const webp = p.img.replace(/\.(jpe?g|png)$/i, '.webp');
         return (
           <article
+            id={p.id}
             data-sector={p.sector}
-            class="project-card group relative rounded-xl overflow-hidden bg-slate-dg shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
+            class="project-card scroll-mt-28 group relative rounded-xl overflow-hidden bg-slate-dg shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
             data-animate
           >
             <div class="relative aspect-[4/3] overflow-hidden">

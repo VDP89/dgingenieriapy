@@ -16,12 +16,12 @@ const capacidades = [
 
 const experiencia = [
   { label: 'Proyectos agroindustriales', detail: 'Infraestructura de soporte para operaciones del agro' },
-  { label: 'Diseño y fiscalización combinados', detail: 'Servicio integral desde el diseño hasta el control de obra' },
+  { label: 'Diseño y fiscalización combinados', detail: 'Servicio desde el diseño hasta el control de obra' },
 ];
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Plantas Industriales', url: '/sectores/plantas-industriales' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Plantas Industriales', url: '/sectores/plantas-industriales/' },
 ];
 
 ---
@@ -39,11 +39,11 @@ const breadcrumbs = [
     kicker="Sectores · Industria"
     title="Infraestructura"
     titleAccent="para operaciones industriales"
-    subtitle="Plataformas, accesos, movimiento de suelos y fiscalización para plantas industriales y agroindustriales. Servicio integral desde el diseño hasta la ejecución."
+    subtitle="Plataformas, accesos, movimiento de suelos y fiscalización para plantas industriales y agroindustriales. Servicio desde el diseño hasta el control de obra."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar proyecto</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -110,6 +110,7 @@ const breadcrumbs = [
         </div>
       ))}
     </div>
+    <p class="text-center text-[14px] text-slate-dg/70 mt-8">Caso publicado: <a href="/proyectos/#fluoder-saeca" class="text-arena font-semibold underline decoration-arena/30 hover:decoration-arena underline-offset-4 transition-colors">FLUODER SAECA, accesos viales internos de una planta industrial en Villeta</a> (EPC EAS · Antonio Ramos, 2026).</p>
   </FullBleedSection>
 
   <section class="relative py-20 md:py-28 overflow-hidden">
@@ -119,8 +120,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Tiene una planta o acceso industrial?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[520px] mx-auto">Plataformas, movimiento de suelos, accesos o pavimentos industriales. Hablemos sobre las obras civiles que hacen posible la operación.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

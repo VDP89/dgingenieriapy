@@ -1,0 +1,48 @@
+/**
+ * Fecha de la ultima modificacion de contenido de cada pagina (formato ISO), para el
+ * `lastmod` del sitemap. Se actualiza al editar el contenido de una pagina; una pagina
+ * nueva entra con su fecha de alta. `scripts/check-i18n-routes.mjs` exige una entrada por
+ * cada ruta del mapa, de modo que no queda ninguna sin fecha.
+ */
+export const lastmod = {
+  '/': '2026-12-07',
+  '/blog': '2026-12-15',
+  '/blog/energia-paraguay-lo-que-la-tarifa-no-dice': '2026-12-07',
+  '/blog/fiscalizacion-con-visibilidad': '2026-12-07',
+  '/blog/lagunas-sin-salida-el-nivel-fija-las-cotas': '2026-12-07',
+  '/blog/reducir-riesgo-al-preparar-una-licitacion': '2026-12-07',
+  '/contacto': '2026-12-07',
+  '/en/': '2026-12-07',
+  '/en/about': '2026-12-07',
+  '/en/ai-solutions': '2026-12-07',
+  '/en/contact': '2026-12-07',
+  '/en/insights': '2026-12-07',
+  '/en/insights/construction-supervision-with-real-visibility': '2026-12-07',
+  '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades': '2026-12-07',
+  '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you': '2026-12-07',
+  '/en/insights/reducing-risk-when-preparing-a-bid': '2026-12-07',
+  '/en/projects': '2026-12-07',
+  '/en/sectors': '2026-12-07',
+  '/en/sectors/aerial-survey-and-terrain-modelling': '2026-12-07',
+  '/en/sectors/airports-and-runways': '2026-12-07',
+  '/en/sectors/industrial-plants': '2026-12-07',
+  '/en/sectors/land-development': '2026-12-07',
+  '/en/sectors/pavement-engineering': '2026-12-07',
+  '/en/sectors/ports-and-waterways': '2026-12-07',
+  '/en/sectors/residential-development': '2026-12-07',
+  '/en/sectors/roads-and-highways': '2026-12-07',
+  '/en/sectors/solar-and-data-centers': '2026-12-07',
+  '/nosotros': '2026-12-07',
+  '/proyectos': '2026-12-07',
+  '/sectores': '2026-12-07',
+  '/sectores/aeropuertos': '2026-12-07',
+  '/sectores/edificacion-residencial': '2026-12-07',
+  '/sectores/pavimentos': '2026-12-07',
+  '/sectores/plantas-industriales': '2026-12-07',
+  '/sectores/puertos': '2026-12-07',
+  '/sectores/relevamiento-aereo': '2026-12-07',
+  '/sectores/solar': '2026-12-07',
+  '/sectores/urbanizaciones': '2026-12-07',
+  '/sectores/vialidad': '2026-12-07',
+  '/soluciones-ia': '2026-12-07',
+};

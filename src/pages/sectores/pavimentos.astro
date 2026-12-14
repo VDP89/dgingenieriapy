@@ -11,7 +11,7 @@ const capacidades = [
   { title: 'Deflectometría', desc: 'Evaluación estructural mediante ensayos no destructivos. Cálculo de módulos efectivos por capa y diagnóstico del estado real.', icon: 'wave' },
   { title: 'Refuerzos y rehabilitación', desc: 'Sobrecapas, reciclado en frío, fresado y reemplazo selectivo. Inventario de daños con clasificación y cuantificación.', icon: 'tool' },
   { title: 'Pavimentos industriales', desc: 'Diseño para cargas puntuales y concentradas propias de operaciones industriales: playones, accesos pesados, plataformas logísticas.', icon: 'factory' },
-  { title: 'Bajo volumen de tránsito', desc: 'Soluciones para caminos rurales y secundarios: empedrados, adoquines, tratamientos bituminosos y macadan de penetración.', icon: 'road' },
+  { title: 'Bajo volumen de tránsito', desc: 'Soluciones para caminos rurales y secundarios: empedrados, adoquines, tratamientos bituminosos y macadán de penetración.', icon: 'road' },
 ];
 
 const experiencia = [
@@ -22,14 +22,14 @@ const experiencia = [
 ];
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Pavimentos', url: '/sectores/pavimentos' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Pavimentos', url: '/sectores/pavimentos/' },
 ];
 
 ---
 
 <Base
-  title="Pavimentos rígidos, flexibles y rehabilitación"
+  title="Evaluación y diseño de pavimentos"
   description="Diseño y evaluación de pavimentos rígidos y flexibles en Paraguay. AASHTO 93, MEPDG, deflectometría y rehabilitación. Más de 25 proyectos."
   preloadImg="/img/sector-pav.webp"
   breadcrumbs={breadcrumbs}
@@ -44,8 +44,8 @@ const breadcrumbs = [
     subtitle="Deflectometría, AASHTO y MEPDG para todos los tipos de pavimento: flexibles, rígidos, empedrados, adoquines e industriales."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar proyecto</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -121,8 +121,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Tiene un proyecto de pavimentos?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[520px] mx-auto">Diseño, evaluación, refuerzo o fiscalización. Hablemos sobre cómo abordar el pavimento del proyecto.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

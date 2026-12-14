@@ -78,14 +78,14 @@ const es: HomeContent = {
       { img: '/img/sector-puertos.jpg', kicker: 'Puertos y fluvial', title: 'Coordinación técnica', accent: 'sobre el río Paraná', subtitle: 'Análisis de situaciones portuarias, estudios de ingeniería y soluciones para infraestructura de embarque.' },
       { img: '/img/sector-plantas.jpg', kicker: 'Plantas industriales', title: 'Ingeniería de sitio', accent: 'para operación real', subtitle: 'Diseño de plataformas, movimiento de suelos, accesos y fiscalización de obra industrial.' },
       { img: '/img/sector-urb.jpg', kicker: 'Urbanizaciones', title: 'Nivelación y servicios', accent: 'que habilitan el proyecto', subtitle: 'Diseño de plataformas, vialidad interna y servicios para el desarrollo de nuevas áreas urbanas.' },
-      { img: '/img/destacado-bid.jpg', kicker: 'Proyecto destacado · MOPC', title: 'Factibilidad integral', accent: 'en 179 km de Chaco', subtitle: 'Diseño geométrico, estudio de tránsito, pavimentos y evaluación económica bajo metodología SNIP en la Ruta PY05.' },
+      { img: '/img/destacado-bid.jpg', kicker: 'Proyecto destacado · BID para el MOPC', title: 'Factibilidad integral', accent: 'en 179 km de Chaco', subtitle: 'Diseño geométrico, estudio de tránsito, pavimentos y evaluación económica bajo metodología SNIP en la Ruta PY05.' },
     ],
     ctaPrimary: 'Realizar consulta',
     ctaSecondary: 'Explorar sectores',
     dotLabel: (i) => `Ir a slide ${i + 1}`,
   },
   stats: [
-    { value: '10+', label: 'Años de trayectoria' },
+    { value: '10+', label: 'Años de experiencia' },
     { value: '9', label: 'Áreas de especialización' },
     { value: 'BID · MOPC · CAF', label: 'Organismos contratantes' },
   ],
@@ -165,18 +165,18 @@ const es: HomeContent = {
 const en: HomeContent = {
   hero: {
     slides: [
-      { img: '/img/sector-solar.jpg', kicker: 'Solar & data centers', title: 'Find out if the site works', accent: 'before you commit', subtitle: 'Power, water and permitting are what decide an energy-intensive site in Paraguay — not the hectares. We assess all three from the desk, and tell you what the timeline really looks like.' },
+      { img: '/img/destacado-bid.jpg', kicker: 'Featured project · IDB, for Paraguay’s MOPC', title: 'Full feasibility study', accent: 'across 179 km of Chaco', subtitle: 'Highway geometry, traffic study, pavement design and economic appraisal for Route PY05, delivered under Paraguay’s national public-investment methodology.' },
+      { img: '/img/sector-solar.jpg', kicker: 'Solar & data centers', title: 'Find out if the site works', accent: 'before you commit', subtitle: 'Power, water and permitting decide an energy-intensive site in Paraguay. We assess all three from the desk, and tell you what the timeline really looks like.' },
       { img: '/img/sector-relevamiento.jpg', kicker: 'Aerial survey & terrain modeling', title: 'Ground truth', accent: 'you can audit', subtitle: 'Our own survey drones produce digital terrain models, orthomosaics and point clouds tied to Paraguay’s National Geodetic Network — so the numbers hold up when someone checks them.' },
       { img: '/img/sector-urb.jpg', kicker: 'Land development', title: 'From raw land', accent: 'to a buildable site', subtitle: 'Site feasibility, earthworks and platforms, internal roads, utilities and municipal approvals. The engineering that turns land into something you can build on.' },
       { img: '/img/sector-plantas.jpg', kicker: 'Industrial plants', title: 'Site engineering', accent: 'for real operations', subtitle: 'Platforms, earthworks, heavy-transport access and construction supervision for industrial facilities.' },
-      { img: '/img/destacado-bid.jpg', kicker: 'Featured project · Paraguay MOPC', title: 'Full feasibility study', accent: 'across 179 km of Chaco', subtitle: 'Highway geometry, traffic study, pavement design and economic appraisal for Route PY05, delivered under Paraguay’s national public-investment methodology.' },
     ],
     ctaPrimary: 'Start a conversation',
     ctaSecondary: 'Explore sectors',
     dotLabel: (i) => `Go to slide ${i + 1}`,
   },
   stats: [
-    { value: '10+', label: 'Years in practice' },
+    { value: '10+', label: 'Years of experience' },
     { value: '9', label: 'Areas of specialization' },
     { value: 'IDB · MOPC · CAF', label: 'Contracting institutions' },
   ],

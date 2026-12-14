@@ -18,13 +18,13 @@ const capacidades = [
 const experiencia = [
   { label: 'Urbanización Rialto', detail: 'Colaboración en vialidad y movimiento de suelos' },
   { label: 'Urbanización Interlagos', detail: 'Colaboración en vialidad y movimiento de suelos' },
-  { label: 'Aguas Claras', detail: 'Colaboración en vialidad y movimiento de suelos; hoy, auditoría y verificación de volúmenes en obra' },
+  { label: 'Aguas Claras', detail: 'Colaboración en vialidad y movimiento de suelos; alcantarillas y auditoría de volúmenes en obra, 2026' },
 ];
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Urbanizaciones', url: '/sectores/urbanizaciones' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Urbanizaciones', url: '/sectores/urbanizaciones/' },
 ];
 
 // JSON-LD: Service — socio de ingeniería para desarrolladores de suelo urbano
@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: '¿Por qué conviene resolver la ingeniería de sitio antes de lanzar el loteamiento?',
-    a: 'Porque una urbanización mal coordinada se paga dos veces: redes que se cruzan, plataformas que no drenan, movimientos de suelo sobredimensionados y lotes que se venden antes de estar habilitados. Una ingeniería de sitio resuelta por adelantado optimiza el movimiento de suelos para bajar costos de transporte y disposición, integra todas las especialidades en un único diseño coherente, y le da al desarrollador certeza sobre qué lote está realmente servido y en condiciones de venderse. El resultado es menos costo, menos retrabajo y un producto inmobiliario listo para edificar.',
+    a: 'Porque una urbanización mal coordinada se paga dos veces: redes que se cruzan, plataformas que no drenan, movimientos de suelo sobredimensionados y lotes que se venden antes de estar habilitados. Una ingeniería de sitio resuelta por adelantado optimiza el movimiento de suelos para bajar costos de transporte y disposición, integra todas las especialidades en un único diseño coherente, y le da al desarrollador certeza sobre qué lote está realmente servido y en condiciones de venderse. El objetivo es reducir costo y retrabajo y entregar un producto inmobiliario listo para edificar.',
   },
   {
     q: '¿Qué obras de ingeniería requiere un desarrollo urbano?',
@@ -77,8 +77,8 @@ const faqs = [
 ---
 
 <Base
-  title="Socio de ingeniería para urbanizaciones y loteamientos"
-  description="Socio de ingeniería en Paraguay para desarrolladores de urbanizaciones y loteamientos: prefactibilidad técnica y económica, proyecto, vialidad, redes, habilitación, gerenciamiento y fiscalización de obra. Experiencia en Rialto, Interlagos y Aguas Claras."
+  title="Ingeniería para urbanizaciones y loteos"
+  description="Socio de ingeniería en Paraguay para desarrolladores de urbanizaciones y loteamientos: prefactibilidad, proyecto, vialidad, redes, habilitación y fiscalización."
   preloadImg="/img/sector-urb.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -95,8 +95,8 @@ const faqs = [
     subtitle="De la tierra cruda al lote servido y vendible: ingeniería de sitio, vialidad, redes y habilitación para quien desarrolla suelo en Paraguay."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar proyecto</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -196,8 +196,8 @@ const faqs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Desarrolla una urbanización o un loteamiento?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Busque un socio de ingeniería para la prefactibilidad de sitio, la vialidad y las redes, la habilitación o la fiscalización de obra. Hablemos sobre cómo dar coherencia técnica al desarrollo.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

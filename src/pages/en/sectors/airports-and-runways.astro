@@ -9,25 +9,25 @@ import { nav } from '../../../i18n/ui';
 const N = nav('en');
 
 const capabilities = [
-  { title: 'Aircraft pavements', desc: 'The FAA’s FAARFIELD methodology for runways and taxiways, accounting for landing-gear loading and tyre contact pressures.', icon: 'plane' },
+  { title: 'Aircraft pavements', desc: 'The FAA’s FAARFIELD methodology for runways and taxiways, accounting for landing-gear loading and tire contact pressures.', icon: 'plane' },
   { title: 'Aprons and taxiways', desc: 'Design combining aeronautical criteria with operational safety: clearances, maneuvering capability, ICAO marking and signage.', icon: 'grid' },
   { title: 'Private runways', desc: 'Complete engineering for private airstrips: survey, geometric design, pavement and drainage.', icon: 'runway' },
   { title: 'Private hangars', desc: 'Load analysis to applicable building standards, with structural sizing and foundations suited to the airside environment.', icon: 'hangar' },
-  { title: 'Airside drainage', desc: 'Sub-drainage systems that hold bearing capacity through operations — the difference between a runway that stays open and one that does not.', icon: 'water' },
+  { title: 'Airside drainage', desc: 'Sub-drainage systems that hold bearing capacity through operations, which is critical to service continuity.', icon: 'water' },
   { title: 'DINAC and ICAO framework', desc: 'Support through approval procedures, technical documentation, validation testing and compliance audits.', icon: 'docs' },
 ];
 
 const experience = [
-  { label: 'Silvio Pettirossi International Airport', detail: 'Aircraft pavements' },
+  { label: 'Silvio Pettirossi International Airport', detail: 'Aircraft pavements, technical director’s experience' },
   { label: 'Private runways', detail: 'Complete design and site engineering' },
-  { label: 'Private hangars', detail: 'Structure and specialized foundations' },
-  { label: 'DINAC regulations', detail: 'Approval of works and installations' },
+  { label: 'Private Gulfstream G650 hangar', detail: 'Airside: taxiway, apron and rigid pavement' },
+  { label: 'DINAC regulations', detail: 'Airside layout of the G650 hangar approved by DINAC (2026)' },
 ];
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Sectors', url: '/en/sectors' },
-  { name: 'Airports, Hangars & Runways', url: '/en/sectors/airports-and-runways' },
+  { name: 'Sectors', url: '/en/sectors/' },
+  { name: 'Airports, Hangars & Runways', url: '/en/sectors/airports-and-runways/' },
 ];
 
 const serviceSchema = {
@@ -57,7 +57,7 @@ const serviceSchema = {
 ---
 
 <Base
-  title="Airport, hangar and runway engineering in Paraguay"
+  title="Airport, hangar and runway engineering"
   description="Airside infrastructure engineering in Paraguay: runways, taxiways, aprons and hangars under ICAO and DINAC regulations, with FAARFIELD pavement methodology."
   preloadImg="/img/sector-aero.webp"
   breadcrumbs={breadcrumbs}
@@ -84,8 +84,8 @@ const serviceSchema = {
       <div class="lg:col-span-5">
         <SectionHeader
           kicker="Approach"
-          title="Airside"
-          titleAccent="infrastructure"
+          title="Engineering under"
+          titleAccent="international standards"
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
@@ -126,7 +126,7 @@ const serviceSchema = {
     <SectionHeader
       kicker="Experience"
       title="Experience"
-      lead="Airside works and private aviation infrastructure."
+      lead="Aircraft pavements at Silvio Pettirossi International Airport and airside engineering for a private hangar with its layout approved by DINAC."
       align="center"
       class="mb-14"
     />

@@ -9,7 +9,9 @@ const pubDate = '15 de diciembre de 2026';
 const readTime = '5 min de lectura';
 
 const titulo = "Qué dice y qué no dice el GSD de un relevamiento con dron";
-const desc = "El GSD expresa el tamaño de píxel de un relevamiento con dron, no su exactitud. Qué cifras del procesamiento miden qué cosa y qué hace falta para declarar exactitud vertical, a partir de un relevamiento de un corredor vial.";
+const desc = "El GSD es el tamaño de píxel de un relevamiento con dron. La exactitud vertical se declara con al menos 30 puntos de control independientes.";
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'Qué dice el GSD de un relevamiento con dron';
 const ogImg = 'https://dgingenieriapy.com/img/insight-gsd-dron.jpg';
 
 // JSON-LD: Article — pieza editorial citable + entity SEO
@@ -42,13 +44,13 @@ const articleSchema = {
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Insights', url: '/blog' },
-  { name: titulo, url: '/blog/que-dice-el-gsd-de-un-relevamiento-con-dron' },
+  { name: 'Insights', url: '/blog/' },
+  { name: titulo, url: '/blog/que-dice-el-gsd-de-un-relevamiento-con-dron/' },
 ];
 ---
 
 <Base
-  title={titulo}
+  title={seoTitulo}
   description={desc}
   ogImage={ogImg}
   preloadImg="/img/sector-relevamiento.webp"
@@ -64,11 +66,11 @@ const breadcrumbs = [
     kicker="Insights · Relevamiento aéreo"
     title="Qué dice y qué no dice el GSD"
     titleAccent="de un relevamiento con dron"
-    subtitle="El GSD expresa el tamaño de píxel de un relevamiento con dron, no su exactitud. Qué cifras del procesamiento miden qué cosa y qué hace falta para declarar exactitud vertical."
+    subtitle="El GSD es el tamaño de píxel de un relevamiento con dron. Qué cifras del procesamiento miden qué cosa y qué hace falta para declarar exactitud vertical."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Realizar consulta</Button>
-    <Button href="/sectores/relevamiento-aereo" variant="ghost-dark">Ver el servicio</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Realizar consulta</Button>
+    <Button href="/sectores/relevamiento-aereo/" variant="ghost-dark">Ver el servicio</Button>
   </PageHero>
 
   <!-- Meta info -->
@@ -248,7 +250,7 @@ const breadcrumbs = [
       </p>
 
       <p>
-        Conocé el detalle del servicio en <a href="/sectores/relevamiento-aereo" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">la página de Relevamiento aéreo</a> y escribinos si tu proyecto necesita una base cartográfica.
+        Consulte el detalle del servicio en <a href="/sectores/relevamiento-aereo/" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">la página de Relevamiento aéreo</a> y escríbanos si su proyecto necesita una base cartográfica.
       </p>
     </article>
   </FullBleedSection>
@@ -267,8 +269,8 @@ const breadcrumbs = [
     <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
     <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/blog" variant="ghost-dark" size="lg">Ver más Insights</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/blog/" variant="ghost-dark" size="lg">Ver más Insights</Button>
       </div>
     </div>
   </section>

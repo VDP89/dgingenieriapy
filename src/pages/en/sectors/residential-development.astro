@@ -11,36 +11,36 @@ const N = nav('en');
 
 const capabilities = [
   { title: 'Concept and detailed design', desc: 'Concept design and detailed design with architecture, structure and services coordinated — ready to tender and to build.', icon: 'docs' },
-  { title: 'Project management', desc: 'The project run end to end: program, budget by trade, contractors and technical decisions, against an auditable baseline.', icon: 'chart' },
+  { title: 'Project management', desc: 'The project run end to end: schedule, budget by trade, contractors and technical decisions, against an auditable baseline.', icon: 'chart' },
   { title: 'Construction and site direction', desc: 'Construction direction with contractor coordination and on-site quality control, without the investor having to build a site organization of their own.', icon: 'build' },
-  { title: 'Supervision and earned value', desc: 'Independent technical control with S-curve, earned value (SPI and CPI) and early detection of schedule and cost deviations.', icon: 'eye' },
-  { title: 'Coordination across disciplines', desc: 'Architecture, structure, plumbing and electrical brought together, to avoid technical noise and rework on site.', icon: 'network' },
+  { title: 'Supervision and earned value', desc: 'Technical control on the owner’s side, with S-curve, earned value (SPI and CPI) and early detection of schedule and cost deviations.', icon: 'eye' },
+  { title: 'Coordination across disciplines', desc: 'Architecture, structure, plumbing and electrical brought together, to avoid design clashes and rework on site.', icon: 'network' },
   { title: 'Visibility for the investor', desc: 'Physical and financial progress in real time, reporting differentiated by stakeholder, and early warnings with technical backing.', icon: 'alert' },
 ];
 
 const faqs = [
   {
     q: 'What does the technical arm of a residential development do?',
-    a: 'It resolves the entire delivery of a residential development for whoever puts up the land and the capital. DG Ingeniería acts as that technical arm: it develops the concept and the detailed design, manages the project, directs construction by coordinating the contractors, and supervises it against earned value. The developer or investor brings the land, the capital and the commercial vision; the engineering, the decisions on site and the control of what gets built are ours.',
+    a: 'It resolves the entire delivery of a residential development for whoever puts up the land and the capital. DG Ingeniería acts as that technical arm: it develops the concept and the detailed design, manages the project, directs construction by coordinating the contractors, and supervises it against earned value. The developer or investor brings the land, the capital and the commercial vision; DG is the single technical party accountable for the execution, from the first drawing to the handover of units, without the investor having to build a site organization of their own. Where the developer needs only a part, DG takes on the stages the developer defines.',
   },
   {
     q: 'What does developing a residential building or duplex involve, from concept to handover?',
-    a: 'The full cycle includes concept and detailed design with architecture, structure and services coordinated; technical feasibility of the site; project management covering program, budget by trade and contractors against an auditable baseline; construction direction with on-site quality control; and independent supervision measuring physical and financial progress. Resolving the coordination between disciplines before breaking ground is what avoids the rework that shows up as cost overruns later.',
+    a: 'The full cycle includes concept and detailed design with architecture, structure and services coordinated; technical feasibility of the site; project management covering schedule, budget by trade and contractors against an auditable baseline; construction direction with on-site quality control; and supervision on the owner’s side measuring physical and financial progress. Resolving the coordination between disciplines before breaking ground is what avoids the rework that shows up as cost overruns later.',
   },
   {
     q: 'How is construction progress measured with earned value (EVM)?',
-    a: 'Earned value compares three quantities at every cut-off: what was planned to be spent by that date, what has actually been earned in physical work, and what has actually been paid. From those come the schedule performance index (SPI) and the cost performance index (CPI), which show whether the project is ahead or behind and whether it is spending above or below what it earned. The point of measuring it this way is that a deviation surfaces while there is still time to act on it, rather than at the end of the month when the money is already committed.',
+    a: 'Earned value compares three quantities at every cut-off: planned value (PV), the work planned by that date; earned value (EV), the work actually executed, valued at the baseline; and actual cost (AC), what was actually spent. From those come the schedule performance index (SPI = EV/PV) and the cost performance index (CPI = EV/AC), which show whether the project is ahead or behind schedule and whether it is spending above or below what it earned. The point of measuring it this way is that a deviation surfaces while there is still time to act on it, rather than at the end of the month when the money is already committed.',
   },
   {
     q: 'What information does an investor receive during construction?',
-    a: 'Physical and financial progress against the baseline, the S-curve with its earned value indicators, the state of each trade and its contractor, requests for information and their resolution, inspections carried out, and early warning when a deviation appears. The reporting is written for the person who has to decide, not only for the engineer who produced it — which for an investor who is not on site every week is the difference between being informed and having visibility.',
+    a: 'The investor receives an executive summary built around decisions: where the works stand today, what changed in the period and which decision falls due in the next fifteen days. It includes physical and financial progress against the baseline, the S-curve with its earned value indicators (SPI and CPI), the state of each trade and its contractor, technical queries and their resolution, inspections carried out, and active alerts with the relevant contractual events. The level of detail differs from the operating dashboard of the project director and from the field sheets of the on-site professional.',
   },
 ];
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Sectors', url: '/en/sectors' },
-  { name: 'Residential Development', url: '/en/sectors/residential-development' },
+  { name: 'Sectors', url: '/en/sectors/' },
+  { name: 'Residential Development', url: '/en/sectors/residential-development/' },
 ];
 
 const serviceSchema = {
@@ -48,7 +48,7 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'Residential development engineering and construction supervision',
   serviceType: 'Design, project management and owner-side construction supervision',
-  description: 'The technical arm of residential development in Paraguay: concept and detailed design, project management, construction direction, and independent supervision with earned value (S-curve, SPI, CPI).',
+  description: 'The technical arm of residential development in Paraguay: concept and detailed design, project management, construction direction, and supervision on the owner’s side with earned value (S-curve, SPI, CPI).',
   provider: {
     '@type': 'Organization',
     '@id': 'https://dgingenieriapy.com/#organization',
@@ -70,8 +70,8 @@ const serviceSchema = {
 ---
 
 <Base
-  title="Residential development and construction supervision in Paraguay"
-  description="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and independent supervision with earned value."
+  title="Residential development and supervision"
+  description="Technical arm of residential development: concept and detailed design, project management, construction and owner’s-side supervision with earned value."
   preloadImg="/img/sector-civil.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -97,14 +97,15 @@ const serviceSchema = {
       <div class="lg:col-span-5">
         <SectionHeader
           kicker="Approach"
-          title="The technical arm"
-          titleAccent="of residential development"
+          title="A single technical party"
+          titleAccent="accountable for the execution"
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
-        <p>A residential development succeeds or fails on whether someone technical is accountable for it end to end. DG acts as that technical arm: we develop the concept and the detailed design, run the project, direct the construction and supervise it — or take on only the part the developer needs.</p>
-        <p>The supervision is independent and sits on the owner’s side. We track physical and financial progress against an auditable baseline, with an S-curve and earned value (SPI and CPI), so a schedule or cost deviation surfaces while there is still time to act on it rather than at month end.</p>
+        <p>A residential development succeeds or fails on whether someone technical is accountable for it end to end. DG acts as that technical arm: we develop the concept and the detailed design, run the project, direct the construction and supervise it, as the single technical party accountable for the execution. Where the developer needs only a part, DG takes on the stages the developer defines.</p>
+        <p>The supervision sits on the owner’s side. We track physical and financial progress against an auditable baseline, with an S-curve and earned value (SPI and CPI), so a schedule or cost deviation surfaces while there is still time to act on it rather than at month end.</p>
         <p>The investor sees the real state of the project in real time, with reporting written for the person who has to decide, not only for the engineer who produced it.</p>
+        <p>On how technical visibility changes decisions on site, read the real case <a href="/en/insights/construction-supervision-with-real-visibility/" class="text-arena font-semibold underline decoration-arena/30 hover:decoration-arena underline-offset-4 transition-colors">Construction supervision with real visibility of the works</a> — an elevation audit that avoided an unnecessary fill on a riverside project.</p>
       </div>
     </div>
   </FullBleedSection>
@@ -113,7 +114,7 @@ const serviceSchema = {
     <SectionHeader
       kicker="Capabilities"
       title="What we do"
-      lead="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and independent supervision with earned value."
+      lead="The technical arm of residential development in Paraguay: concept and detailed design, project management, construction and supervision on the owner’s side with earned value."
       align="center"
       class="mb-14"
     />
@@ -135,6 +136,28 @@ const serviceSchema = {
     </div>
   </FullBleedSection>
 
+  <FullBleedSection bg="white" padding="md">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-5">
+        <SectionHeader
+          kicker="For developers and investors"
+          title="Your technical arm,"
+          titleAccent="without a site organization of your own"
+        />
+      </div>
+      <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
+        <p>A residential development is delivered with technical direction from end to end. DG covers that layer for those who hold the land and the capital but do not want to set up a site team:</p>
+        <ul class="space-y-3 list-none pl-0">
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Concept and detailed design:</strong> detailed design of architecture, structure and services, ready to build.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Project management and site direction:</strong> a single technical party accountable for the execution, with construction coordinated and controlled.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Supervision and earned value:</strong> technical control on the owner’s side, with S-curve, SPI and CPI.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Visibility for the investor:</strong> physical and financial progress in real time, on the investor’s side.</span></li>
+        </ul>
+        <p>The developer brings the land, the capital and the commercial vision; DG resolves the full technical execution, from concept design to handover of units.</p>
+      </div>
+    </div>
+  </FullBleedSection>
+
   <FaqSection faqs={faqs} lang="en" bg="cream" />
 
   <section class="relative py-20 md:py-28 overflow-hidden">
@@ -142,7 +165,7 @@ const serviceSchema = {
     <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
     <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">Developing a residential building?</h2>
-      <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Design, project management or independent supervision — tell us which part you need covered.</p>
+      <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Design, project management or owner’s-side supervision — tell us which part you need covered.</p>
       <div class="flex flex-wrap justify-center gap-4">
         <Button href={N.contact} variant="primary" size="lg">Start a conversation</Button>
         <Button href={N.sectors} variant="ghost-dark" size="lg">Other sectors</Button>

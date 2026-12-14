@@ -15,6 +15,7 @@ import { readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { routeMap } from '../src/i18n/routes.mjs';
+import { lastmod } from '../src/i18n/lastmod.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const EN_DIR = join(ROOT, 'src', 'pages', 'en');
@@ -75,6 +76,14 @@ const seen = new Map();
 for (const [es, en] of Object.entries(routeMap)) {
   if (seen.has(en)) errors.push(`  "${en}" esta mapeado desde "${seen.get(en)}" y desde "${es}"`);
   seen.set(en, es);
+}
+
+// Cada pagina del mapa lleva fecha de ultima modificacion para el `lastmod` del sitemap.
+const allRoutes = new Set(['/', '/en/', ...Object.keys(routeMap), ...Object.values(routeMap)]);
+for (const route of allRoutes) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(lastmod[route] ?? '')) {
+    errors.push(`  falta la fecha de "${route}" en src/i18n/lastmod.mjs (lastmod del sitemap)`);
+  }
 }
 
 if (errors.length) {

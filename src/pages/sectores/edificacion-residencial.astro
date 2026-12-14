@@ -8,17 +8,17 @@ import FaqSection from '../../components/FaqSection.astro';
 
 const capacidades = [
   { title: 'Anteproyecto y proyecto', desc: 'Desarrollo del anteproyecto y el proyecto ejecutivo: arquitectura, estructuras e instalaciones coordinadas, listo para licitar y construir.', icon: 'docs' },
-  { title: 'Gerenciamiento de obra', desc: 'Conducción del proyecto de punta a punta: cronograma, presupuesto por rubro, contratistas y decisiones técnicas, sobre una baseline auditable.', icon: 'chart' },
+  { title: 'Gerenciamiento de obra', desc: 'Conducción del proyecto de punta a punta: cronograma, presupuesto por rubro, contratistas y decisiones técnicas, sobre una línea base auditable.', icon: 'chart' },
   { title: 'Construcción y dirección de obra', desc: 'Dirección de la construcción con coordinación de contratistas y control de calidad en sitio, sin que el inversor tenga que armar estructura de obra propia.', icon: 'build' },
-  { title: 'Fiscalización y valor ganado', desc: 'Control técnico independiente con Curva S, valor ganado (SPI y CPI) y detección temprana de desvíos de plazo y costo.', icon: 'eye' },
+  { title: 'Fiscalización y valor ganado', desc: 'Control técnico del lado del propietario, con Curva S, valor ganado (SPI y CPI) y detección temprana de desvíos de plazo y costo.', icon: 'eye' },
   { title: 'Coordinación de especialidades', desc: 'Articulación entre arquitectura, estructuras, sanitarias y eléctricas para evitar ruido técnico y retrabajos en obra.', icon: 'network' },
   { title: 'Visibilidad para el inversor', desc: 'Avance físico y financiero en tiempo real, reportes diferenciados por stakeholder y alertas tempranas con respaldo técnico.', icon: 'alert' },
 ];
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Edificación Residencial', url: '/sectores/fiscalizacion' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Edificación Residencial', url: '/sectores/edificacion-residencial/' },
 ];
 
 // JSON-LD: Service — ala técnica del desarrollo residencial (ciclo completo)
@@ -34,7 +34,7 @@ const serviceSchema = {
     url: 'https://dgingenieriapy.com',
   },
   areaServed: { '@type': 'Country', name: 'Paraguay' },
-  url: 'https://dgingenieriapy.com/sectores/fiscalizacion',
+  url: 'https://dgingenieriapy.com/sectores/edificacion-residencial',
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Capacidades de edificación y dirección técnica residencial',
@@ -53,26 +53,26 @@ const serviceSchema = {
 const faqs = [
   {
     q: '¿Qué hace el ala técnica de un desarrollo residencial?',
-    a: 'El ala técnica resuelve toda la ejecución de un desarrollo residencial para quien aporta la tierra y el capital. DG Ingeniería actúa como ese brazo técnico: desarrolla el anteproyecto y el proyecto ejecutivo, gerencia la obra, dirige la construcción coordinando a los contratistas y la fiscaliza con valor ganado. El desarrollador o inversor pone el terreno, el capital y la visión comercial; DG es el único responsable técnico de la ejecución, del primer plano a la entrega de unidades, sin que el inversor tenga que montar una estructura de obra propia.',
+    a: 'El ala técnica resuelve toda la ejecución de un desarrollo residencial para quien aporta la tierra y el capital. DG Ingeniería actúa como ese brazo técnico: desarrolla el anteproyecto y el proyecto ejecutivo, gerencia la obra, dirige la construcción coordinando a los contratistas y la fiscaliza con valor ganado. El desarrollador o inversor pone el terreno, el capital y la visión comercial; DG es el único responsable técnico de la ejecución, del primer plano a la entrega de unidades, sin que el inversor tenga que montar una estructura de obra propia. Cuando el desarrollador necesita solo una parte, DG toma las etapas que este define.',
   },
   {
     q: '¿Qué incluye desarrollar un edificio o un dúplex residencial, del anteproyecto a la entrega?',
-    a: 'El ciclo completo de una edificación residencial incluye: anteproyecto y proyecto ejecutivo (arquitectura, estructuras e instalaciones coordinadas); factibilidad técnica del sitio; gerenciamiento de obra (cronograma, presupuesto por rubro, contratistas) sobre una baseline auditable; dirección de la construcción con control de calidad en sitio; coordinación de especialidades; y fiscalización con Curva S y valor ganado. DG cubre estas etapas para edificaciones de mediano y gran porte —casas, dúplex y edificios— con visibilidad técnica en tiempo real para el inversor.',
+    a: 'El ciclo completo de una edificación residencial incluye: anteproyecto y proyecto ejecutivo (arquitectura, estructuras e instalaciones coordinadas); factibilidad técnica del sitio; gerenciamiento de obra (cronograma, presupuesto por rubro, contratistas) sobre una línea base auditable; dirección de la construcción con control de calidad en sitio; coordinación de especialidades; y fiscalización con Curva S y valor ganado. DG cubre estas etapas para edificaciones de mediano y gran porte —casas, dúplex y edificios— con visibilidad técnica en tiempo real para el inversor.',
   },
   {
     q: '¿Cómo se mide el avance de obra con valor ganado (EVM)?',
-    a: 'El análisis de valor ganado compara tres valores: el Planned Value (lo planificado al corte), el Earned Value (lo ejecutado valorizado a baseline) y el Actual Cost (lo realmente gastado). De ahí se derivan dos indicadores clave: SPI (Schedule Performance Index = EV/PV) que mide cumplimiento de plazo, y CPI (Cost Performance Index = EV/AC) que mide eficiencia de costo. SPI o CPI menor a 1 indica desvío. La detección temprana permite acción correctiva antes de que el desvío se vuelva irreversible.',
+    a: 'El análisis de valor ganado compara tres valores: el Valor Planificado (PV: lo planificado al corte), el Valor Ganado (EV: lo ejecutado valorizado a línea base) y el Costo Real (AC: lo realmente gastado). De ahí se derivan dos indicadores clave: SPI (Schedule Performance Index = EV/PV) que mide cumplimiento de plazo, y CPI (Cost Performance Index = EV/AC) que mide eficiencia de costo. SPI menor a 1 indica atraso; CPI menor a 1 indica sobrecosto. La detección temprana permite acción correctiva antes de que el desvío se vuelva irreversible.',
   },
   {
     q: '¿Qué información recibe el inversor durante la obra?',
-    a: 'El inversor recibe un resumen ejecutivo enfocado en decisiones: dónde está la obra hoy, qué pasó en el período que cambia el horizonte del proyecto, y dónde hay que tomar una decisión en los próximos quince días. Indicadores clave (SPI, CPI, avance físico, avance financiero), alertas activas y eventos contractuales relevantes. El nivel de detalle es distinto al dashboard operativo que recibe el director de proyecto y a las planillas operativas que usa el profesional de campo en el sitio.',
+    a: 'El inversor recibe un resumen ejecutivo enfocado en decisiones: dónde está la obra hoy, qué cambió en el período y qué decisión corresponde tomar en los próximos quince días. Incluye avance físico y financiero contra la línea base, la Curva S con sus indicadores de valor ganado (SPI y CPI), el estado de cada rubro y su contratista, las consultas técnicas y su resolución, las inspecciones realizadas, y las alertas activas con los eventos contractuales relevantes. El nivel de detalle es distinto del dashboard operativo del director de proyecto y de las planillas del profesional de campo.',
   },
 ];
 ---
 
 <Base
-  title="Edificación residencial: del proyecto a la fiscalización"
-  description="Ala técnica del desarrollo residencial en Paraguay: anteproyecto, proyecto, gerenciamiento, construcción y fiscalización de edificaciones de mediano y gran porte (casas, dúplex, edificios)."
+  title="Edificación residencial y fiscalización"
+  description="Ala técnica del desarrollo residencial: anteproyecto, proyecto, gerenciamiento, construcción y fiscalización de edificaciones de mediano y gran porte."
   preloadImg="/img/sector-civil.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -89,8 +89,8 @@ const faqs = [
     subtitle="Del anteproyecto a la entrega: proyecto, gerenciamiento, construcción y fiscalización de edificaciones residenciales de mediano y gran porte."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar desarrollo</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar desarrollo</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -103,10 +103,10 @@ const faqs = [
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
-        <p>Un desarrollo residencial se gana o se pierde en la ejecución técnica. Quien tiene la tierra y el capital necesita una pata técnica que lleve el proyecto del anteproyecto a la entrega, sin tener que montar una estructura de obra propia.</p>
-        <p>Ahí entra DG, como el ala técnica del desarrollo. Hacemos el anteproyecto y el proyecto ejecutivo, gerenciamos la obra, dirigimos la construcción coordinando a los contratistas y la fiscalizamos con valor ganado. Un solo responsable técnico de la ejecución, del primer plano a la entrega de unidades.</p>
+        <p>Un desarrollo residencial se gana o se pierde en la ejecución técnica. Quien tiene la tierra y el capital necesita un respaldo técnico que lleve el proyecto del anteproyecto a la entrega, sin tener que montar una estructura de obra propia.</p>
+        <p>Ahí entra DG, como el ala técnica del desarrollo. Hacemos el anteproyecto y el proyecto ejecutivo, gerenciamos la obra, dirigimos la construcción coordinando a los contratistas y la fiscalizamos con valor ganado. Un solo responsable técnico de la ejecución, del primer plano a la entrega de unidades. Cuando el desarrollador necesita solo una parte, DG toma las etapas que este define.</p>
         <p>Trabajamos sobre edificaciones residenciales de mediano y gran porte: casas, dúplex y edificios. El desarrollador o inversor pone la tierra, el capital y la visión comercial; nosotros resolvemos toda la ingeniería y la conducción de obra, con visibilidad técnica en tiempo real.</p>
-        <p>Sobre cómo la visibilidad técnica cambia decisiones de obra, leer el caso real <a href="/blog/fiscalizacion-con-visibilidad" class="text-arena font-semibold underline decoration-arena/30 hover:decoration-arena underline-offset-4 transition-colors">Fiscalización con visibilidad real de obra</a> — auditoría altimétrica que evitó un relleno innecesario en una obra sobre el río.</p>
+        <p>Sobre cómo la visibilidad técnica cambia decisiones de obra, leer el caso real <a href="/blog/fiscalizacion-con-visibilidad/" class="text-arena font-semibold underline decoration-arena/30 hover:decoration-arena underline-offset-4 transition-colors">Fiscalización con visibilidad real de obra</a> — auditoría altimétrica que evitó un relleno innecesario en una obra sobre el río.</p>
       </div>
     </div>
   </FullBleedSection>
@@ -142,7 +142,7 @@ const faqs = [
       <div class="lg:col-span-5">
         <SectionHeader
           kicker="Para desarrolladores e inversores"
-          title="Su pata técnica,"
+          title="Su respaldo técnico,"
           titleAccent="sin estructura de obra propia"
         />
       </div>
@@ -151,7 +151,7 @@ const faqs = [
         <ul class="space-y-3 list-none pl-0">
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Anteproyecto y proyecto:</strong> diseño ejecutivo de arquitectura, estructuras e instalaciones, listo para construir.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Gerenciamiento y dirección de obra:</strong> un único responsable técnico de la ejecución, con la construcción coordinada y controlada.</span></li>
-          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Fiscalización y valor ganado:</strong> control técnico independiente con Curva S, SPI y CPI.</span></li>
+          <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Fiscalización y valor ganado:</strong> control técnico del lado del propietario, con Curva S, SPI y CPI.</span></li>
           <li class="flex gap-3"><span class="text-arena font-bold">&rarr;</span><span><strong class="text-slate-dg">Visibilidad para el inversor:</strong> avance físico y financiero en tiempo real, del lado del inversor.</span></li>
         </ul>
         <p>El desarrollador pone la tierra, el capital y la visión comercial; DG resuelve la ejecución técnica completa, del anteproyecto a la entrega de unidades.</p>
@@ -168,8 +168,8 @@ const faqs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Desarrolla un proyecto residencial?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Busque un ala técnica para el anteproyecto, el proyecto, el gerenciamiento, la construcción o la fiscalización. Hablemos sobre la ejecución técnica de su desarrollo.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

@@ -15,15 +15,15 @@ const capacidades = [
 ];
 
 const experiencia = [
-  { label: 'Aeropuerto Silvio Pettirossi', detail: 'Pavimentos aeronáuticos' },
+  { label: 'Aeropuerto Internacional Silvio Pettirossi', detail: 'Pavimentos aeronáuticos, experiencia del director técnico' },
   { label: 'Pistas privadas', detail: 'Diseño completo e ingeniería de sitio' },
-  { label: 'Hangares privados', detail: 'Estructura y cimentaciones especializadas' },
-  { label: 'Normativa DINAC', detail: 'Homologación de obras e instalaciones' },
+  { label: 'Hangar privado para Gulfstream G650', detail: 'Lado aire: calle de rodaje, plataforma y pavimento rígido' },
+  { label: 'Normativa DINAC', detail: 'Trazado de lado aire del hangar G650 aprobado por la DINAC (2026)' },
 ];
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Aeropuertos, Hangares y Pistas', url: '/sectores/aeropuertos' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Aeropuertos, Hangares y Pistas', url: '/sectores/aeropuertos/' },
 ];
 
 ---
@@ -44,8 +44,8 @@ const breadcrumbs = [
     subtitle="Pistas, plataformas y hangares bajo normativa OACI y DINAC. Metodología FAARFIELD para pavimentos con cargas especiales de aeronaves."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar proyecto</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -95,7 +95,7 @@ const breadcrumbs = [
     <SectionHeader
       kicker="Experiencia"
       title="Proyectos y referencias"
-      lead="Experiencia en aeropuertos comerciales, pistas privadas y hangares con homologación DINAC."
+      lead="Pavimentos aeronáuticos del Aeropuerto Internacional Silvio Pettirossi e ingeniería de lado aire de un hangar privado con trazado aprobado por la DINAC."
       align="center"
       class="mb-14"
     />
@@ -121,8 +121,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Tiene un proyecto aeronáutico?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[520px] mx-auto">Pistas, hangares, plataformas o asesoría DINAC. Hablemos sobre cómo abordar la ingeniería aeronáutica del proyecto.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

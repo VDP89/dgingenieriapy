@@ -75,7 +75,9 @@ export function counterpart(path: string): string | null {
  * otro idioma en vez de desaparecer y dejar al lector sin salida.
  */
 export function switchTarget(path: string): string {
-  return counterpart(path) ?? (langFromPath(path) === 'es' ? '/en/' : '/');
+  const target = counterpart(path) ?? (langFromPath(path) === 'es' ? '/en/' : '/');
+  // Barra final: URL canonica, sin pasar por la redireccion 308.
+  return target.endsWith('/') ? target : target + '/';
 }
 
 /** Strings de chrome. Solo lo compartido por todas las paginas. */
@@ -132,7 +134,7 @@ export const ui = {
     'nav.langFallback': 'Espa\u00f1ol \u2014 go to the home page; this page is not translated',
     'nav.langFallbackShort': 'Espa\u00f1ol \u00b7 home',
     'a11y.skip': 'Skip to content',
-    'tagline': 'Engineering Intelligence',
+    'tagline': 'Intelligent Infrastructure',
     'sticky.question': 'Planning infrastructure in Paraguay?',
     'sticky.cta': "Let's talk",
     'footer.brandLine': 'Civil engineering for infrastructure.<br>Asunción, Paraguay.',
@@ -170,9 +172,11 @@ export function t(lang: Lang) {
  */
 export function nav(lang: Lang) {
   const p = (esPath: string) => {
-    if (lang === 'es') return esPath;
+    // Barra final: es la URL canonica que sirve Vercel; sin ella cada enlace pasa por un 308.
+    const slash = (s: string) => (s.endsWith('/') ? s : s + '/');
+    if (lang === 'es') return slash(esPath);
     const en = routeMapLocal[esPath];
-    return en && EN_LIVE.has(en) ? en : esPath;
+    return slash(en && EN_LIVE.has(en) ? en : esPath);
   };
   return {
     home: p('/'),
@@ -186,7 +190,7 @@ export function nav(lang: Lang) {
     pavimentos: p('/sectores/pavimentos'),
     aeropuertos: p('/sectores/aeropuertos'),
     puertos: p('/sectores/puertos'),
-    fiscalizacion: p('/sectores/fiscalizacion'),
+    fiscalizacion: p('/sectores/edificacion-residencial'),
     plantas: p('/sectores/plantas-industriales'),
     urbanizaciones: p('/sectores/urbanizaciones'),
     solar: p('/sectores/solar'),

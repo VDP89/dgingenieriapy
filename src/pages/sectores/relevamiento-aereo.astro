@@ -17,8 +17,8 @@ const capacidades = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
-  { name: 'Relevamiento aéreo y MDT', url: '/sectores/relevamiento-aereo' },
+  { name: 'Sectores', url: '/sectores/' },
+  { name: 'Relevamiento aéreo y MDT', url: '/sectores/relevamiento-aereo/' },
 ];
 
 // JSON-LD: Service — relevamiento geoespacial con drones y MDT
@@ -56,6 +56,10 @@ const faqs = [
     a: 'Es un vuelo fotogramétrico que captura el terreno con alta resolución y lo convierte en un modelo digital del terreno (MDT), un ortomosaico georreferenciado y una nube de puntos. Sobre esa base se diseña, se computan volúmenes y se controla el avance de la obra. Permite cubrir grandes superficies en poco tiempo y con un nivel de detalle que el relevamiento terrestre no alcanza en el mismo plazo. En DG, el modelo se vincula a la Red Geodésica Nacional para que las cotas y coordenadas sean trazables contra el sistema oficial de referencia.',
   },
   {
+    q: '¿Qué precisión tiene un relevamiento con drones y puede auditarse el resultado?',
+    a: 'La precisión depende de la planificación del vuelo y, sobre todo, del control terrestre. DG vuela con drones propios y vincula el modelo a la Red Geodésica Nacional mediante puntos de control relevados, de modo que las cotas y coordenadas son trazables contra el sistema oficial de referencia y no solo consistentes entre sí. Esa trazabilidad permite que un tercero verifique las cantidades: sin ella, un modelo puede ser preciso y aun así estar errado por un desplazamiento fijo.',
+  },
+  {
     q: '¿Cómo se controla el movimiento de suelos con drones?',
     a: 'Se vuela el terreno en distintas fechas y se comparan las superficies resultantes. La diferencia entre dos modelos da los volúmenes de corte y terraplén ejecutados entre vuelo y vuelo, lo que permite verificar el avance real de la obra contra el proyecto y detectar desvíos a tiempo. Es una forma de medir movimiento de suelos sobre toda la superficie de la obra, no solo en secciones aisladas.',
   },
@@ -67,8 +71,8 @@ const faqs = [
 ---
 
 <Base
-  title="Relevamiento aéreo con drones, MDT y control de movimiento de suelos"
-  description="Relevamiento geoespacial de alta resolución con drones en Paraguay: aerofotogrametría, modelo digital del terreno (MDT), control de movimiento de suelos y vinculación a la Red Geodésica Nacional."
+  title="Relevamiento aéreo con drones y MDT"
+  description="Relevamiento con drones: aerofotogrametría, modelo digital del terreno (MDT), control de movimiento de suelos y vinculación a la Red Geodésica Nacional."
   preloadImg="/img/sector-relevamiento.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -85,8 +89,8 @@ const faqs = [
     subtitle="Aerofotogrametría con drones, modelo digital del terreno y comparación de superficies para diseñar y controlar la obra con datos georreferenciados y trazables."
     height="md"
   >
-    <Button href="/contacto" variant="primary" magnetic>Consultar proyecto</Button>
-    <Button href="/sectores" variant="ghost-dark">Todos los sectores</Button>
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/sectores/" variant="ghost-dark">Todos los sectores</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md">
@@ -163,8 +167,8 @@ const faqs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Necesita relevar un terreno o controlar el movimiento de suelos?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Relevamiento aéreo de alta resolución, modelo digital del terreno y control de avance de obra con datos trazables. Hablemos.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/sectores" variant="ghost-dark" size="lg">Otros sectores</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Otros sectores</Button>
       </div>
     </div>
   </section>

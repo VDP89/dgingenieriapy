@@ -33,6 +33,7 @@ const sectores = [
   },
   {
     slug: 'fiscalizacion', title: 'Edificación Residencial',
+    href: '/sectores/edificacion-residencial/',
     desc: 'Ala técnica del desarrollo residencial: anteproyecto, proyecto, gerenciamiento, construcción y fiscalización de edificaciones de mediano y gran porte.',
     img: '/img/sector-civil.jpg',
     tag: 'Ala técnica',
@@ -65,7 +66,7 @@ const sectores = [
 
 const breadcrumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Sectores', url: '/sectores' },
+  { name: 'Sectores', url: '/sectores/' },
 ];
 ---
 
@@ -86,7 +87,7 @@ const breadcrumbs = [
     height="md"
   >
     <Button href="#sectores" variant="primary" magnetic>Explorar sectores</Button>
-    <Button href="/contacto" variant="ghost-dark">Realizar consulta</Button>
+    <Button href="/contacto/" variant="ghost-dark">Realizar consulta</Button>
   </PageHero>
 
   <FullBleedSection bg="white" padding="md" id="sectores">
@@ -107,6 +108,7 @@ const breadcrumbs = [
           desc={s.desc}
           img={s.img}
           tag={s.tag}
+          href={s.href}
         />
       ))}
     </div>
@@ -122,8 +124,8 @@ const breadcrumbs = [
       <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">¿Necesita especialización en algún sector?</h2>
       <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[520px] mx-auto">Contáctenos para conocer cómo podemos acompañar cada etapa de su proyecto.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <Button href="/contacto" variant="primary" size="lg">Realizar consulta</Button>
-        <Button href="/proyectos" variant="ghost-dark" size="lg">Ver proyectos</Button>
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/proyectos/" variant="ghost-dark" size="lg">Ver proyectos</Button>
       </div>
     </div>
   </section>

@@ -4,13 +4,14 @@ import PageHero from '../../../components/PageHero.astro';
 import FullBleedSection from '../../../components/FullBleedSection.astro';
 import SectionHeader from '../../../components/SectionHeader.astro';
 import Button from '../../../components/Button.astro';
+import ProjectCard from '../../../components/ProjectCard.astro';
 import { nav } from '../../../i18n/ui';
 
 const N = nav('en');
 
 const capabilities = [
   { title: 'Assessment of port conditions', desc: 'Site conditions, operational constraints, logistics requirements and compatibility with existing infrastructure.', icon: 'anchor' },
-  { title: 'Loading engineering studies', desc: 'Technical evaluation of loading options, preliminary sizing and analysis of alternatives on technical and economic criteria.', icon: 'ship' },
+  { title: 'Loading-port engineering studies', desc: 'Technical evaluation of loading options, preliminary sizing and analysis of alternatives on technical and economic criteria.', icon: 'ship' },
   { title: 'Coordination across disciplines', desc: 'Geotechnics, hydrology, survey, access roads and operational logistics brought into one coherent analysis.', icon: 'link' },
   { title: 'Integrated technical solutions', desc: 'Each component set within the overall project analysis, so the whole holds together technically.', icon: 'puzzle' },
   { title: 'Translation between specialists', desc: 'The bridge between disciplines: technical translation and consolidation of project criteria.', icon: 'network' },
@@ -24,8 +25,8 @@ const experience = [
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Sectors', url: '/en/sectors' },
-  { name: 'Ports & Waterways', url: '/en/sectors/ports-and-waterways' },
+  { name: 'Sectors', url: '/en/sectors/' },
+  { name: 'Ports & Waterways', url: '/en/sectors/ports-and-waterways/' },
 ];
 
 const serviceSchema = {
@@ -55,7 +56,7 @@ const serviceSchema = {
 ---
 
 <Base
-  title="Port and inland waterway engineering in Paraguay"
+  title="Port and inland waterway engineering"
   description="Port engineering studies on the Paraná river: assessment of port conditions, coordination across disciplines and technical solutions for loading infrastructure."
   preloadImg="/img/sector-puertos.webp"
   breadcrumbs={breadcrumbs}
@@ -82,13 +83,13 @@ const serviceSchema = {
       <div class="lg:col-span-5">
         <SectionHeader
           kicker="Approach"
-          title="Port and waterway"
-          titleAccent="engineering studies"
+          title="A multidisciplinary"
+          titleAccent="approach"
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
         <p>Port and inland waterway infrastructure needs a multidisciplinary approach that pulls several technical analyses into one. We carry out engineering studies aimed at understanding the situation of a loading port: site conditions, operational constraints, logistics requirements and compatibility with existing infrastructure.</p>
-        <p>We work at the interfaces between disciplines: geotechnics, hydrology, survey, access roads and operational logistics. We coordinate how each component fits into the overall project analysis, so the result is technically consistent rather than a stack of separate reports.</p>
+        <p>We work at the interfaces between disciplines: geotechnics, hydrology, survey, access roads and operational logistics. We coordinate how each component fits into the project, so the result is technically consistent across the whole analysis.</p>
         <p>Our work at Puerto Torocuá on the Paraná river gave us the basis for approaching this kind of project with practical judgment: understand the real site conditions, identify which specialists are actually needed, and articulate engineering solutions matched to the scale and complexity of the case.</p>
       </div>
     </div>
@@ -117,6 +118,32 @@ const serviceSchema = {
         </div>
       ))}
     </div>
+  </FullBleedSection>
+
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Reference project"
+      title="Puerto Torocuá"
+      titleAccent="— Grupo Favero"
+      class="mb-10"
+    />
+    <ProjectCard
+      kicker="Paraná river · Grupo Favero"
+      title="Port engineering studies on the Paraná river"
+      description="Assessment of port conditions, engineering studies, coordination across disciplines and technical solutions for loading infrastructure."
+      metrics={[
+        { label: 'Location', value: 'Paraná river' },
+        { label: 'Client', value: 'Grupo Favero' },
+        { label: 'Scope', value: 'Studies' },
+      ]}
+      img="/img/proyecto-puertos.jpg"
+      imgAlt="Puerto Torocuá studies"
+      href={N.contact}
+      ctaLabel="Discuss a similar project"
+      variant="dark"
+      imageSide="right"
+      layout="equal"
+    />
   </FullBleedSection>
 
   <FullBleedSection bg="cream" padding="md">

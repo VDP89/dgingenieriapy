@@ -60,23 +60,27 @@ const sectorHref: Record<string, string> = {
   <!-- Content — swaps per slide -->
   <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 py-20 w-full">
     <div class="max-w-[680px]">
-      {c.hero.slides.map((s, i) => (
+      {c.hero.slides.map((s, i) => {
+        // Un solo H1 por pagina: la primera diapositiva; las demas titulan en h2.
+        const Heading = i === 0 ? 'h1' : 'h2';
+        return (
         <div class={`hero-text ${i === 0 ? 'block' : 'hidden'}`} data-text={i}>
           <div class="flex items-center gap-3 mb-8">
             <div class="h-px w-10 bg-arena"></div>
             <span class="text-[11px] font-semibold tracking-[3px] uppercase text-arena">{s.kicker}</span>
           </div>
 
-          <h1 class="text-display text-cream text-4xl md:text-[56px] lg:text-[64px] mb-6 leading-[1.05]">
+          <Heading class="text-display text-cream text-4xl md:text-[56px] lg:text-[64px] mb-6 leading-[1.05]">
             {s.title}<br>
             <span class="text-arena">{s.accent}</span>
-          </h1>
+          </Heading>
 
           <p class="text-[17px] leading-relaxed text-cream/70 mb-10 max-w-[520px]">
             {s.subtitle}
           </p>
         </div>
-      ))}
+        );
+      })}
 
       <!-- Fixed CTAs -->
       <div class="flex flex-wrap gap-4">

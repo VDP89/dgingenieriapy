@@ -9,7 +9,7 @@ import { nav } from '../../../i18n/ui';
 const N = nav('en');
 
 const capabilities = [
-  { title: 'Industrial platforms', desc: 'Designed for the concentrated loads of plant equipment, with drainage gradients and access for maintenance and future expansion.', icon: 'platform' },
+  { title: 'Building pads and hardstands', desc: 'Designed for the concentrated loads of plant equipment, with drainage gradients and access for maintenance and future expansion.', icon: 'platform' },
   { title: 'Earthworks', desc: 'Leveling by fill, cut or stabilization, with bearing capacity analysis and volume optimization.', icon: 'earth' },
   { title: 'Heavy industrial access', desc: 'Roads designed for frequent heavy traffic — trucks, agricultural machinery, service vehicles — with solutions matched to the soil.', icon: 'truck' },
   { title: 'Industrial pavements', desc: 'Appropriate thickness and sub-surface drainage to prevent saturation failures, with alternatives using locally available materials.', icon: 'layers' },
@@ -24,8 +24,8 @@ const experience = [
 
 const breadcrumbs = [
   { name: 'Home', url: '/en/' },
-  { name: 'Sectors', url: '/en/sectors' },
-  { name: 'Industrial Plants', url: '/en/sectors/industrial-plants' },
+  { name: 'Sectors', url: '/en/sectors/' },
+  { name: 'Industrial Plants', url: '/en/sectors/industrial-plants/' },
 ];
 
 const serviceSchema = {
@@ -33,7 +33,7 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'Civil engineering for industrial and agro-industrial plants',
   serviceType: 'Site civil works for industrial facilities',
-  description: 'Civil works for industrial and agro-industrial plants in Paraguay: site survey, platform design for concentrated equipment loads, earthworks, heavy-transport access, industrial pavements, drainage and construction supervision.',
+  description: 'Civil works for industrial and agro-industrial plants in Paraguay: site survey, building pad and hardstand design for concentrated equipment loads, earthworks, heavy-transport access, industrial pavements, drainage and construction supervision.',
   provider: {
     '@type': 'Organization',
     '@id': 'https://dgingenieriapy.com/#organization',
@@ -55,8 +55,8 @@ const serviceSchema = {
 ---
 
 <Base
-  title="Civil works for industrial plants in Paraguay"
-  description="Civil works for industrial and agro-industrial plants in Paraguay: platforms, earthworks, heavy-transport access, industrial pavements and construction supervision."
+  title="Civil works for industrial plants"
+  description="Civil works for industrial and agro-industrial plants in Paraguay: building pads, earthworks, heavy-vehicle access, industrial pavements and supervision."
   preloadImg="/img/sector-plantas.webp"
   breadcrumbs={breadcrumbs}
 >
@@ -70,7 +70,7 @@ const serviceSchema = {
     kicker="Sectors · Industry"
     title="Infrastructure"
     titleAccent="for industrial operations"
-    subtitle="Platforms, access, earthworks and supervision for industrial and agro-industrial plants — from design through to construction control."
+    subtitle="Building pads, access, earthworks and supervision for industrial and agro-industrial plants — from design through to construction control."
     height="md"
   >
     <Button href={N.contact} variant="primary" magnetic>Discuss a project</Button>
@@ -82,13 +82,13 @@ const serviceSchema = {
       <div class="lg:col-span-5">
         <SectionHeader
           kicker="Approach"
-          title="Infrastructure"
-          titleAccent="for industrial operations"
+          title="Site engineering"
+          titleAccent="geared to operations"
         />
       </div>
       <div class="lg:col-span-7 space-y-5 text-[15px] text-slate-dg/75 leading-relaxed">
-        <p>Industrial and agro-industrial plants depend on supporting civil works: operating platforms, road access, drainage and site services. We carry out site survey work, including a survey of existing services, so the site layout is defined against what is actually there.</p>
-        <p>Platform design accounts for the concentrated loads of plant equipment, the gradients drainage requires, and access for maintenance and future expansion. We analyze soil bearing capacity and design the leveling approach, which may combine fill, cut or stabilization depending on what the ground gives.</p>
+        <p>Industrial and agro-industrial plants depend on supporting civil works: building pads and hardstands, road access, drainage and site services. We carry out site survey work, including a survey of existing services, so the site layout is defined against what is actually there.</p>
+        <p>The design of building pads and hardstands accounts for the concentrated loads of plant equipment, the gradients drainage requires, and access for maintenance and future expansion. We analyze soil bearing capacity and design the leveling approach, which may combine fill, cut or stabilization depending on ground conditions.</p>
         <p>Industrial access roads have to carry frequent heavy traffic: freight trucks, agricultural machinery and service vehicles. We design industrial pavements with appropriate thickness and sub-surface drainage, which is what prevents the saturation failures that take an access road out of service in the wet season.</p>
       </div>
     </div>
@@ -98,7 +98,7 @@ const serviceSchema = {
     <SectionHeader
       kicker="Capabilities"
       title="What we do"
-      lead="Civil works for industrial and agro-industrial plants in Paraguay: platforms, earthworks, heavy-transport access, industrial pavements and construction supervision."
+      lead="Civil works for industrial and agro-industrial plants in Paraguay: building pads and hardstands, earthworks, heavy-transport access, industrial pavements and construction supervision."
       align="center"
       class="mb-14"
     />
@@ -141,6 +141,7 @@ const serviceSchema = {
         </div>
       ))}
     </div>
+    <p class="text-center text-[14px] text-slate-dg/70 mt-8">Published case: <a href="/en/projects/#fluoder-saeca" class="text-arena font-semibold underline decoration-arena/30 hover:decoration-arena underline-offset-4 transition-colors">FLUODER SAECA, internal site access roads at an industrial plant in Villeta</a> (EPC EAS · Antonio Ramos, 2026).</p>
   </FullBleedSection>
 
   <section class="relative py-20 md:py-28 overflow-hidden">

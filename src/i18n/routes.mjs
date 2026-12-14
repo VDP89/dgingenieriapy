@@ -20,7 +20,7 @@ export const routeMap = {
   '/sectores/pavimentos': '/en/sectors/pavement-engineering',
   '/sectores/aeropuertos': '/en/sectors/airports-and-runways',
   '/sectores/puertos': '/en/sectors/ports-and-waterways',
-  '/sectores/fiscalizacion': '/en/sectors/residential-development',
+  '/sectores/edificacion-residencial': '/en/sectors/residential-development',
   '/sectores/plantas-industriales': '/en/sectors/industrial-plants',
   '/sectores/urbanizaciones': '/en/sectors/land-development',
   '/sectores/solar': '/en/sectors/solar-and-data-centers',
@@ -33,8 +33,10 @@ export const routeMap = {
     '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you',
   '/blog/fiscalizacion-con-visibilidad':
     '/en/insights/construction-supervision-with-real-visibility',
-  '/blog/ia-en-produccion-experiencia-ingenieria':
+  '/blog/reducir-riesgo-al-preparar-una-licitacion':
     '/en/insights/reducing-risk-when-preparing-a-bid',
+  '/blog/lagunas-sin-salida-el-nivel-fija-las-cotas':
+    '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades',
 };
 
 export const SITE = 'https://dgingenieriapy.com';
