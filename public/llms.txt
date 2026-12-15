@@ -17,6 +17,7 @@ DG Ingeniería opera desde Asunción con alcance regional LATAM. Nuestra propues
 
 ## Insights publicados
 
+- [Qué dice y qué no dice el GSD de un relevamiento con dron](https://dgingenieriapy.com/blog/que-dice-el-gsd-de-un-relevamiento-con-dron/) (15-12-2026): el GSD es el tamaño de píxel de un relevamiento con dron. La exactitud vertical se declara con al menos 30 puntos de control independientes.
 - [Lagunas sin salida: el nivel de la laguna fija las cotas del barrio](https://dgingenieriapy.com/blog/lagunas-sin-salida-el-nivel-fija-las-cotas/) (01-12-2026): en un barrio sobre terreno bajo, con lagunas de retención y sin descarga definida, el nivel de la laguna fija las cotas del barrio y el caudal pico fija el diámetro de las bocas.
 - [Lo que la tarifa eléctrica no le dice a un inversor extranjero](https://dgingenieriapy.com/blog/energia-paraguay-lo-que-la-tarifa-no-dice/) (19-08-2026): tres factores que la historia de la energía barata deja afuera y que deciden si un proyecto intensivo en energía se construye, y cuándo. Cifras y estado normativo al 19-08-2026.
 - [Cómo reducir el riesgo al preparar una licitación](https://dgingenieriapy.com/blog/reducir-riesgo-al-preparar-una-licitacion/) (23-07-2026): una exigencia en la sección de informaciones adicionales del pliego representaba el 16 % del monto de la oferta y apareció porque el pliego se leyó entero, con especialistas asistidos por IA.
