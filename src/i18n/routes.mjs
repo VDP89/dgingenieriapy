@@ -35,6 +35,8 @@ export const routeMap = {
     '/en/insights/construction-supervision-with-real-visibility',
   '/blog/reducir-riesgo-al-preparar-una-licitacion':
     '/en/insights/reducing-risk-when-preparing-a-bid',
+  '/blog/contratos-crema-criterios-para-elegir-socio-local':
+    '/en/insights/crema-contracts-in-paraguay-choosing-a-local-partner',
   '/blog/lagunas-sin-salida-el-nivel-fija-las-cotas':
     '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades',
 };
