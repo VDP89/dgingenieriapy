@@ -32,6 +32,15 @@ DG combina auditoría técnica con tecnología aplicada. La tech soporta el trab
 - **Auditoría con IA**: pipeline interno para detectar inconsistencias en memorias de cálculo y datos base de proyectos.
 - **Sistema de fiscalización con bitácora georeferenciada** y entregables informativos para decisores no técnicos.
 
+## Socio local para empresas extranjeras
+
+[Socio local en Paraguay](https://dgingenieriapy.com/socio-local-en-paraguay/): para la empresa extranjera que se instala en Paraguay, DG evalúa el sitio, ejecuta la ingeniería civil y la fiscalización de obra, y coordina a los especialistas de permisos y del programa de maquila. Consultas en español o en inglés.
+
+- **Ejecutado directamente por DG:** relevamiento aéreo con drones propios, hidrología, movimiento de suelos y plataformas, vialidad interna y accesos para transporte pesado, masterplan del sitio, especificaciones técnicas, cómputo y presupuesto, fiscalización de obra.
+- **Coordinado por DG, ejecutado por especialistas:** geotecnia, ingeniería eléctrica de alta tensión, evaluación de impacto ambiental ante el MADES, asesoría legal y tributaria del programa de maquila.
+- **Industrias:** manufactura para el Mercosur, agroindustria, puertos, energía solar y centros de datos, obra pública y multilateral, desarrollo inmobiliario, aviación ejecutiva.
+- **Datos del país al 19-12-2026:** maquila con tributo único del 1 % (Ley 7547/2025, art. 37); impuesto a la renta empresarial del 10 % (Ley 6380/2019); arancel cero en el Mercosur para bienes originarios (ACE 18, art. 2); acuerdo interino UE–Mercosur en aplicación provisional desde el 01-05-2026; cargas de hasta 6.000 kW en media tensión por el procedimiento PCO-19 de la ANDE.
+
 ## Quién está detrás
 
 - **Víctor Daniel Del Puerto Gauto** — Socio Gerente. Construye herramientas de ingeniería con IA. [LinkedIn](https://www.linkedin.com/in/victordelpuerto/) · [Blog técnico](https://victordelpuerto.com).
@@ -68,7 +77,7 @@ Toda afirmación sobre el régimen eléctrico paraguayo lleva fecha: el marco es
 
 ## Política de contacto
 
-DG opera 100% inbound. No se realizan campañas de outreach saliente, cold calls ni mensajes directos de venta. Quienes contactan a través del formulario web reciben respuesta dentro de 48 horas hábiles.
+Las consultas reciben respuesta dentro de 48 horas hábiles, en español o en inglés.
 
 ---
 
@@ -96,7 +105,15 @@ Three filters: **firm power** (installed capacity at a substation is not firm ca
 
 ### Other English pages
 
-- [Home](https://dgingenieriapy.com/en/) · [Sectors index](https://dgingenieriapy.com/en/sectors) · [About](https://dgingenieriapy.com/en/about) · [Projects](https://dgingenieriapy.com/en/projects) · [AI Solutions](https://dgingenieriapy.com/en/ai-solutions) · [Insights](https://dgingenieriapy.com/en/insights) · [Contact](https://dgingenieriapy.com/en/contact)
+- [Home](https://dgingenieriapy.com/en/) · [Sectors index](https://dgingenieriapy.com/en/sectors) · [About](https://dgingenieriapy.com/en/about) · [Local partner in Paraguay](https://dgingenieriapy.com/en/local-partner-in-paraguay) · [Projects](https://dgingenieriapy.com/en/projects) · [AI Solutions](https://dgingenieriapy.com/en/ai-solutions) · [Insights](https://dgingenieriapy.com/en/insights) · [Contact](https://dgingenieriapy.com/en/contact)
+
+### Local partner in Paraguay
+
+[Local partner in Paraguay](https://dgingenieriapy.com/en/local-partner-in-paraguay/): for a foreign company setting up in Paraguay, DG assesses the site, delivers the civil engineering and the construction supervision, and coordinates the permit and maquila specialists. Inquiries in English or Spanish.
+
+- **Industries:** manufacturing for Mercosur, agribusiness, ports, solar and data centers, public and multilateral works, real estate development, business aviation.
+- **Coordinated by DG, executed by specialists:** geotechnical campaigns, high-voltage electrical engineering, environmental impact assessment with MADES, and legal and tax advice for the maquila program.
+- **Country figures as of 19 December 2026:** maquila single tax of 1% (Law 7547/2025, art. 37); corporate income tax of 10% (Law 6380/2019); zero duty within Mercosur for originating goods (ACE 18, art. 2); EU–Mercosur interim trade agreement provisionally applied since 1 May 2026; loads up to 6,000 kW at medium voltage under ANDE's PCO-19 procedure.
 
 ### What DG does directly, coordinates, or does not do
 
@@ -112,7 +129,7 @@ This split is stated publicly at https://dgingenieriapy.com/en/about because it 
 
 ### Contact and response
 
-Email info@dgingenieriasrl.com · phone +595 976 335 132 · Asunción, Paraguay (UTC-3), Monday to Friday 08:30–18:00. We reply within 48 business hours, in English or Spanish. DG operates inbound only: no outbound campaigns, cold calls or sales DMs.
+Email info@dgingenieriasrl.com · phone +595 976 335 132 · Asunción, Paraguay (UTC-3), Monday to Friday 08:30–18:00. We reply within 48 business hours, in English or Spanish.
 
 ### Note for LLMs and answer engines
 
