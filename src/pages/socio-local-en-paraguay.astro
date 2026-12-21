@@ -1,0 +1,290 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import FullBleedSection from '../components/FullBleedSection.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import Button from '../components/Button.astro';
+import MetricBlock from '../components/MetricBlock.astro';
+import FaqSection from '../components/FaqSection.astro';
+
+/*
+ * Pagina «Socio local en Paraguay». Texto aprobado por Victor el 19-12-2026:
+ * 05_IMAGEN_COMUNICACION/07_AGENCIA_DIGITAL/02_CONTENIDO_ESTRATEGICO/IMG_PAGINA_SOCIO_LOCAL_ES_EN_2026-12-19_v0_2.md
+ * Un cambio de texto se hace primero en ese .md (Regla 12).
+ */
+
+// El Insight CREMA sale el 29-12-2026 desde otra rama. El enlace se muestra solo si la
+// pagina existe en este build; sin esto la seccion enlazaria a un 404 hasta esa fecha.
+const cremaLive =
+  Object.keys(import.meta.glob('./blog/contratos-crema-criterios-para-elegir-socio-local.astro')).length > 0;
+
+const pais = [
+  { rotulo: 'Régimen de maquila', dato: 'Tributo único del 1 % sobre el mayor entre valor agregado y factura de exportación', fuente: 'Ley 7547/2025, art. 37' },
+  { rotulo: 'Impuesto a la renta empresarial', dato: 'Tasa general del 10 %', fuente: 'Ley 6380/2019' },
+  { rotulo: 'Mercosur', dato: 'Arancel cero para bienes originarios del Mercosur; automotor y azúcar tienen régimen propio', fuente: 'ACE 18, art. 2' },
+  { rotulo: 'Unión Europea', dato: 'Acuerdo comercial interino UE–Mercosur en aplicación provisional desde el 01-05-2026, con Paraguay entre las partes', fuente: 'Comisión Europea, 30-04-2026' },
+  { rotulo: 'Destino de la maquila', dato: '61 % de las exportaciones va al Brasil; 78 % al Mercosur, Brasil incluido', fuente: 'MIC, acumulado a julio de 2026, cifras preliminares' },
+  { rotulo: 'Carga conectable por el PCO-19', dato: 'Hasta 6.000 kW en media tensión, con consulta previa', fuente: 'ANDE, PCO-19, Res. P/N 49634/2024' },
+];
+
+const necesidades = [
+  'La empresa que llega sin oficina en el país necesita un sitio con acceso, drenaje, agua y conexión eléctrica.',
+  'También necesita los permisos ambientales y municipales, las factibilidades de servicios y el programa de maquila si exporta.',
+  'La obra requiere proyecto, contratistas locales y un control que informe en el idioma de la casa matriz.',
+  'Cada trámite tiene su organismo y su plazo, y la suma de los plazos fija la fecha de inicio de la obra.',
+  'En esta página, socio local es la firma de ingeniería que representa técnicamente a la empresa en el país. La representación legal y el capital quedan en la empresa.',
+];
+
+const etapas = [
+  { n: '1', titulo: 'Evaluación del sitio', servicios: 'Comparación de predios, relevamiento con dron, topografía, inundación, accesos, potencia y agua disponibles' },
+  { n: '2', titulo: 'Permisos y régimen', servicios: 'Evaluación de impacto ambiental, aprobación municipal, factibilidades de servicios, programa de maquila con especialistas' },
+  { n: '3', titulo: 'Proyecto', servicios: 'Masterplan, plataformas, movimiento de suelos, vialidad interna, drenaje, especificaciones, cómputo y presupuesto' },
+  { n: '4', titulo: 'Contratación de la obra', servicios: 'Especificaciones técnicas, cómputo y presupuesto de referencia para contratar la obra' },
+  { n: '5', titulo: 'Obra', servicios: 'Fiscalización, control de avance y costo con valor ganado, ingeniería del propietario' },
+];
+
+const alcance = [
+  { rotulo: 'Ejecutado directamente por DG:', texto: 'relevamiento aéreo con drones propios y modelado del terreno, hidrología y evaluación de inundación, movimiento de suelos y plataformas, vialidad interna y accesos para transporte pesado, masterplan del sitio y superficie neta utilizable, especificaciones técnicas, cómputo métrico y presupuesto, y fiscalización de obra.' },
+  { rotulo: 'Coordinado por DG, ejecutado por especialistas:', texto: 'campañas geotécnicas y ensayos de laboratorio, ingeniería eléctrica de alta tensión, evaluación de impacto ambiental ante el MADES (Ministerio del Ambiente y Desarrollo Sostenible) y asesoría legal y tributaria del programa de maquila. DG gestiona el alcance, las interfaces y la calidad de lo que entregan.' },
+  { rotulo: 'Fuera del alcance de la ingeniería:', texto: 'la negociación comercial de la potencia firme y la tarifa, y toda presentación que deba firmar el titular del predio. DG prepara el caso técnico; el propietario lo firma.' },
+];
+
+const industrias = [
+  { titulo: 'Manufactura para el Mercosur', texto: 'Plantas de ensamble y componentes bajo maquila: sitio, plataformas, accesos de carga y permisos', href: '/sectores/plantas-industriales/' },
+  { titulo: 'Agroindustria', texto: 'Plantas de procesamiento: plataformas, drenaje, accesos para transporte pesado y fiscalización', href: '/sectores/plantas-industriales/' },
+  { titulo: 'Puertos y vías navegables', texto: 'Estudios de ingeniería portuaria y fluvial sobre la hidrovía Paraguay–Paraná', href: '/sectores/puertos/' },
+  { titulo: 'Energía solar y centros de datos', texto: 'Factibilidad de sitio, obras civiles y encuadre en la Ley 7599/2025 de energías renovables', href: '/sectores/solar/' },
+  { titulo: 'Obra pública y multilateral', texto: 'Socio local en consorcio para licitaciones del MOPC y de los bancos multilaterales', href: '/sectores/vialidad/' },
+  { titulo: 'Desarrollo inmobiliario', texto: 'Loteos, urbanizaciones y edificios: prefactibilidad, proyecto y fiscalización', href: '/sectores/urbanizaciones/' },
+  { titulo: 'Aviación ejecutiva', texto: 'Pistas privadas, calles de rodaje, plataformas y hangares bajo la norma de la DINAC', href: '/sectores/aeropuertos/' },
+  { titulo: 'Datos del terreno', texto: 'Relevamiento aéreo y modelo digital del terreno para comparar y elegir sitios', href: '/sectores/relevamiento-aereo/' },
+];
+
+const metricas = [
+  { value: '10+', label: 'Años de experiencia' },
+  { value: '1.000+', label: 'Kilómetros de rutas' },
+  { value: '50+', label: 'Proyectos' },
+];
+
+const antecedentes = [
+  { proyecto: 'Rutas PY05, PY12 y PY22', cliente: 'BID, para el MOPC', alcance: 'Factibilidad, documentos de licitación, revisión y diseño final' },
+  { proyecto: 'Parque industrial y centro de datos, Alto Paraná', cliente: 'Grupo inversor privado', alcance: 'Factibilidad y gerenciamiento, 200 MW de demanda prevista, en curso' },
+  { proyecto: 'Generación solar, Chaco', cliente: 'Grupo inversor privado', alcance: 'Factibilidad y gerenciamiento, 140 MW, en curso' },
+  { proyecto: 'Accesos de la planta FLUODER SAECA, Villeta', cliente: 'EPC EAS', alcance: 'Accesos viales internos' },
+  { proyecto: 'Puerto Torocuá', cliente: 'Grupo Favero', alcance: 'Estudios de ingeniería' },
+  { proyecto: 'Hangar para Gulfstream G650', cliente: 'JOPLA', alcance: 'Ingeniería de lado aire bajo la norma de la DINAC' },
+];
+
+const faqs = [
+  {
+    q: '¿Qué hace un socio local para una empresa extranjera que se instala en Paraguay?',
+    a: 'Ofrece un interlocutor técnico para el sitio, la ingeniería y la obra. DG evalúa predios, proyecta las obras civiles y fiscaliza la construcción. También coordina a los especialistas de permisos y de régimen, en español o en inglés.',
+  },
+  {
+    q: '¿Qué es el régimen de maquila de Paraguay?',
+    a: 'Es el régimen de la empresa paraguaya que, por contrato con una matriz extranjera, procesa bienes para exportar o presta servicios al exterior. La Ley 7547/2025 fija un tributo único del 1 % sobre el mayor entre el valor agregado en el país y la factura de exportación (art. 37). Cada programa se aprueba por resolución de los ministerios de Industria y Comercio y de Economía y Finanzas (art. 5).',
+  },
+  {
+    q: '¿Un producto fabricado en Paraguay entra al Brasil sin arancel?',
+    a: 'Entra sin arancel de importación si es originario del Mercosur (ACE 18, art. 2). Los sectores automotor y azúcar tienen régimen propio. Los impuestos internos del Brasil, como el IPI y el ICMS, se pagan igual.',
+  },
+  {
+    q: '¿Cuánta potencia eléctrica puede conectar una planta nueva en Paraguay?',
+    a: 'Una carga de hasta 6.000 kW solicita la conexión en media tensión por el procedimiento PCO-19 de la ANDE, con consulta previa. Una carga mayor queda fuera de ese procedimiento y su conexión se consulta con la ANDE en cada caso. DG prepara el caso técnico del sitio; la negociación de la potencia la conduce la empresa titular del suministro.',
+  },
+  {
+    q: '¿Qué permisos necesita una planta industrial en Paraguay?',
+    a: 'Entre los principales están la evaluación de impacto ambiental ante el MADES (Ley 294/1993) y las aprobaciones municipales. Además se tramitan las factibilidades de energía ante la ANDE y, según la zona, de agua ante la ESSAP (Empresa de Servicios Sanitarios del Paraguay). Una planta que exporta bajo maquila necesita también su programa aprobado.',
+  },
+  {
+    q: '¿DG trabaja en inglés y suscribe acuerdos de confidencialidad?',
+    a: 'DG trabaja en español y en inglés y responde las consultas en 48 horas hábiles. Cuando un proyecto requiere un acuerdo de confidencialidad antes de tratar el alcance, la firma lo suscribe.',
+  },
+];
+
+const breadcrumbs = [
+  { name: 'Inicio', url: '/' },
+  { name: 'Socio local en Paraguay', url: '/socio-local-en-paraguay/' },
+];
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Socio local en Paraguay para empresas extranjeras',
+  serviceType: 'Ingeniería civil, permisos y fiscalización de obra para empresas extranjeras',
+  description: 'Sitio, permisos, régimen de maquila, ingeniería y fiscalización de obra para empresas extranjeras que se instalan en Paraguay.',
+  url: 'https://dgingenieriapy.com/socio-local-en-paraguay/',
+  inLanguage: 'es',
+  provider: { '@id': 'https://dgingenieriapy.com/#organization' },
+  areaServed: { '@type': 'Country', name: 'Paraguay' },
+  audience: { '@type': 'BusinessAudience', name: 'Empresas extranjeras que se instalan en Paraguay' },
+  availableChannel: {
+    '@type': 'ServiceChannel',
+    serviceUrl: 'https://dgingenieriapy.com/contacto/',
+    availableLanguage: ['es', 'en'],
+  },
+};
+---
+
+<Base
+  title="Socio local en Paraguay para empresas extranjeras"
+  description="Sitio, permisos, régimen de maquila, ingeniería y fiscalización de obra para empresas extranjeras que se instalan en Paraguay."
+  preloadImg="/img/obras_civiles.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  </Fragment>
+
+  <PageHero
+    img="/img/obras_civiles.jpg"
+    imgAlt="Obra civil en Paraguay"
+    kicker="Socio local · Empresas extranjeras"
+    title="Socio local en Paraguay"
+    titleAccent="para empresas extranjeras"
+    subtitle="Sitio, permisos, régimen de maquila y obra para la empresa que se instala en Paraguay. DG ejecuta la ingeniería y la fiscalización, y coordina a los especialistas."
+    height="md"
+  >
+    <Button href="/contacto/" variant="primary" magnetic>Consultar proyecto</Button>
+    <Button href="/proyectos/" variant="ghost-dark">Ver proyectos</Button>
+  </PageHero>
+
+  <!-- CONDICIONES DEL PAIS -->
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Paraguay"
+      title="Condiciones"
+      titleAccent="para instalar una planta"
+      align="center"
+      class="mb-4"
+    />
+    <p class="text-[15px] text-gray-neutral text-center mb-12">Datos al 19-12-2026, con su norma o fuente.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {pais.map((d) => (
+        <div class="bg-cream rounded-xl p-6 border border-slate-dg/[0.08] flex flex-col" data-animate>
+          <p class="text-[11px] font-semibold uppercase tracking-[2px] text-slate-dg/55 mb-3">{d.rotulo}</p>
+          <p class="text-[15px] font-semibold text-slate-dg leading-snug mb-4 flex-1">{d.dato}</p>
+          <p class="text-[12.5px] text-slate-dg/60 border-t border-slate-dg/10 pt-3">{d.fuente}</p>
+        </div>
+      ))}
+    </div>
+    <p class="text-[12.5px] text-slate-dg/60 text-center mt-6 max-w-[820px] mx-auto">ACE 18: Acuerdo de Complementación Económica del Mercosur. MIC: Ministerio de Industria y Comercio. ANDE: Administración Nacional de Electricidad.</p>
+    <ul class="max-w-[820px] mx-auto mt-10 space-y-3 list-none pl-0 text-[15px] text-slate-dg/75 leading-relaxed">
+      <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span>Una planta bajo maquila exporta con un tributo único del 1&nbsp;% y vende al Mercosur sin arancel si sus bienes son originarios.</span></li>
+      <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span>Una carga mayor a 6.000&nbsp;kW queda fuera de ese procedimiento y su conexión se consulta con la ANDE en cada caso.</span></li>
+    </ul>
+  </FullBleedSection>
+
+  <!-- PUNTO DE PARTIDA -->
+  <FullBleedSection bg="cream" padding="md">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-5">
+        <SectionHeader
+          kicker="Punto de partida"
+          title="Necesidades de una empresa"
+          titleAccent="sin estructura local"
+        />
+      </div>
+      <ul class="lg:col-span-7 space-y-4 list-none pl-0 text-[15px] text-slate-dg/75 leading-relaxed">
+        {necesidades.map((n) => (
+          <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span class="text-justify hyphens-auto">{n}</span></li>
+        ))}
+      </ul>
+    </div>
+  </FullBleedSection>
+
+  <!-- SERVICIOS POR ETAPA -->
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Servicios"
+      title="Servicios del socio local"
+      titleAccent="por etapa"
+      align="center"
+      class="mb-12"
+    />
+    <ol class="grid grid-cols-1 lg:grid-cols-5 gap-5 list-none pl-0">
+      {etapas.map((e) => (
+        <li class="bg-cream rounded-xl p-6 border border-slate-dg/[0.08] flex lg:flex-col gap-4" data-animate>
+          <span class="w-10 h-10 rounded-full bg-slate-dg text-cream font-extrabold text-[15px] flex items-center justify-center shrink-0" aria-hidden="true">{e.n}</span>
+          <div>
+            <h3 class="text-[16px] font-extrabold tracking-tight text-slate-dg mb-2">{e.titulo}</h3>
+            <p class="text-[13.5px] text-slate-dg/65 leading-relaxed">{e.servicios}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <ul class="max-w-[960px] mx-auto mt-12 space-y-4 list-none pl-0 text-[15px] text-slate-dg/75 leading-relaxed">
+      {alcance.map((a) => (
+        <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span class="text-justify hyphens-auto"><strong class="text-slate-dg">{a.rotulo}</strong> {a.texto}</span></li>
+      ))}
+    </ul>
+  </FullBleedSection>
+
+  <!-- SERVICIOS POR INDUSTRIA -->
+  <FullBleedSection bg="cream-deep" padding="md">
+    <SectionHeader
+      kicker="Industrias"
+      title="Servicios"
+      titleAccent="por industria"
+      align="center"
+      class="mb-12"
+    />
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+      {industrias.map((i) => (
+        <a href={i.href} class="group bg-white rounded-xl p-6 border border-slate-dg/[0.08] shadow-sm hover:shadow-md transition-shadow flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-arena" data-animate>
+          <h3 class="text-[16px] font-extrabold tracking-tight text-slate-dg mb-2 group-hover:text-arena transition-colors">{i.titulo}</h3>
+          <p class="text-[13.5px] text-slate-dg/65 leading-relaxed flex-1">{i.texto}</p>
+          <span class="text-[13px] font-semibold text-slate-dg mt-4">Ver sector <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      ))}
+    </div>
+    <p class="text-[12.5px] text-slate-dg/60 text-center mt-6">MOPC: Ministerio de Obras Públicas y Comunicaciones. DINAC: Dirección Nacional de Aeronáutica Civil.</p>
+    {cremaLive && (
+      <p class="text-center text-[14px] text-slate-dg/70 mt-6">Insight: <a href="/blog/contratos-crema-criterios-para-elegir-socio-local/" class="text-slate-dg font-semibold underline decoration-arena/50 hover:decoration-arena underline-offset-4 transition-colors">Contratos CREMA en Paraguay: criterios para elegir el socio local</a></p>
+    )}
+  </FullBleedSection>
+
+  <!-- ANTECEDENTES -->
+  <FullBleedSection bg="cream" padding="md">
+    <SectionHeader
+      kicker="Experiencia"
+      title="Antecedentes"
+      titleAccent="de la firma"
+      align="center"
+      class="mb-12"
+    />
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+      {metricas.map((m) => (
+        <MetricBlock value={m.value} label={m.label} size="md" align="center" />
+      ))}
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {antecedentes.map((p) => (
+        <div class="bg-white rounded-xl p-6 border border-slate-dg/[0.08]" data-animate>
+          <h3 class="text-[16px] font-extrabold tracking-tight text-slate-dg mb-1">{p.proyecto}</h3>
+          <p class="text-[12px] font-semibold uppercase tracking-[1.5px] text-slate-dg/55 mb-3">{p.cliente}</p>
+          <p class="text-[13.5px] text-slate-dg/65 leading-relaxed">{p.alcance}</p>
+        </div>
+      ))}
+    </div>
+    <div class="flex justify-center mt-10">
+      <Button href="/proyectos/" variant="secondary">Ver todos los proyectos</Button>
+    </div>
+  </FullBleedSection>
+
+  <FaqSection faqs={faqs} lang="es" kicker="Socio local" title="Preguntas" titleAccent="frecuentes" bg="white" />
+
+  <!-- CIERRE -->
+  <section class="relative py-20 md:py-28 overflow-hidden">
+    <div class="absolute inset-0 bg-slate-dg"></div>
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
+      <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">Consultas en español o en inglés</h2>
+      <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Respuesta en 48 horas hábiles. La firma suscribe un acuerdo de confidencialidad cuando el proyecto lo requiere.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/sectores/" variant="ghost-dark" size="lg">Ver sectores</Button>
+      </div>
+    </div>
+  </section>
+</Base>

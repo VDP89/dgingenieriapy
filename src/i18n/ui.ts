@@ -85,6 +85,7 @@ export const ui = {
   es: {
     'nav.about': 'Nosotros',
     'nav.sectors': 'Sectores',
+    'nav.localPartner': 'Socio local',
     'nav.projects': 'Proyectos',
     'nav.ai': 'Soluciones IA',
     'nav.insights': 'Insights',
@@ -121,6 +122,7 @@ export const ui = {
   en: {
     'nav.about': 'About',
     'nav.sectors': 'Sectors',
+    'nav.localPartner': 'Local partner',
     'nav.projects': 'Projects',
     'nav.ai': 'AI Solutions',
     'nav.insights': 'Insights',
@@ -182,6 +184,7 @@ export function nav(lang: Lang) {
     home: p('/'),
     about: p('/nosotros'),
     sectors: p('/sectores'),
+    localPartner: p('/socio-local-en-paraguay'),
     projects: p('/proyectos'),
     ai: p('/soluciones-ia'),
     insights: p('/blog'),

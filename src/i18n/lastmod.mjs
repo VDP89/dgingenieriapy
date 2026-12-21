@@ -8,6 +8,7 @@ export const lastmod = {
   '/': '2026-12-07',
   '/blog': '2026-12-29',
   '/blog/contratos-crema-criterios-para-elegir-socio-local': '2026-12-29',
+  '/blog/barrios-con-lagunas-prever-la-lluvia-el-rio-y-el-entorno': '2026-12-23',
   '/blog/energia-paraguay-lo-que-la-tarifa-no-dice': '2026-12-07',
   '/blog/fiscalizacion-con-visibilidad': '2026-12-07',
   '/blog/lagunas-sin-salida-el-nivel-fija-las-cotas': '2026-12-07',
@@ -23,6 +24,7 @@ export const lastmod = {
   '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades': '2026-12-07',
   '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you': '2026-12-07',
   '/en/insights/reducing-risk-when-preparing-a-bid': '2026-12-07',
+  '/en/local-partner-in-paraguay': '2026-12-19',
   '/en/projects': '2026-12-07',
   '/en/sectors': '2026-12-07',
   '/en/sectors/aerial-survey-and-terrain-modelling': '2026-12-07',
@@ -46,5 +48,6 @@ export const lastmod = {
   '/sectores/solar': '2026-12-07',
   '/sectores/urbanizaciones': '2026-12-07',
   '/sectores/vialidad': '2026-12-07',
+  '/socio-local-en-paraguay': '2026-12-19',
   '/soluciones-ia': '2026-12-07',
 };

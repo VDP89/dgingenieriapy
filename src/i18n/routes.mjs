@@ -27,6 +27,7 @@ export const routeMap = {
   '/sectores/relevamiento-aereo': '/en/sectors/aerial-survey-and-terrain-modelling',
   '/proyectos': '/en/projects',
   '/soluciones-ia': '/en/ai-solutions',
+  '/socio-local-en-paraguay': '/en/local-partner-in-paraguay',
   '/blog': '/en/insights',
   '/contacto': '/en/contact',
   '/blog/energia-paraguay-lo-que-la-tarifa-no-dice':

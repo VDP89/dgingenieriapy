@@ -1,0 +1,290 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import FullBleedSection from '../../components/FullBleedSection.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import Button from '../../components/Button.astro';
+import MetricBlock from '../../components/MetricBlock.astro';
+import FaqSection from '../../components/FaqSection.astro';
+
+/*
+ * "Local partner in Paraguay" page. Text approved by Victor on 19-12-2026:
+ * 05_IMAGEN_COMUNICACION/07_AGENCIA_DIGITAL/02_CONTENIDO_ESTRATEGICO/IMG_PAGINA_SOCIO_LOCAL_ES_EN_2026-12-19_v0_2.md
+ * Text changes go to that .md first (Regla 12).
+ */
+
+// The CREMA Insight ships on 29-12-2026 from another branch. The link only renders when
+// that page exists in this build; otherwise the section would link to a 404 until then.
+const cremaLive =
+  Object.keys(import.meta.glob('./insights/crema-contracts-in-paraguay-choosing-a-local-partner.astro')).length > 0;
+
+const country = [
+  { label: 'Maquila regime', figure: 'Single 1% tax on the higher of value added and the export invoice', source: 'Law 7547/2025, art. 37' },
+  { label: 'Corporate income tax', figure: 'General rate of 10%', source: 'Law 6380/2019' },
+  { label: 'Mercosur', figure: 'Zero duty for goods of Mercosur origin; automotive and sugar follow their own regimes', source: 'ACE 18, art. 2' },
+  { label: 'European Union', figure: 'EU–Mercosur interim trade agreement provisionally applied since 1 May 2026, with Paraguay among the parties', source: 'European Commission, 30 April 2026' },
+  { label: 'Maquila exports', figure: '61% of exports go to Brazil; 78% to Mercosur, Brazil included', source: 'MIC, year to July 2026, preliminary figures' },
+  { label: 'Load connectable under PCO-19', figure: 'Up to 6,000 kW at medium voltage, after a prior consultation', source: 'ANDE, PCO-19, Resolution P/N 49634/2024' },
+];
+
+const needs = [
+  'A company arriving with no office in Paraguay needs a site with access, drainage, water and a power connection.',
+  'It also needs environmental and municipal permits, utility feasibility letters and, if it exports, a maquila program.',
+  'Construction needs a design, local contractors and site reporting in the head office’s language.',
+  'Each procedure has its own agency and timeline, and together they set the construction start date.',
+  'On this page, a local partner is the engineering firm that represents the company technically in Paraguay. Legal representation and equity stay with the company.',
+];
+
+const stages = [
+  { n: '1', title: 'Site assessment', services: 'Site comparison, drone survey, topography, flood risk, access, available power and water' },
+  { n: '2', title: 'Permits and regime', services: 'Environmental assessment, municipal approval, utility feasibility, maquila program with specialists' },
+  { n: '3', title: 'Design', services: 'Masterplan, building pads, earthworks, internal roads, drainage, specifications, quantities and budget' },
+  { n: '4', title: 'Contracting the works', services: 'Technical specifications, quantities and reference budget for contracting the works' },
+  { n: '5', title: 'Construction', services: 'Construction supervision, earned-value progress and cost control, owner’s engineer' },
+];
+
+const scope = [
+  { label: 'Delivered directly by DG:', text: 'aerial survey with its own drones and terrain modeling, hydrology and flood assessment, earthworks and building pads, internal roads and heavy-transport access, site masterplan and net usable area, technical specifications, quantity take-off and budget, and construction supervision.' },
+  { label: 'Coordinated by DG, executed by specialists:', text: 'geotechnical campaigns and laboratory testing, high-voltage electrical engineering, environmental impact assessment with MADES (Ministry of Environment and Sustainable Development), and legal and tax advice for the maquila program. DG manages the scope, the interfaces and the quality of what comes back.' },
+  { label: 'Outside any engineer’s scope:', text: 'the commercial negotiation of firm power and tariff, and any submission that has to be signed by whoever holds title to the site. DG prepares the technical case; the owner signs it.' },
+];
+
+const industries = [
+  { title: 'Manufacturing for Mercosur', text: 'Assembly and component plants under maquila: site, building pads, freight access and permits', href: '/en/sectors/industrial-plants/' },
+  { title: 'Agribusiness', text: 'Processing plants: building pads, drainage, heavy-transport access and supervision', href: '/en/sectors/industrial-plants/' },
+  { title: 'Ports and waterways', text: 'Port and river engineering studies on the Paraguay–Paraná waterway', href: '/en/sectors/ports-and-waterways/' },
+  { title: 'Solar and data centers', text: 'Site feasibility, civil works and regulatory framing under Law 7599/2025 on renewable energy', href: '/en/sectors/solar-and-data-centers/' },
+  { title: 'Public and multilateral works', text: 'Local consortium partner for MOPC and multilateral-bank tenders', href: '/en/sectors/roads-and-highways/' },
+  { title: 'Real estate development', text: 'Subdivisions, residential developments and buildings: feasibility, design and supervision', href: '/en/sectors/land-development/' },
+  { title: 'Business aviation', text: 'Private runways, taxiways, aprons and hangars under DINAC rules', href: '/en/sectors/airports-and-runways/' },
+  { title: 'Terrain data', text: 'Aerial survey and digital terrain models to compare and choose sites', href: '/en/sectors/aerial-survey-and-terrain-modelling/' },
+];
+
+const metrics = [
+  { value: '10+', label: 'Years of experience' },
+  { value: '1,000+', label: 'Kilometers of roads' },
+  { value: '50+', label: 'Projects' },
+];
+
+const record = [
+  { project: 'Routes PY05, PY12 and PY22', client: 'IDB, for MOPC', scope: 'Feasibility, tender documents, design review and final design' },
+  { project: 'Industrial park and data center, Alto Paraná', client: 'Private investor group', scope: 'Feasibility and project management, 200 MW planned demand, in progress' },
+  { project: 'Solar generation, Chaco', client: 'Private investor group', scope: 'Feasibility and project management, 140 MW, in progress' },
+  { project: 'FLUODER SAECA plant access, Villeta', client: 'EPC EAS', scope: 'Internal site access roads' },
+  { project: 'Puerto Torocuá', client: 'Grupo Favero', scope: 'Engineering studies' },
+  { project: 'Gulfstream G650 hangar', client: 'JOPLA', scope: 'Airside engineering under DINAC rules' },
+];
+
+const faqs = [
+  {
+    q: 'What does a local partner do for a foreign company setting up in Paraguay?',
+    a: 'It gives the company one technical point of contact for the site, the engineering and the construction. DG assesses sites, designs the civil works and supervises construction. It also coordinates the permit and regime specialists, in English or Spanish.',
+  },
+  {
+    q: 'What is Paraguay’s maquila regime?',
+    a: 'It is the regime for a Paraguayan company that, under contract with a foreign parent, processes goods for export or provides services used abroad. Law 7547/2025 sets a single 1% tax on the higher of the value added in Paraguay and the export invoice (art. 37). Each program is approved by a joint resolution of the ministries of Industry and Trade and of Economy and Finance (art. 5).',
+  },
+  {
+    q: 'Do goods made in Paraguay enter Brazil free of import duty?',
+    a: 'They enter free of import duty when they are of Mercosur origin (ACE 18, art. 2). Automotive and sugar follow their own regimes. Brazil’s internal taxes, such as IPI and ICMS, still apply.',
+  },
+  {
+    q: 'How much power can a new plant connect in Paraguay?',
+    a: 'A load of up to 6,000 kW applies for a medium-voltage connection under ANDE’s PCO-19 procedure, after a prior consultation. A larger load falls outside that procedure, and its connection is discussed with ANDE case by case. DG prepares the technical case for the site; the company that holds the supply contract leads the power negotiation.',
+  },
+  {
+    q: 'Which permits does an industrial plant need in Paraguay?',
+    a: 'The main ones are the environmental impact assessment with MADES (Law 294/1993) and municipal approvals. The plant also obtains power feasibility from ANDE and, depending on the area, water feasibility from ESSAP, the national water and sanitation company. A maquila exporter also needs its approved program.',
+  },
+  {
+    q: 'Does DG work in English and sign non-disclosure agreements?',
+    a: 'DG works in English and Spanish and answers inquiries within 48 business hours. When a project requires a non-disclosure agreement before discussing scope, the firm signs one.',
+  },
+];
+
+const breadcrumbs = [
+  { name: 'Home', url: '/en/' },
+  { name: 'Local partner in Paraguay', url: '/en/local-partner-in-paraguay/' },
+];
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Local partner in Paraguay for foreign companies',
+  serviceType: 'Civil engineering, permitting and construction supervision for foreign companies',
+  description: 'Site, permits, maquila regime, engineering and construction supervision for foreign companies setting up in Paraguay.',
+  url: 'https://dgingenieriapy.com/en/local-partner-in-paraguay/',
+  inLanguage: 'en',
+  provider: { '@id': 'https://dgingenieriapy.com/#organization' },
+  areaServed: { '@type': 'Country', name: 'Paraguay' },
+  audience: { '@type': 'BusinessAudience', name: 'Foreign companies setting up in Paraguay' },
+  availableChannel: {
+    '@type': 'ServiceChannel',
+    serviceUrl: 'https://dgingenieriapy.com/en/contact/',
+    availableLanguage: ['en', 'es'],
+  },
+};
+---
+
+<Base
+  title="Local partner in Paraguay for foreign companies"
+  description="Site, permits, maquila regime, engineering and construction supervision for foreign companies setting up in Paraguay."
+  preloadImg="/img/obras_civiles.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  </Fragment>
+
+  <PageHero
+    img="/img/obras_civiles.jpg"
+    imgAlt="Civil works in Paraguay"
+    kicker="Local partner · Foreign companies"
+    title="Local partner in Paraguay"
+    titleAccent="for foreign companies"
+    subtitle="Site, permits, maquila regime and construction for companies setting up in Paraguay. DG delivers the engineering and the construction supervision, and coordinates the specialists."
+    height="md"
+  >
+    <Button href="/en/contact/" variant="primary" magnetic>Discuss a project</Button>
+    <Button href="/en/projects/" variant="ghost-dark">See projects</Button>
+  </PageHero>
+
+  <!-- COUNTRY CONDITIONS -->
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Paraguay"
+      title="Conditions"
+      titleAccent="for setting up a plant"
+      align="center"
+      class="mb-4"
+    />
+    <p class="text-[15px] text-gray-neutral text-center mb-12">Figures as of 19 December 2026, with their law or source.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {country.map((d) => (
+        <div class="bg-cream rounded-xl p-6 border border-slate-dg/[0.08] flex flex-col" data-animate>
+          <p class="text-[11px] font-semibold uppercase tracking-[2px] text-slate-dg/55 mb-3">{d.label}</p>
+          <p class="text-[15px] font-semibold text-slate-dg leading-snug mb-4 flex-1">{d.figure}</p>
+          <p class="text-[12.5px] text-slate-dg/60 border-t border-slate-dg/10 pt-3">{d.source}</p>
+        </div>
+      ))}
+    </div>
+    <p class="text-[12.5px] text-slate-dg/60 text-center mt-6 max-w-[820px] mx-auto">ACE 18: Mercosur Economic Complementation Agreement. MIC: Ministry of Industry and Trade. ANDE: National Electricity Administration, Paraguay’s state utility.</p>
+    <ul class="max-w-[820px] mx-auto mt-10 space-y-3 list-none pl-0 text-[15px] text-slate-dg/75 leading-relaxed">
+      <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span>A maquila plant exports under a single 1% tax and sells into Mercosur free of import duty when its goods are originating.</span></li>
+      <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span>A load above 6,000&nbsp;kW falls outside that procedure, and its connection is discussed with ANDE case by case.</span></li>
+    </ul>
+  </FullBleedSection>
+
+  <!-- STARTING POINT -->
+  <FullBleedSection bg="cream" padding="md">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-5">
+        <SectionHeader
+          kicker="Starting point"
+          title="Needs of a company"
+          titleAccent="with no local structure"
+        />
+      </div>
+      <ul class="lg:col-span-7 space-y-4 list-none pl-0 text-[15px] text-slate-dg/75 leading-relaxed">
+        {needs.map((n) => (
+          <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span class="text-justify hyphens-auto">{n}</span></li>
+        ))}
+      </ul>
+    </div>
+  </FullBleedSection>
+
+  <!-- SERVICES BY STAGE -->
+  <FullBleedSection bg="white" padding="md">
+    <SectionHeader
+      kicker="Services"
+      title="Local partner services"
+      titleAccent="by stage"
+      align="center"
+      class="mb-12"
+    />
+    <ol class="grid grid-cols-1 lg:grid-cols-5 gap-5 list-none pl-0">
+      {stages.map((s) => (
+        <li class="bg-cream rounded-xl p-6 border border-slate-dg/[0.08] flex lg:flex-col gap-4" data-animate>
+          <span class="w-10 h-10 rounded-full bg-slate-dg text-cream font-extrabold text-[15px] flex items-center justify-center shrink-0" aria-hidden="true">{s.n}</span>
+          <div>
+            <h3 class="text-[16px] font-extrabold tracking-tight text-slate-dg mb-2">{s.title}</h3>
+            <p class="text-[13.5px] text-slate-dg/65 leading-relaxed">{s.services}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <ul class="max-w-[960px] mx-auto mt-12 space-y-4 list-none pl-0 text-[15px] text-slate-dg/75 leading-relaxed">
+      {scope.map((a) => (
+        <li class="flex gap-3"><span class="text-arena font-bold" aria-hidden="true">&rarr;</span><span class="text-justify hyphens-auto"><strong class="text-slate-dg">{a.label}</strong> {a.text}</span></li>
+      ))}
+    </ul>
+  </FullBleedSection>
+
+  <!-- SERVICES BY INDUSTRY -->
+  <FullBleedSection bg="cream-deep" padding="md">
+    <SectionHeader
+      kicker="Industries"
+      title="Services"
+      titleAccent="by industry"
+      align="center"
+      class="mb-12"
+    />
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+      {industries.map((i) => (
+        <a href={i.href} class="group bg-white rounded-xl p-6 border border-slate-dg/[0.08] shadow-sm hover:shadow-md transition-shadow flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-arena" data-animate>
+          <h3 class="text-[16px] font-extrabold tracking-tight text-slate-dg mb-2 group-hover:text-arena transition-colors">{i.title}</h3>
+          <p class="text-[13.5px] text-slate-dg/65 leading-relaxed flex-1">{i.text}</p>
+          <span class="text-[13px] font-semibold text-slate-dg mt-4">View sector <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      ))}
+    </div>
+    <p class="text-[12.5px] text-slate-dg/60 text-center mt-6">MOPC: Ministry of Public Works and Communications. DINAC: National Civil Aviation Authority.</p>
+    {cremaLive && (
+      <p class="text-center text-[14px] text-slate-dg/70 mt-6">Insight: <a href="/en/insights/crema-contracts-in-paraguay-choosing-a-local-partner/" class="text-slate-dg font-semibold underline decoration-arena/50 hover:decoration-arena underline-offset-4 transition-colors">CREMA contracts in Paraguay: criteria for choosing a local partner</a></p>
+    )}
+  </FullBleedSection>
+
+  <!-- TRACK RECORD -->
+  <FullBleedSection bg="cream" padding="md">
+    <SectionHeader
+      kicker="Experience"
+      title="Track"
+      titleAccent="record"
+      align="center"
+      class="mb-12"
+    />
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+      {metrics.map((m) => (
+        <MetricBlock value={m.value} label={m.label} size="md" align="center" />
+      ))}
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {record.map((p) => (
+        <div class="bg-white rounded-xl p-6 border border-slate-dg/[0.08]" data-animate>
+          <h3 class="text-[16px] font-extrabold tracking-tight text-slate-dg mb-1">{p.project}</h3>
+          <p class="text-[12px] font-semibold uppercase tracking-[1.5px] text-slate-dg/55 mb-3">{p.client}</p>
+          <p class="text-[13.5px] text-slate-dg/65 leading-relaxed">{p.scope}</p>
+        </div>
+      ))}
+    </div>
+    <div class="flex justify-center mt-10">
+      <Button href="/en/projects/" variant="secondary">See all projects</Button>
+    </div>
+  </FullBleedSection>
+
+  <FaqSection faqs={faqs} lang="en" kicker="Local partner" title="Frequently asked" titleAccent="questions" bg="white" />
+
+  <!-- CLOSING -->
+  <section class="relative py-20 md:py-28 overflow-hidden">
+    <div class="absolute inset-0 bg-slate-dg"></div>
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
+      <h2 class="text-display text-cream text-3xl md:text-[44px] mb-4">Inquiries in English or Spanish</h2>
+      <p class="text-cream/45 text-base md:text-lg mb-10 max-w-[560px] mx-auto">Reply within 48 business hours. The firm signs a non-disclosure agreement when the project requires one.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button href="/en/contact/" variant="primary" size="lg">Send an inquiry</Button>
+        <Button href="/en/sectors/" variant="ghost-dark" size="lg">See sectors</Button>
+      </div>
+    </div>
+  </section>
+</Base>
