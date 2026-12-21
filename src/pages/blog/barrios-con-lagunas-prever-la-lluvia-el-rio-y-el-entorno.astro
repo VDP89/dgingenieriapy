@@ -1,0 +1,253 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import FullBleedSection from '../../components/FullBleedSection.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import Button from '../../components/Button.astro';
+
+const pubDate = "23 de diciembre de 2026";
+const readTime = "5 min de lectura";
+
+const titulo = "Barrios con lagunas: prever la lluvia, el río y el entorno";
+const desc = "Qué escenarios estudia el proyecto de un barrio con lagunas cerca del río: el área que aporta agua, la lluvia con crecida y la mitigación de cada decisión.";
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = "Barrios con lagunas: lluvia, río y entorno";
+const ogImg = 'https://dgingenieriapy.com/img/insight-barrio-lagunas-entorno.jpg';
+
+// JSON-LD: Article — pieza editorial citable + entity SEO
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: titulo,
+  description: desc,
+  image: ogImg,
+  author: { '@id': 'https://victordelpuerto.com/#person' },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://dgingenieriapy.com/#organization',
+    name: 'DG Ingeniería SRL',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://dgingenieriapy.com/img/dg-isotipo.png',
+    },
+  },
+  datePublished: '2026-12-23',
+  dateModified: '2026-12-23',
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': 'https://dgingenieriapy.com/blog/barrios-con-lagunas-prever-la-lluvia-el-rio-y-el-entorno/',
+  },
+  inLanguage: 'es-PY',
+  articleSection: "Urbanizaciones y drenaje",
+  keywords: "drenaje de urbanizaciones, barrios con lagunas, estudio hidrológico, crecida del río Paraná, mitigación ambiental, movimiento de suelos, urbanizaciones en Paraguay",
+};
+
+const breadcrumbs = [
+  { name: 'Inicio', url: '/' },
+  { name: 'Insights', url: '/blog/' },
+  { name: titulo, url: '/blog/barrios-con-lagunas-prever-la-lluvia-el-rio-y-el-entorno/' },
+];
+---
+
+<Base
+  title={seoTitulo}
+  description={desc}
+  ogImage={ogImg}
+  preloadImg="/img/insight-barrio-lagunas-entorno.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <PageHero
+    img="/img/insight-barrio-lagunas-entorno.jpg"
+    imgAlt="Vista de dron de una laguna con taludes de pasto y monte existente en un desarrollo residencial en obra"
+    kicker="Insights · Urbanizaciones"
+    title="Barrios con lagunas:"
+    titleAccent="prever la lluvia, el río y el entorno"
+    subtitle="Qué escenarios estudia el proyecto de un barrio con lagunas cerca del río Paraná: el área que aporta agua, la lluvia con el río en crecida y la medida de mitigación de cada decisión."
+    height="md"
+  >
+    <Button href="/contacto/" variant="primary" magnetic>Realizar consulta</Button>
+    <Button href="/sectores/urbanizaciones/" variant="ghost-dark">Ver el servicio</Button>
+  </PageHero>
+
+  <!-- Meta info -->
+  <section class="border-b border-slate-dg/10 bg-cream">
+    <div class="max-w-[820px] mx-auto px-5 md:px-8 py-5 flex items-center gap-5 text-[12.5px] text-slate-dg/55 tracking-wide">
+      <span class="font-semibold uppercase tracking-[2px] text-slate-dg/70 text-[11px]">Insight #6</span>
+      <span aria-hidden="true">·</span>
+      <span>{pubDate}</span>
+      <span aria-hidden="true">·</span>
+      <span>{readTime}</span>
+    </div>
+  </section>
+
+  <!-- Introducción -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <p class="text-[19px] text-slate-dg leading-[1.7] font-medium">
+        El 17 de diciembre de 2026 el río Paraná llegó a 6,52 m en Ayolas, más de dos metros por encima de su nivel crítico, y la zona contaba 892 familias damnificadas, según <a href="https://www.lanacion.com.py/pais/2026/12/17/rio-parana-supero-la-marca-critica-por-202-metros-y-refuerzan-asistencia-a-familias-damnificadas/" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg" target="_blank" rel="noopener noreferrer">La Nación</a>. Las lluvias intensas de El Niño pueden extenderse durante el primer semestre de 2027, de acuerdo con el pronóstico de Meteorología <a href="https://www.lanacion.com.py/pais/2026/09/02/fenomeno-el-nino-paraguay-reporta-primeras-senales-y-se-extenderia-hasta-el-2027/" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg" target="_blank" rel="noopener noreferrer">publicado en septiembre</a>.
+      </p>
+
+      <p>
+        Es una temporada difícil para la zona y obliga a revisar cómo se proyecta cerca del agua. Esta nota presenta los criterios aplicados en un desarrollo residencial con lagunas en Corateí, Ayolas, hoy en obra. DG participa con el movimiento de suelos, la vialidad y el estudio de hidrología y drenaje, junto con un hidrólogo externo.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 1. El área de estudio -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="1. El área de estudio" />
+
+      <p>
+        Tres superficies drenan hacia las lagunas del barrio.
+      </p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-[560px] text-[15px] leading-[1.6] border-collapse">
+          <thead><tr class="border-b-2 border-slate-dg/20 text-left"><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Superficie</th><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Extensión</th><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Llegada del agua</th></tr></thead>
+          <tbody>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Cuenca exterior, al otro lado de la ruta</th><td class="py-2 pr-4">2,22 km²</td><td class="py-2 pr-4">Por la alcantarilla existente bajo la ruta</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Predio</th><td class="py-2 pr-4">42,83 ha</td><td class="py-2 pr-4">Por las calles, los lotes y el propio espejo de agua</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Predios vecinos</th><td class="py-2 pr-4">33,59 ha</td><td class="py-2 pr-4">Por escurrimiento natural</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Por cada hectárea del predio que drena a las lagunas hay unas seis de afuera. Por eso el estudio incluyó la cuenca completa, los predios vecinos y el recorrido del agua después de salir del barrio, hasta un estanque conectado al río.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 2. Los escenarios -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="2. Los escenarios" />
+
+      <ul class="list-disc pl-6 space-y-3 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Lluvia.</strong> Se modelaron 108 lluvias de distinta intensidad y duración, con recurrencias de 2 a 100 años. La lluvia de 100 años tiene, cada año, una probabilidad de 1 en 100 de ser igualada o superada.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Río.</strong> El modelo supone el Paraná en crecida durante toda la lluvia. Las dos condiciones se estudian juntas porque el nivel del río influye en la salida de las lagunas.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Recurrencia.</strong> Las lagunas, su entrada y su salida se diseñaron para la lluvia de 25 años y se verificaron para la de 100.</li>
+      </ul>
+
+      <figure class="!mt-10">
+        <img
+          src="/img/insight-barrio-lagunas-modelo-3d.jpg"
+          alt="Vista del modelo 3D del estudio: lagunas interconectadas en su nivel normal, dos cruces de calle proyectados, monte existente y movimiento de suelos, sobre la ortofoto de dron."
+          width="1400" height="1199" loading="lazy" decoding="async"
+          class="w-full h-auto border border-slate-dg/10"
+        />
+        <figcaption class="mt-3 text-[13px] leading-[1.5] text-slate-dg/60">
+          Modelo 3D del estudio sobre la ortofoto de dron: lagunas en su nivel normal y cruces de calle proyectados. Sin escala.
+        </figcaption>
+      </figure>
+    </article>
+  </FullBleedSection>
+
+  <!-- 3. Las decisiones y su mitigación -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="3. Las decisiones y su mitigación" />
+
+      <p>
+        El proyecto buscó reducir la intervención sobre el terreno. Cada decisión se definió con su efecto y con la medida que lo mitiga.
+      </p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-[560px] text-[15px] leading-[1.6] border-collapse">
+          <thead><tr class="border-b-2 border-slate-dg/20 text-left"><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Decisión</th><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Efecto por mitigar</th><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Medida</th></tr></thead>
+          <tbody>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Relleno</th><td class="py-2 pr-4">Ocupación del terreno natural</td><td class="py-2 pr-4">Relleno solo en los sectores que lo necesitan y restricción en los bordes más expuestos al agua</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Lagunas artificiales</th><td class="py-2 pr-4">Excavación</td><td class="py-2 pr-4">Ubicación en sectores que ya eran bajos</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Uso del suelo</th><td class="py-2 pr-4">Pérdida de lagunas naturales y cauces</td><td class="py-2 pr-4">Áreas no urbanizables o de baja intervención</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Taludes</th><td class="py-2 pr-4">Erosión por lluvia</td><td class="py-2 pr-4">Pendientes suaves con cobertura de pasto</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Suelo superficial</th><td class="py-2 pr-4">Pérdida de suelo orgánico</td><td class="py-2 pr-4">Separación antes del relleno y reposición posterior</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Calles sobre las lagunas</th><td class="py-2 pr-4">Corte del paso del agua</td><td class="py-2 pr-4">Alcantarillas que mantienen unidas las lagunas</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Descarga</th><td class="py-2 pr-4">Erosión aguas abajo</td><td class="py-2 pr-4">Recorrido por el cauce natural rectificado, con pasto, y con piedra donde el agua se acelera</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        La vegetación existente se conserva en la mayor medida posible.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 4. La obra durante diciembre -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="4. La obra durante diciembre" />
+
+      <p>
+        Según los datos informados por la obra, a mediados de diciembre cayeron cerca de 300 mm de lluvia en dos días, con el río en ascenso. Estos son los resultados hasta la fecha:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-3 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">Las lagunas se mantuvieron por debajo del nivel máximo previsto en el estudio y volvieron a su nivel normal en alrededor de un día.</li>
+        <li class="pl-1">Los sectores rellenados están en la cota que el proyecto definió para la crecida del río.</li>
+        <li class="pl-1">La lluvia dejó retrasos leves y trabajos de mantenimiento.</li>
+      </ul>
+
+      <p>
+        Son resultados parciales. La temporada de lluvias continúa, la obra sigue en ejecución, incluida la salida de las lagunas, y todavía quedan verificaciones por hacer.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 5. Preguntas para un proyecto cerca del agua -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="5. Preguntas para un proyecto cerca del agua" />
+
+      <ol class="list-decimal pl-6 space-y-3 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">Qué superficie de fuera del predio aporta agua y por dónde entra.</li>
+        <li class="pl-1">Qué ocurre cuando una lluvia intensa coincide con el río crecido.</li>
+        <li class="pl-1">Hacia dónde va el agua que sale y qué recibe el entorno aguas abajo.</li>
+        <li class="pl-1">Qué sectores conviene mantener en su estado natural.</li>
+        <li class="pl-1">Qué medida de mitigación acompaña a cada relleno, excavación y descarga.</li>
+        <li class="pl-1">Qué se va a observar en la obra para contrastarlo con el estudio.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 6. Un solo estudio para el agua, el suelo y el ambiente -->
+  <FullBleedSection bg="cream-deep" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="6. Un solo estudio para el agua, el suelo y el ambiente" />
+
+      <p>
+        La cota define el relleno, el relleno cambia el escurrimiento y el escurrimiento necesita una salida que el entorno pueda recibir. Por eso los componentes ambiental, hidrológico e hidráulico se analizan en conjunto y se revisan durante la obra. Ese análisis permite que una inversión llegue a una temporada como esta con los escenarios estudiados y con medidas definidas para cada uno.
+      </p>
+
+      <p>
+        DG desarrolla la ingeniería de sitio de urbanizaciones: movimiento de suelos, drenaje, vialidad y relevamiento aéreo. Consulte el detalle en <a href="/sectores/urbanizaciones/" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">Urbanizaciones</a>.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <style>
+    /* Justify de prosa solo en el cuerpo del Insight, no en hero/CTA */
+    article p {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+  </style>
+
+  <section class="relative py-16 md:py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-slate-dg"></div>
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/blog/" variant="ghost-dark" size="lg">Ver más Insights</Button>
+      </div>
+    </div>
+  </section>
+
+</Base>

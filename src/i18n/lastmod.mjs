@@ -6,7 +6,8 @@
  */
 export const lastmod = {
   '/': '2026-12-07',
-  '/blog': '2026-12-15',
+  '/blog': '2026-12-23',
+  '/blog/barrios-con-lagunas-prever-la-lluvia-el-rio-y-el-entorno': '2026-12-23',
   '/blog/energia-paraguay-lo-que-la-tarifa-no-dice': '2026-12-07',
   '/blog/fiscalizacion-con-visibilidad': '2026-12-07',
   '/blog/lagunas-sin-salida-el-nivel-fija-las-cotas': '2026-12-07',
