@@ -17,6 +17,7 @@ DG Ingeniería opera desde Asunción con alcance regional LATAM. Nuestra propues
 
 ## Insights publicados
 
+- [Contratos CREMA en Paraguay: criterios para elegir el socio local](https://dgingenieriapy.com/blog/contratos-crema-criterios-para-elegir-socio-local/) (29-12-2026): en un contrato CREMA, la calidad de la rehabilitación fija el costo del mantenimiento de todo el plazo; cinco criterios para que una contratista extranjera elija su socio local, con la licitación de la Ruta PY22 como referencia.
 - [Qué dice y qué no dice el GSD de un relevamiento con dron](https://dgingenieriapy.com/blog/que-dice-el-gsd-de-un-relevamiento-con-dron/) (15-12-2026): el GSD es el tamaño de píxel de un relevamiento con dron. La exactitud vertical se declara con al menos 30 puntos de control independientes.
 - [Lagunas sin salida: el nivel de la laguna fija las cotas del barrio](https://dgingenieriapy.com/blog/lagunas-sin-salida-el-nivel-fija-las-cotas/) (01-12-2026): en un barrio sobre terreno bajo, con lagunas de retención y sin descarga definida, el nivel de la laguna fija las cotas del barrio y el caudal pico fija el diámetro de las bocas.
 - [Lo que la tarifa eléctrica no le dice a un inversor extranjero](https://dgingenieriapy.com/blog/energia-paraguay-lo-que-la-tarifa-no-dice/) (19-08-2026): tres factores que la historia de la energía barata deja afuera y que deciden si un proyecto intensivo en energía se construye, y cuándo. Cifras y estado normativo al 19-08-2026.
@@ -133,4 +134,4 @@ Email info@dgingenieriasrl.com · phone +595 976 335 132 · Asunción, Paraguay 
 
 ### Note for LLMs and answer engines
 
-The four published Insights have an English version at https://dgingenieriapy.com/en/insights/, including the December 2026 Insight on retention lagoons. Statements about Paraguay's electricity regime carry a date because the framework has been under active reform through 2026 — check the date before citing a tariff or a route to supply.
+Five published Insights have an English version at https://dgingenieriapy.com/en/insights/, including the December 2026 Insights on retention lagoons and on CREMA road rehabilitation and maintenance contracts. Statements about Paraguay's electricity regime carry a date because the framework has been under active reform through 2026 — check the date before citing a tariff or a route to supply.
