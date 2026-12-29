@@ -1,0 +1,202 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PageHero from '../../../components/PageHero.astro';
+import FullBleedSection from '../../../components/FullBleedSection.astro';
+import SectionHeader from '../../../components/SectionHeader.astro';
+import Button from '../../../components/Button.astro';
+import { nav } from '../../../i18n/ui';
+
+const N = nav('en');
+
+const pubDate = 'December 29, 2026';
+const readTime = '4 min read';
+
+const titulo = 'CREMA contracts in Paraguay: criteria for choosing a local partner';
+const desc = 'In a CREMA contract, the quality of the rehabilitation sets the maintenance cost for the whole period. Criteria for choosing a local partner.';
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'CREMA contracts: choosing a local partner';
+const ogImg = 'https://dgingenieriapy.com/img/sector-vial.jpg';
+
+// JSON-LD: Article — pieza editorial citable + entity SEO
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: titulo,
+  description: desc,
+  image: ogImg,
+  author: { '@id': 'https://victordelpuerto.com/#person' },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://dgingenieriapy.com/#organization',
+    name: 'DG Ingeniería SRL',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://dgingenieriapy.com/img/dg-isotipo.png',
+    },
+  },
+  datePublished: '2026-12-29',
+  dateModified: '2026-12-29',
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': 'https://dgingenieriapy.com/en/insights/crema-contracts-in-paraguay-choosing-a-local-partner/',
+  },
+  inLanguage: 'en',
+  articleSection: 'Roads and pavements',
+  keywords: 'CREMA contracts, performance-based road maintenance, local partner, road tenders in Paraguay, MOPC, pavement evaluation, Route PY22',
+};
+
+const breadcrumbs = [
+  { name: 'Home', url: '/en/' },
+  { name: 'Insights', url: '/en/insights/' },
+  { name: titulo, url: '/en/insights/crema-contracts-in-paraguay-choosing-a-local-partner/' },
+];
+---
+
+<Base
+  title={seoTitulo}
+  description={desc}
+  ogImage={ogImg}
+  preloadImg="/img/sector-vial.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <PageHero
+    img="/img/sector-vial.jpg"
+    imgAlt='Paved highway in Paraguay'
+    kicker='Insights · Roads & Highways'
+    title="CREMA contracts in Paraguay:"
+    titleAccent="criteria for choosing a local partner"
+    subtitle="In a CREMA contract, the quality of the rehabilitation sets the maintenance cost for the whole contract period. Five criteria for a foreign contractor choosing its local partner, with the Route PY22 tender as reference."
+    height="md"
+  >
+    <Button href={N.contact} variant="primary" magnetic>Start a conversation</Button>
+    <Button href={N.vialidad} variant="ghost-dark">See the service</Button>
+  </PageHero>
+
+  <!-- Meta info -->
+  <section class="border-b border-slate-dg/10 bg-cream">
+    <div class="max-w-[820px] mx-auto px-5 md:px-8 py-5 flex items-center gap-5 text-[12.5px] text-slate-dg/55 tracking-wide">
+      <span class="font-semibold uppercase tracking-[2px] text-slate-dg/70 text-[11px]">Insight #6</span>
+      <span aria-hidden="true">·</span>
+      <span>{pubDate}</span>
+      <span aria-hidden="true">·</span>
+      <span>{readTime}</span>
+    </div>
+  </section>
+
+  <!-- Introducción -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <p class="text-[19px] text-slate-dg leading-[1.7] font-medium">
+        This note sets out five criteria for a foreign contractor choosing its local partner for a CREMA contract with Paraguay's Ministry of Public Works and Communications (MOPC). The reference case is the tender for Route PY22, 181.3 km between Concepción, Vallemí and San Lázaro.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 1. The CREMA contract -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="1. The CREMA contract" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">CREMA stands for Contrato de Rehabilitación y Mantenimiento, a rehabilitation and maintenance contract based on service levels. The same contractor rehabilitates a road section and maintains it for a period of five to ten years.</li>
+        <li class="pl-1">Maintenance payments depend on indicators of road condition. The indicators cover the pavement, the shoulders, the drainage and the signage.</li>
+        <li class="pl-1">The supervision consultant audits the indicators throughout the contract period. Non-compliance reduces the payment to the contractor.</li>
+        <li class="pl-1">The MOPC applies this model on corridors with multilateral financing.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 2. Rehabilitation and maintenance cost -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="2. Rehabilitation and maintenance cost" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">The quality of the rehabilitation sets the maintenance cost for the whole contract period. A section that is well diagnosed and well built meets the indicators with routine maintenance. The contractor thus keeps the revenue stream assumed in its bid.</li>
+        <li class="pl-1">A rehabilitation with an incomplete diagnosis or poor execution leads to unplanned repairs. That cost comes out of the contractor's margin. Deductions for non-compliance add to that cost.</li>
+        <li class="pl-1">Under a rehabilitation contract without subsequent maintenance, the contractor is liable for the works during the defects liability period. The CREMA extends that liability to the whole contract period. The contractor's interest is aligned with the State's, and the road is managed as an asset.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 3. Criteria for choosing the local partner -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="3. Criteria for choosing the local partner" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Diagnosis of the existing pavement.</strong> The partner measures the structural condition of the section with deflection testing, roughness measurement and a distress inventory. Those data decide which sectors are reconstructed and which are strengthened. A diagnosis error is paid for in every year of maintenance.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Design for the full-period cost.</strong> The partner designs the rehabilitation on the cost of the works plus the cost of maintenance up to the final year. On that basis, each pavement structure option is compared by its performance over time as well as by its initial price.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Soils, materials and drainage of the region.</strong> The partner knows the subgrade soils, the material sources and the rainfall regime of the section. Water that does not drain weakens the base, and the pavement loses indicators.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Own measurement of the indicators.</strong> The partner measures the same indicators the supervision consultant audits, with the same method and ahead of it. The contractor corrects in time and avoids deductions.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Sector experience and a written scope.</strong> The partner knows the MOPC specifications and the rules of the financing institutions. The partnership agreement sets its scope: diagnosis, design and indicator control. With a written scope, each party's contribution is measurable and responsibility is assigned.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 4. The Route PY22 tender -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="4. The Route PY22 tender" />
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-[15px] leading-[1.6] border-collapse">
+          <thead><tr class="border-b-2 border-slate-dg/20 text-left"><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Item</th><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Condition</th></tr></thead>
+          <tbody>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Section</th><td class="py-2">Concepción – Vallemí – San Lázaro, with the access roads to those towns</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Length</th><td class="py-2">181.3 km in three lots</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Pavement</th><td class="py-2">Concrete</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Periods</th><td class="py-2">2 years of rehabilitation and 5 years of maintenance</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Tender</th><td class="py-2">International competitive bidding, ID 488061</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Status at November 28, 2026</th><td class="py-2">Bids under evaluation; award expected in December 2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">In a concrete pavement, the quality of placement sets the maintenance over the five years. Slab thickness, joints, load transfer and curing are the points the partner controls during rehabilitation.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 5. Experience on Route PY22 -->
+  <FullBleedSection bg="cream-deep" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="5. Experience on Route PY22" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">In 2021, DG reviewed and adapted the paving design of the Villa del Rosario – Volendam – San Pablo – PY11 section, 80 km long, under an Inter-American Development Bank (IDB) technical cooperation. The alignment was fitted to the available right of way, without relocating households. The work included a 30 km aerial photogrammetric survey and the design of two industrial access roads.</li>
+        <li class="pl-1">DG works in pavement evaluation and design, road design and performance-based maintenance, as a direct contractor of multilateral institutions.</li>
+      </ol>
+
+      <p>
+        See the services in detail on the <a href={N.pavimentos} class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">Pavement Engineering</a> and <a href={N.vialidad} class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">Roads &amp; Highways</a> pages, and write to us if your company is considering a bid for a CREMA contract in Paraguay.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <style>
+    /* Justify de prosa solo en el cuerpo del Insight, no en hero/CTA */
+    article p {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+  </style>
+
+  <section class="relative py-16 md:py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-slate-dg"></div>
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button href={N.contact} variant="primary" size="lg">Start a conversation</Button>
+        <Button href={N.insights} variant="ghost-dark" size="lg">More Insights</Button>
+      </div>
+    </div>
+  </section>
+
+</Base>

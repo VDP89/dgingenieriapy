@@ -6,7 +6,8 @@
  */
 export const lastmod = {
   '/': '2026-12-07',
-  '/blog': '2026-12-15',
+  '/blog': '2026-12-29',
+  '/blog/contratos-crema-criterios-para-elegir-socio-local': '2026-12-29',
   '/blog/energia-paraguay-lo-que-la-tarifa-no-dice': '2026-12-07',
   '/blog/fiscalizacion-con-visibilidad': '2026-12-07',
   '/blog/lagunas-sin-salida-el-nivel-fija-las-cotas': '2026-12-07',
@@ -16,7 +17,8 @@ export const lastmod = {
   '/en/about': '2026-12-07',
   '/en/ai-solutions': '2026-12-07',
   '/en/contact': '2026-12-07',
-  '/en/insights': '2026-12-07',
+  '/en/insights': '2026-12-29',
+  '/en/insights/crema-contracts-in-paraguay-choosing-a-local-partner': '2026-12-29',
   '/en/insights/construction-supervision-with-real-visibility': '2026-12-07',
   '/en/insights/lagoons-with-no-outlet-the-lagoon-level-sets-the-grades': '2026-12-07',
   '/en/insights/paraguay-energy-what-the-tariff-does-not-tell-you': '2026-12-07',

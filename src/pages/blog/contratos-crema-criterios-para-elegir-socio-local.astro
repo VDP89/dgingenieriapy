@@ -1,0 +1,199 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import FullBleedSection from '../../components/FullBleedSection.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import Button from '../../components/Button.astro';
+
+const pubDate = '29 de diciembre de 2026';
+const readTime = '4 min de lectura';
+
+const titulo = 'Contratos CREMA en Paraguay: criterios para elegir el socio local';
+const desc = 'En un contrato CREMA, la calidad de la rehabilitación fija el costo del mantenimiento de todo el plazo. Criterios para elegir el socio local.';
+// Titulo de pestaña/SEO: la pagina completa lleva el sufijo de marca y debe quedar en 60 caracteres.
+const seoTitulo = 'Contratos CREMA: elegir el socio local';
+const ogImg = 'https://dgingenieriapy.com/img/sector-vial.jpg';
+
+// JSON-LD: Article — pieza editorial citable + entity SEO
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: titulo,
+  description: desc,
+  image: ogImg,
+  author: { '@id': 'https://victordelpuerto.com/#person' },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://dgingenieriapy.com/#organization',
+    name: 'DG Ingeniería SRL',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://dgingenieriapy.com/img/dg-isotipo.png',
+    },
+  },
+  datePublished: '2026-12-29',
+  dateModified: '2026-12-29',
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': 'https://dgingenieriapy.com/blog/contratos-crema-criterios-para-elegir-socio-local/',
+  },
+  inLanguage: 'es-PY',
+  articleSection: 'Vialidad y pavimentos',
+  keywords: 'contratos CREMA, rehabilitación y mantenimiento por niveles de servicio, socio local, licitaciones viales en Paraguay, MOPC, evaluación de pavimentos, Ruta PY22',
+};
+
+const breadcrumbs = [
+  { name: 'Inicio', url: '/' },
+  { name: 'Insights', url: '/blog/' },
+  { name: titulo, url: '/blog/contratos-crema-criterios-para-elegir-socio-local/' },
+];
+---
+
+<Base
+  title={seoTitulo}
+  description={desc}
+  ogImage={ogImg}
+  preloadImg="/img/sector-vial.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <PageHero
+    img="/img/sector-vial.jpg"
+    imgAlt='Ruta pavimentada en Paraguay'
+    kicker='Insights · Vialidad'
+    title="Contratos CREMA en Paraguay:"
+    titleAccent="criterios para elegir el socio local"
+    subtitle="En un contrato CREMA, la calidad de la rehabilitación fija el costo del mantenimiento durante todo el plazo. Cinco criterios para que una contratista extranjera elija su socio local, con la licitación de la Ruta PY22 como referencia."
+    height="md"
+  >
+    <Button href="/contacto/" variant="primary" magnetic>Realizar consulta</Button>
+    <Button href="/sectores/vialidad/" variant="ghost-dark">Ver el servicio</Button>
+  </PageHero>
+
+  <!-- Meta info -->
+  <section class="border-b border-slate-dg/10 bg-cream">
+    <div class="max-w-[820px] mx-auto px-5 md:px-8 py-5 flex items-center gap-5 text-[12.5px] text-slate-dg/55 tracking-wide">
+      <span class="font-semibold uppercase tracking-[2px] text-slate-dg/70 text-[11px]">Insight #6</span>
+      <span aria-hidden="true">·</span>
+      <span>{pubDate}</span>
+      <span aria-hidden="true">·</span>
+      <span>{readTime}</span>
+    </div>
+  </section>
+
+  <!-- Introducción -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <p class="text-[19px] text-slate-dg leading-[1.7] font-medium">
+        Esta nota fija cinco criterios para que una contratista extranjera elija su socio local en un contrato CREMA del Ministerio de Obras Públicas y Comunicaciones (MOPC). La referencia es la licitación de la Ruta PY22, de 181,3 km entre Concepción, Vallemí y San Lázaro.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <!-- 1. Contrato CREMA -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="1. Contrato CREMA" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">CREMA es la sigla de Contrato de Rehabilitación y Mantenimiento por niveles de servicio. Un mismo contratista rehabilita un tramo y lo mantiene durante un plazo de cinco a diez años.</li>
+        <li class="pl-1">El pago del mantenimiento depende de indicadores del estado de la ruta. Los indicadores miden la calzada, las banquinas, el drenaje y la señalización.</li>
+        <li class="pl-1">La fiscalización audita los indicadores durante todo el plazo. Los incumplimientos reducen el pago al contratista.</li>
+        <li class="pl-1">El MOPC aplica este modelo en corredores con financiamiento multilateral.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 2. Rehabilitación y costo del mantenimiento -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="2. Rehabilitación y costo del mantenimiento" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">La calidad de la rehabilitación fija el costo del mantenimiento durante todo el plazo. Un tramo bien diagnosticado y bien construido cumple los indicadores con mantenimiento de rutina. El contratista conserva así el flujo de ingresos de su oferta.</li>
+        <li class="pl-1">Una rehabilitación con diagnóstico incompleto o con ejecución deficiente obliga a reparaciones fuera de lo previsto. Ese gasto sale del margen del contratista. Los descuentos por incumplimiento se suman a ese gasto.</li>
+        <li class="pl-1">En una rehabilitación sin mantenimiento posterior, el contratista responde por la obra durante el período de garantía. El CREMA extiende esa responsabilidad a todo el plazo. El interés del contratista queda alineado con el del Estado, y la ruta se gestiona como un activo.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 3. Criterios para elegir el socio local -->
+  <FullBleedSection bg="cream" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="3. Criterios para elegir el socio local" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Diagnóstico del pavimento existente.</strong> El socio mide el estado estructural del tramo con deflectometría, rugosidad e inventario de fallas. Con esos datos se decide qué sectores se reconstruyen y cuáles se refuerzan. Un error de diagnóstico se paga en cada año de mantenimiento.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Diseño por costo del plazo completo.</strong> El socio diseña la rehabilitación con el costo de la obra más el del mantenimiento hasta el último año. Con ese criterio, cada alternativa de estructura se compara por su desempeño en el tiempo además de su precio inicial.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Suelos, materiales y drenaje de la región.</strong> El socio conoce los suelos de fundación, las fuentes de materiales y el régimen de lluvias del tramo. El agua que no drena debilita la base, y el pavimento pierde indicadores.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Medición propia de los indicadores.</strong> El socio mide los mismos indicadores que audita la fiscalización, con el mismo método y antes que ella. El contratista corrige a tiempo y evita descuentos.</li>
+        <li class="pl-1"><strong class="text-slate-dg font-semibold">Experiencia en el sector y alcance escrito.</strong> El socio conoce las especificaciones del MOPC y las reglas de los organismos que financian. El acuerdo de asociación fija su alcance: diagnóstico, diseño y control de indicadores. Con el alcance escrito, el aporte de cada parte se mide y la responsabilidad queda asignada.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 4. Licitación de la Ruta PY22 -->
+  <FullBleedSection bg="white" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="4. Licitación de la Ruta PY22" />
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-[15px] leading-[1.6] border-collapse">
+          <thead><tr class="border-b-2 border-slate-dg/20 text-left"><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Ítem</th><th scope="col" class="py-2 pr-4 font-semibold text-slate-dg">Condición</th></tr></thead>
+          <tbody>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Tramo</th><td class="py-2">Concepción – Vallemí – San Lázaro, con los accesos a esas localidades</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Longitud</th><td class="py-2">181,3 km en tres lotes</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Pavimento</th><td class="py-2">Hormigón</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Plazos</th><td class="py-2">2 años de rehabilitación y 5 de mantenimiento</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Licitación</th><td class="py-2">Pública internacional, ID 488061</td></tr>
+          <tr class="border-b border-slate-dg/10 align-top"><th scope="row" class="py-2 pr-4 font-medium text-slate-dg text-left">Estado al 28-11-2026</th><td class="py-2">Ofertas en evaluación; adjudicación prevista en diciembre de 2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">En un pavimento de hormigón, la calidad de la colocación fija el mantenimiento de los cinco años. El espesor de las losas, las juntas, la transferencia de carga y el curado son los puntos que el socio controla durante la rehabilitación.</li>
+      </ol>
+    </article>
+  </FullBleedSection>
+
+  <!-- 5. Experiencia en la Ruta PY22 -->
+  <FullBleedSection bg="cream-deep" padding="md">
+    <article class="max-w-[760px] mx-auto text-[16.5px] text-slate-dg/82 leading-[1.78] space-y-6">
+      <SectionHeader title="5. Experiencia en la Ruta PY22" />
+
+      <ol class="list-decimal pl-6 space-y-4 marker:text-slate-dg/60 marker:font-semibold">
+        <li class="pl-1">En 2021, DG revisó y adaptó el diseño de pavimentación del tramo Villa del Rosario – Volendam – San Pablo – PY11, de 80 km, con cooperación técnica del BID. El trazado se ajustó a la franja de dominio disponible, sin relocalizar viviendas. El trabajo incluyó el relevamiento aerofotogramétrico de 30 km y el diseño de dos accesos industriales.</li>
+        <li class="pl-1">DG trabaja en evaluación y diseño de pavimentos, diseño vial y mantenimiento por resultado, como contratista directo de organismos multilaterales.</li>
+      </ol>
+
+      <p>
+        Consulte el detalle de los servicios en las páginas de <a href="/sectores/pavimentos/" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">Pavimentos</a> y <a href="/sectores/vialidad/" class="text-slate-dg font-medium underline decoration-arena decoration-2 underline-offset-4 hover:decoration-slate-dg">Vialidad</a>, y escríbanos si su empresa evalúa ofertar un contrato CREMA en Paraguay.
+      </p>
+    </article>
+  </FullBleedSection>
+
+  <style>
+    /* Justify de prosa solo en el cuerpo del Insight, no en hero/CTA */
+    article p {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+  </style>
+
+  <section class="relative py-16 md:py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-slate-dg"></div>
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    <div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-12 text-center">
+      <div class="flex flex-wrap justify-center gap-4">
+        <Button href="/contacto/" variant="primary" size="lg">Realizar consulta</Button>
+        <Button href="/blog/" variant="ghost-dark" size="lg">Ver más Insights</Button>
+      </div>
+    </div>
+  </section>
+
+</Base>
